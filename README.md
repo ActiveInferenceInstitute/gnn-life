@@ -4,7 +4,7 @@
 
 Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.institute](mailto:daniel@activeinference.institute) · ORCID [0000-0001-6232-9096](https://orcid.org/0000-0001-6232-9096)
 
-**Preprint** · [DOI 10.5281/zenodo.25578807](https://doi.org/10.5281/zenodo.25578807) · Release basis `2026.12.17.post29` · Source release `v2026.12.23` · [Domain package: healthcare record](https://github.com/ActiveInferenceInstitute/gnn-domain-life-healthcare-record) · [Domain package: phenotype](https://github.com/ActiveInferenceInstitute/gnn-domain-life-phenotype)
+**Preprint** · [DOI 10.5281/zenodo.25578807](https://doi.org/10.5281/zenodo.25578807) · [Zenodo record](https://zenodo.org/records/25578807) · Release basis `2026.12.17.post29` · Source release `v2026.12.23` · [Domain package: healthcare record](https://github.com/ActiveInferenceInstitute/gnn-domain-life-healthcare-record) · [Domain package: phenotype](https://github.com/ActiveInferenceInstitute/gnn-domain-life-phenotype)
 
 ## What this is
 
