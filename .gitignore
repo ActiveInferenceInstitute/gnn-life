@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.venv/
+build/
+dist/
+*.egg-info/
+# Extracted archive inputs (not tracked)
+work/_archive_gnn/
+release/
+# LaTeX intermediates
+work/post26-manuscript/*.aux
+work/post26-manuscript/*.bbl
+work/post26-manuscript/*.blg
+work/post26-manuscript/*.log
+work/post26-manuscript/*.out
+# Local deliverables cache
+outputs/gnn-life-rxinfer-*.zip

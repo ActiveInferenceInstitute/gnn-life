@@ -1,0 +1,1450 @@
+[
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2937
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5910
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2751
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2632
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "urine_albumin_log_ug_ml",
+    "endpoint": "age-20-plus:urxuma-log",
+    "fhir_branch": "Quantity",
+    "label": "Log urine albumin",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Logged positive urine albumin concentration (ug/mL)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URXUMA"
+    ],
+    "status": "evaluated",
+    "study_role": "urine_albumin",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "ln(ug/mL)",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-20-plus:urxuma-log"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2936
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5910
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2751
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2632
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "urine_creatinine_log_mg_dl",
+    "endpoint": "age-20-plus:urxucr-log",
+    "fhir_branch": "Quantity",
+    "label": "Log urine creatinine",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Logged positive urine creatinine concentration (mg/dL)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URXUCR"
+    ],
+    "status": "evaluated",
+    "study_role": "urine_creatinine",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "ln(mg/dL)",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-20-plus:urxucr-log"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2936
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5910
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2751
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2632
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "acr_log_mg_g",
+    "endpoint": "age-20-plus:urdact-log",
+    "fhir_branch": "Quantity",
+    "label": "Log albumin/creatinine ratio",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Logged positive urine albumin/creatinine ratio (mg/g)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URDACT"
+    ],
+    "status": "evaluated",
+    "study_role": "albuminuria_ratio",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "ln(mg/g)",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-20-plus:urdact-log"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "A1: below 30 mg/g",
+      "A2: 30 to 299 mg/g",
+      "A3: 300 mg/g or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2936
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5910
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2751
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2632
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "acr_stage",
+    "endpoint": "age-20-plus:acr-stage",
+    "fhir_branch": "CodeableConcept",
+    "label": "Albuminuria stage (ACR)",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Three-level albuminuria stage from urine albumin/creatinine ratio",
+    "source_codes": [
+      0,
+      1,
+      2
+    ],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URDACT"
+    ],
+    "status": "evaluated",
+    "study_role": "albuminuria_ratio",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "category",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-20-plus:acr-stage"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "Below 30 mg/g",
+      "30 mg/g or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2936
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5910
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2751
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2632
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "acr_elevated",
+    "endpoint": "age-20-plus:acr-elevated",
+    "fhir_branch": "CodeableConcept",
+    "label": "Albumin/creatinine ratio at or above 30 mg/g",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Urine albumin/creatinine ratio at or above 30 mg/g",
+    "source_codes": [
+      0,
+      1
+    ],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URDACT"
+    ],
+    "status": "evaluated",
+    "study_role": "albuminuria_ratio",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "category",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-20-plus:acr-elevated"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "At or above detection limit",
+      "Below lower detection limit"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2937
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5910
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2751
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2632
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "albumin_detection_flag",
+    "endpoint": "age-20-plus:urdumalc",
+    "fhir_branch": "CodeableConcept",
+    "label": "Urine albumin detection state",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Recorded urine albumin detection comment code",
+    "source_codes": [
+      0,
+      1
+    ],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URDUMALC"
+    ],
+    "status": "insufficient_training_or_tuning_support",
+    "study_role": "assay_detection_flag",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "category",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-20-plus:urdumalc"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "At or above detection limit",
+      "Below lower detection limit"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2936
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5910
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2751
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2632
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "creatinine_detection_flag",
+    "endpoint": "age-20-plus:urducrlc",
+    "fhir_branch": "CodeableConcept",
+    "label": "Urine creatinine detection state",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Recorded urine creatinine detection comment code",
+    "source_codes": [
+      0,
+      1
+    ],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URDUCRLC"
+    ],
+    "status": "insufficient_training_or_tuning_support",
+    "study_role": "assay_detection_flag",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "category",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-20-plus:urducrlc"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 922
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1524
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 814
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 795
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "urine_albumin_log_ug_ml",
+    "endpoint": "age-20-39:urxuma-log",
+    "fhir_branch": "Quantity",
+    "label": "Log urine albumin",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Logged positive urine albumin concentration (ug/mL)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URXUMA"
+    ],
+    "status": "evaluated",
+    "study_role": "urine_albumin",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "ln(ug/mL)",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-20-39:urxuma-log"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 922
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1524
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 814
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 795
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "urine_creatinine_log_mg_dl",
+    "endpoint": "age-20-39:urxucr-log",
+    "fhir_branch": "Quantity",
+    "label": "Log urine creatinine",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Logged positive urine creatinine concentration (mg/dL)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URXUCR"
+    ],
+    "status": "evaluated",
+    "study_role": "urine_creatinine",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "ln(mg/dL)",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-20-39:urxucr-log"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 922
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1524
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 814
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 795
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "acr_log_mg_g",
+    "endpoint": "age-20-39:urdact-log",
+    "fhir_branch": "Quantity",
+    "label": "Log albumin/creatinine ratio",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Logged positive urine albumin/creatinine ratio (mg/g)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URDACT"
+    ],
+    "status": "evaluated",
+    "study_role": "albuminuria_ratio",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "ln(mg/g)",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-20-39:urdact-log"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "A1: below 30 mg/g",
+      "A2: 30 to 299 mg/g",
+      "A3: 300 mg/g or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 922
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1524
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 814
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 795
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "acr_stage",
+    "endpoint": "age-20-39:acr-stage",
+    "fhir_branch": "CodeableConcept",
+    "label": "Albuminuria stage (ACR)",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Three-level albuminuria stage from urine albumin/creatinine ratio",
+    "source_codes": [
+      0,
+      1,
+      2
+    ],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URDACT"
+    ],
+    "status": "evaluated",
+    "study_role": "albuminuria_ratio",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "category",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-20-39:acr-stage"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "Below 30 mg/g",
+      "30 mg/g or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 922
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1524
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 814
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 795
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "acr_elevated",
+    "endpoint": "age-20-39:acr-elevated",
+    "fhir_branch": "CodeableConcept",
+    "label": "Albumin/creatinine ratio at or above 30 mg/g",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Urine albumin/creatinine ratio at or above 30 mg/g",
+    "source_codes": [
+      0,
+      1
+    ],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URDACT"
+    ],
+    "status": "evaluated",
+    "study_role": "albuminuria_ratio",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "category",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-20-39:acr-elevated"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "At or above detection limit",
+      "Below lower detection limit"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 922
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1524
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 814
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 795
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "albumin_detection_flag",
+    "endpoint": "age-20-39:urdumalc",
+    "fhir_branch": "CodeableConcept",
+    "label": "Urine albumin detection state",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Recorded urine albumin detection comment code",
+    "source_codes": [
+      0,
+      1
+    ],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URDUMALC"
+    ],
+    "status": "insufficient_training_or_tuning_support",
+    "study_role": "assay_detection_flag",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "category",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-20-39:urdumalc"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "At or above detection limit",
+      "Below lower detection limit"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 922
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1524
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 814
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 795
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "creatinine_detection_flag",
+    "endpoint": "age-20-39:urducrlc",
+    "fhir_branch": "CodeableConcept",
+    "label": "Urine creatinine detection state",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Recorded urine creatinine detection comment code",
+    "source_codes": [
+      0,
+      1
+    ],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URDUCRLC"
+    ],
+    "status": "insufficient_training_or_tuning_support",
+    "study_role": "assay_detection_flag",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "category",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-20-39:urducrlc"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 984
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1700
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 900
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 884
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "urine_albumin_log_ug_ml",
+    "endpoint": "age-40-59:urxuma-log",
+    "fhir_branch": "Quantity",
+    "label": "Log urine albumin",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Logged positive urine albumin concentration (ug/mL)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URXUMA"
+    ],
+    "status": "evaluated",
+    "study_role": "urine_albumin",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "ln(ug/mL)",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-40-59:urxuma-log"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 984
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1700
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 900
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 884
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "urine_creatinine_log_mg_dl",
+    "endpoint": "age-40-59:urxucr-log",
+    "fhir_branch": "Quantity",
+    "label": "Log urine creatinine",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Logged positive urine creatinine concentration (mg/dL)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URXUCR"
+    ],
+    "status": "evaluated",
+    "study_role": "urine_creatinine",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "ln(mg/dL)",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-40-59:urxucr-log"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 984
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1700
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 900
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 884
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "acr_log_mg_g",
+    "endpoint": "age-40-59:urdact-log",
+    "fhir_branch": "Quantity",
+    "label": "Log albumin/creatinine ratio",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Logged positive urine albumin/creatinine ratio (mg/g)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URDACT"
+    ],
+    "status": "evaluated",
+    "study_role": "albuminuria_ratio",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "ln(mg/g)",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-40-59:urdact-log"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "A1: below 30 mg/g",
+      "A2: 30 to 299 mg/g",
+      "A3: 300 mg/g or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 984
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1700
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 900
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 884
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "acr_stage",
+    "endpoint": "age-40-59:acr-stage",
+    "fhir_branch": "CodeableConcept",
+    "label": "Albuminuria stage (ACR)",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Three-level albuminuria stage from urine albumin/creatinine ratio",
+    "source_codes": [
+      0,
+      1,
+      2
+    ],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URDACT"
+    ],
+    "status": "evaluated",
+    "study_role": "albuminuria_ratio",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "category",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-40-59:acr-stage"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Below 30 mg/g",
+      "30 mg/g or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 984
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1700
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 900
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 884
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "acr_elevated",
+    "endpoint": "age-40-59:acr-elevated",
+    "fhir_branch": "CodeableConcept",
+    "label": "Albumin/creatinine ratio at or above 30 mg/g",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Urine albumin/creatinine ratio at or above 30 mg/g",
+    "source_codes": [
+      0,
+      1
+    ],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URDACT"
+    ],
+    "status": "evaluated",
+    "study_role": "albuminuria_ratio",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "category",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-40-59:acr-elevated"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "At or above detection limit",
+      "Below lower detection limit"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 984
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1700
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 900
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 884
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "albumin_detection_flag",
+    "endpoint": "age-40-59:urdumalc",
+    "fhir_branch": "CodeableConcept",
+    "label": "Urine albumin detection state",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Recorded urine albumin detection comment code",
+    "source_codes": [
+      0,
+      1
+    ],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URDUMALC"
+    ],
+    "status": "insufficient_training_or_tuning_support",
+    "study_role": "assay_detection_flag",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "category",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-40-59:urdumalc"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "At or above detection limit",
+      "Below lower detection limit"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 984
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1700
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 900
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 884
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "creatinine_detection_flag",
+    "endpoint": "age-40-59:urducrlc",
+    "fhir_branch": "CodeableConcept",
+    "label": "Urine creatinine detection state",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Recorded urine creatinine detection comment code",
+    "source_codes": [
+      0,
+      1
+    ],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URDUCRLC"
+    ],
+    "status": "insufficient_training_or_tuning_support",
+    "study_role": "assay_detection_flag",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "category",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-40-59:urducrlc"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1031
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2686
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1037
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 953
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "urine_albumin_log_ug_ml",
+    "endpoint": "age-60-plus:urxuma-log",
+    "fhir_branch": "Quantity",
+    "label": "Log urine albumin",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Logged positive urine albumin concentration (ug/mL)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URXUMA"
+    ],
+    "status": "evaluated",
+    "study_role": "urine_albumin",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "ln(ug/mL)",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-60-plus:urxuma-log"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1030
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2686
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1037
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 953
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "urine_creatinine_log_mg_dl",
+    "endpoint": "age-60-plus:urxucr-log",
+    "fhir_branch": "Quantity",
+    "label": "Log urine creatinine",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Logged positive urine creatinine concentration (mg/dL)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URXUCR"
+    ],
+    "status": "evaluated",
+    "study_role": "urine_creatinine",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "ln(mg/dL)",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-60-plus:urxucr-log"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1030
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2686
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1037
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 953
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "acr_log_mg_g",
+    "endpoint": "age-60-plus:urdact-log",
+    "fhir_branch": "Quantity",
+    "label": "Log albumin/creatinine ratio",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Logged positive urine albumin/creatinine ratio (mg/g)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URDACT"
+    ],
+    "status": "evaluated",
+    "study_role": "albuminuria_ratio",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "ln(mg/g)",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-60-plus:urdact-log"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "A1: below 30 mg/g",
+      "A2: 30 to 299 mg/g",
+      "A3: 300 mg/g or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1030
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2686
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1037
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 953
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "acr_stage",
+    "endpoint": "age-60-plus:acr-stage",
+    "fhir_branch": "CodeableConcept",
+    "label": "Albuminuria stage (ACR)",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Three-level albuminuria stage from urine albumin/creatinine ratio",
+    "source_codes": [
+      0,
+      1,
+      2
+    ],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URDACT"
+    ],
+    "status": "evaluated",
+    "study_role": "albuminuria_ratio",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "category",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-60-plus:acr-stage"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Below 30 mg/g",
+      "30 mg/g or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1030
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2686
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1037
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 953
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "acr_elevated",
+    "endpoint": "age-60-plus:acr-elevated",
+    "fhir_branch": "CodeableConcept",
+    "label": "Albumin/creatinine ratio at or above 30 mg/g",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Urine albumin/creatinine ratio at or above 30 mg/g",
+    "source_codes": [
+      0,
+      1
+    ],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URDACT"
+    ],
+    "status": "evaluated",
+    "study_role": "albuminuria_ratio",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "category",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-60-plus:acr-elevated"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "At or above detection limit",
+      "Below lower detection limit"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1031
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2686
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1037
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 953
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "albumin_detection_flag",
+    "endpoint": "age-60-plus:urdumalc",
+    "fhir_branch": "CodeableConcept",
+    "label": "Urine albumin detection state",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Recorded urine albumin detection comment code",
+    "source_codes": [
+      0,
+      1
+    ],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URDUMALC"
+    ],
+    "status": "insufficient_training_or_tuning_support",
+    "study_role": "assay_detection_flag",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "category",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-60-plus:urdumalc"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "At or above detection limit",
+      "Below lower detection limit"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1030
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2686
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1037
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 953
+      }
+    },
+    "component": "ALB_CR",
+    "derived": "creatinine_detection_flag",
+    "endpoint": "age-60-plus:urducrlc",
+    "fhir_branch": "CodeableConcept",
+    "label": "Urine creatinine detection state",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Recorded urine creatinine detection comment code",
+    "source_codes": [
+      0,
+      1
+    ],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "URDUCRLC"
+    ],
+    "status": "insufficient_training_or_tuning_support",
+    "study_role": "assay_detection_flag",
+    "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+    "unit": "category",
+    "variable_id": "study:nhanes:kidney-albuminuria:age-60-plus:urducrlc"
+  }
+]

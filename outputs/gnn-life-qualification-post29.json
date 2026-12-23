@@ -1,0 +1,3546 @@
+{
+  "baseline": "2026.12.17.post28",
+  "clinical": {
+    "native": {
+      "calls": 528,
+      "maximum_oracle_error": 2.2737367544323206e-13,
+      "models": 264,
+      "models_sha256": "557e9f23e36ada1084a4fb4926be22bc3e64ebcb4994c761acf483b48d038180",
+      "programs": 3
+    },
+    "qualification": {
+      "direct_variables": 60,
+      "evaluated_by_population": {
+        "age-20-39": 15,
+        "age-20-plus": 15,
+        "age-40-59": 15,
+        "age-60-plus": 15
+      },
+      "evaluated_by_study_role": {
+        "derived_lipids": 8,
+        "lipid_threshold": 28,
+        "measured_lipids": 24
+      },
+      "heldout_endpoint_rows": 122090,
+      "hierarchical_heldout_endpoint_rows": 41157,
+      "hierarchical_variables": 54,
+      "source_columns_inventoried": 17,
+      "source_outcome_channels_inventoried": 60,
+      "variables_evaluated": 60
+    },
+    "source_audit": {
+      "development_psu_disjoint": true,
+      "exact_uniform_predictions": [],
+      "heldout_score_mutations_detected": 60,
+      "independent_validation_wave": "L",
+      "mutated_heldout_values_fit_invariant": 122090,
+      "published_component_design": {
+        "L": {
+          "codebook_fields": {
+            "HDL": 4,
+            "TCHOL": 4,
+            "TRIGLY": 10
+          },
+          "design_psus": {
+            "FAST": 30,
+            "MEC": 30
+          },
+          "positive_weight_age_eligible": {
+            "FAST": 2958,
+            "MEC": 6064
+          },
+          "source_rows": {
+            "HDL": 8068,
+            "TCHOL": 8068,
+            "TRIGLY": 3996
+          },
+          "survey_weight": {
+            "FAST": "WTSAF2YR",
+            "MEC": "WTMEC2YR"
+          }
+        },
+        "P": {
+          "codebook_fields": {
+            "HDL": 3,
+            "TCHOL": 3,
+            "TRIGLY": 10
+          },
+          "design_psus": {
+            "FAST": 49,
+            "MEC": 49
+          },
+          "positive_weight_age_eligible": {
+            "FAST": 3801,
+            "MEC": 8544
+          },
+          "source_rows": {
+            "HDL": 12198,
+            "TCHOL": 12198,
+            "TRIGLY": 5090
+          },
+          "survey_weight": {
+            "FAST": "WTSAFPRP",
+            "MEC": "WTMECPRP"
+          }
+        }
+      }
+    },
+    "typed_value_reconstructions": 244180
+  },
+  "clinical_blood_pressure": {
+    "native": {
+      "calls": 420,
+      "maximum_oracle_error": 5.684341886080802e-14,
+      "models": 210,
+      "models_sha256": "fc42a9d661929bc186135fa8da1b01aa4a3ba1f7c9c3971d6f232e0fbf87b113",
+      "programs": 2
+    },
+    "qualification": {
+      "direct_variables": 40,
+      "evaluated_by_population": {
+        "age-20-39": 10,
+        "age-20-plus": 10,
+        "age-40-59": 10,
+        "age-60-plus": 10
+      },
+      "evaluated_by_study_role": {
+        "blood_pressure_threshold": 20,
+        "derived_hemodynamics": 8,
+        "measured_blood_pressure": 12
+      },
+      "heldout_endpoint_rows": 116840,
+      "hierarchical_heldout_endpoint_rows": 68075,
+      "hierarchical_variables": 40,
+      "source_columns_inventoried": 12,
+      "source_outcome_channels_inventoried": 40,
+      "variables_evaluated": 40
+    },
+    "source_audit": {
+      "development_psu_disjoint": true,
+      "exact_uniform_predictions": [],
+      "heldout_score_mutations_detected": 40,
+      "independent_validation_wave": "L",
+      "mutated_heldout_values_fit_invariant": 116840,
+      "published_component_design": {
+        "L": {
+          "codebook_fields": 12,
+          "design_psus": 30,
+          "positive_weight_age_eligible": 6064,
+          "source_rows": 7801,
+          "survey_weight": "WTMEC2YR"
+        },
+        "P": {
+          "codebook_fields": 12,
+          "design_psus": 49,
+          "positive_weight_age_eligible": 8544,
+          "source_rows": 11656,
+          "survey_weight": "WTMECPRP"
+        }
+      }
+    },
+    "typed_value_reconstructions": 233680
+  },
+  "clinical_body_measures": {
+    "native": {
+      "calls": 440,
+      "maximum_oracle_error": 1.1368683772161603e-13,
+      "models": 220,
+      "models_sha256": "f1ff72d0e59018b2ac47757d6152f2510ace36da6157eb5b0eb5f5fcb45be726",
+      "programs": 2
+    },
+    "qualification": {
+      "direct_variables": 40,
+      "evaluated_by_population": {
+        "age-20-39": 10,
+        "age-20-plus": 10,
+        "age-40-59": 10,
+        "age-60-plus": 10
+      },
+      "evaluated_by_study_role": {
+        "derived_adiposity": 16,
+        "measured_anthropometry": 24
+      },
+      "heldout_endpoint_rows": 112460,
+      "hierarchical_heldout_endpoint_rows": 66010,
+      "hierarchical_variables": 32,
+      "source_columns_inventoried": 22,
+      "source_outcome_channels_inventoried": 40,
+      "variables_evaluated": 40
+    },
+    "source_audit": {
+      "development_psu_disjoint": true,
+      "exact_uniform_predictions": [],
+      "heldout_score_mutations_detected": 40,
+      "independent_validation_wave": "L",
+      "mutated_heldout_values_fit_invariant": 112460,
+      "published_component_design": {
+        "L": {
+          "codebook_fields": 22,
+          "design_psus": 30,
+          "positive_weight_age_eligible": 5623,
+          "source_rows": 8860,
+          "survey_weight": "WTMEC2YR"
+        },
+        "P": {
+          "codebook_fields": 22,
+          "design_psus": 49,
+          "positive_weight_age_eligible": 7908,
+          "source_rows": 14300,
+          "survey_weight": "WTMECPRP"
+        }
+      }
+    },
+    "typed_value_reconstructions": 224920
+  },
+  "clinical_kidney_albuminuria": {
+    "native": {
+      "calls": 192,
+      "maximum_oracle_error": 8.881784197001252e-16,
+      "models": 96,
+      "models_sha256": "3fc04ac90e3ad4a3ef6510e97234164d29f6f34d91235fb0cf57fefa05103864",
+      "programs": 1
+    },
+    "qualification": {
+      "direct_variables": 20,
+      "evaluated_by_population": {
+        "age-20-39": 5,
+        "age-20-plus": 5,
+        "age-40-59": 5,
+        "age-60-plus": 5
+      },
+      "evaluated_by_study_role": {
+        "albuminuria_ratio": 12,
+        "urine_albumin": 4,
+        "urine_creatinine": 4
+      },
+      "heldout_endpoint_rows": 59100,
+      "hierarchical_heldout_endpoint_rows": 29926,
+      "hierarchical_variables": 19,
+      "source_columns_inventoried": 8,
+      "source_outcome_channels_inventoried": 28,
+      "variables_evaluated": 20
+    },
+    "source_audit": {
+      "development_psu_disjoint": true,
+      "exact_uniform_predictions": [],
+      "heldout_score_mutations_detected": 20,
+      "independent_validation_wave": "L",
+      "mutated_heldout_values_fit_invariant": 82740,
+      "published_component_design": {
+        "L": {
+          "codebook_fields": 8,
+          "design_psus": 30,
+          "positive_weight_age_eligible": 6064,
+          "source_rows": 8493,
+          "survey_weight": "WTMEC2YR"
+        },
+        "P": {
+          "codebook_fields": 8,
+          "design_psus": 49,
+          "positive_weight_age_eligible": 8544,
+          "source_rows": 13027,
+          "survey_weight": "WTMECPRP"
+        }
+      }
+    },
+    "typed_value_reconstructions": 118200
+  },
+  "clinical_medical_conditions": {
+    "native": {
+      "calls": 812,
+      "maximum_oracle_error": 1.1102230246251565e-16,
+      "models": 406,
+      "models_sha256": "9a5b31637a6b64c48bd0b4b20bdb882fea295ca6ebafee0d3a4dfce1a18656a5",
+      "programs": 4
+    },
+    "qualification": {
+      "direct_variables": 82,
+      "evaluated_by_population": {
+        "age-20-39": 16,
+        "age-20-plus": 22,
+        "age-40-59": 22,
+        "age-60-plus": 22
+      },
+      "evaluated_by_study_role": {
+        "cardiometabolic_condition": 17,
+        "condition_followup": 7,
+        "condition_subtype": 3,
+        "exam_safety_history": 3,
+        "general_medical_condition": 28,
+        "respiratory_allergy": 4,
+        "respiratory_condition": 20
+      },
+      "heldout_endpoint_rows": 196215,
+      "hierarchical_heldout_endpoint_rows": 105912,
+      "hierarchical_variables": 74,
+      "source_columns_inventoried": 66,
+      "source_outcome_channels_inventoried": 88,
+      "variables_evaluated": 82
+    },
+    "source_audit": {
+      "development_psu_disjoint": true,
+      "exact_uniform_predictions": [],
+      "heldout_score_mutations_detected": 82,
+      "independent_validation_wave": "L",
+      "mutated_heldout_values_fit_invariant": 201004,
+      "published_component_design": {
+        "L": {
+          "codebook_fields": 38,
+          "design_psus": 30,
+          "positive_weight_age_eligible": 6064,
+          "source_rows": 11744,
+          "survey_weight": "WTMEC2YR"
+        },
+        "P": {
+          "codebook_fields": 65,
+          "design_psus": 49,
+          "positive_weight_age_eligible": 8544,
+          "source_rows": 14986,
+          "survey_weight": "WTMECPRP"
+        }
+      }
+    },
+    "typed_value_reconstructions": 392430
+  },
+  "clinical_spirometry": {
+    "native": {
+      "calls": 872,
+      "maximum_oracle_error": 2.2737367544323206e-13,
+      "models": 436,
+      "models_sha256": "a6a75810f5ef1dbf5fe9f06ef76754cfc40b22ff7d092530f174a6f9085ba9c1",
+      "programs": 4
+    },
+    "qualification": {
+      "direct_variables": 78,
+      "evaluated_by_population": {
+        "age-20-39": 19,
+        "age-20-plus": 20,
+        "age-40-59": 19,
+        "age-60-79": 20
+      },
+      "evaluated_by_study_role": {
+        "baseline_lung_function": 44,
+        "bronchodilator_selection": 4,
+        "exam_workflow": 8,
+        "pre_exam_status": 4,
+        "quality_attribute": 18
+      },
+      "heldout_endpoint_rows": 145985,
+      "hierarchical_heldout_endpoint_rows": 96140,
+      "hierarchical_variables": 67,
+      "source_columns_inventoried": 52,
+      "source_outcome_channels_inventoried": 80,
+      "variables_evaluated": 78
+    },
+    "source_audit": {
+      "development_psu_disjoint": true,
+      "exact_uniform_predictions": [],
+      "heldout_score_mutations_detected": 78,
+      "independent_validation_wave": "G",
+      "mutated_heldout_values_fit_invariant": 146182,
+      "published_component_design": {
+        "F": {
+          "codebook_fields": 52,
+          "design_psus": 31,
+          "positive_weight_age_eligible": 5663,
+          "source_rows": 8195,
+          "survey_weight": "WTMEC2YR"
+        },
+        "G": {
+          "codebook_fields": 52,
+          "design_psus": 31,
+          "positive_weight_age_eligible": 4993,
+          "source_rows": 7495,
+          "survey_weight": "WTMEC2YR"
+        }
+      }
+    },
+    "typed_value_reconstructions": 291970
+  },
+  "clinical_trace_metals": {
+    "native": {
+      "calls": 1448,
+      "maximum_oracle_error": 8.881784197001252e-16,
+      "models": 724,
+      "models_sha256": "219080001fc6733078a54eb899f76e47a135dac0072eeb1111f055f8b755c264",
+      "programs": 6
+    },
+    "qualification": {
+      "attempted": 420,
+      "evaluated": 264,
+      "evaluated_by_component": {
+        "CUSEZN": 36,
+        "UM": 228
+      },
+      "evaluated_by_population": {
+        "adolescent": 55,
+        "adult": 59,
+        "childhood": 52,
+        "early_childhood": 42,
+        "older": 56
+      },
+      "heldout_endpoint_rows": 149408,
+      "hierarchical_rows": 57637,
+      "hierarchical_variables": 117,
+      "source_columns": 38
+    },
+    "source_audit": {
+      "development_psu_disjoint": true,
+      "heldout_score_mutations_detected": 264,
+      "independent_validation_waves": {
+        "CUSEZN": "I",
+        "UM": "P"
+      },
+      "mutated_heldout_values_fit_invariant": 200930,
+      "published_component_design": {
+        "H/CUSEZN": {
+          "eligible_positive_weight_records": 2724,
+          "resampling_psus": 30,
+          "rows": 2755,
+          "scope_counts_excluded": {},
+          "scope_counts_recorded": {
+            "LBXSCU": 5040,
+            "LBXSSE": 5038,
+            "LBXSZN": 5038
+          },
+          "source_columns": 9,
+          "survey_weight": "WTSA2YR",
+          "weight_file": "CUSEZN_H"
+        },
+        "I/CUSEZN": {
+          "eligible_positive_weight_records": 2644,
+          "resampling_psus": 30,
+          "rows": 2692,
+          "scope_counts_excluded": {},
+          "scope_counts_recorded": {
+            "LBXSCU": 4872,
+            "LBXSSE": 4872,
+            "LBXSZN": 4872
+          },
+          "source_columns": 8,
+          "survey_weight": "WTSA2YR",
+          "weight_file": "CUSEZN_I"
+        },
+        "I/UM": {
+          "eligible_positive_weight_records": 3231,
+          "resampling_psus": 30,
+          "rows": 3279,
+          "scope_counts_excluded": {
+            "URXUBA": 88,
+            "URXUCD": 2144,
+            "URXUCO": 6,
+            "URXUCS": 2,
+            "URXUMN": 4188,
+            "URXUPB": 22,
+            "URXUSB": 1062,
+            "URXUSN": 1066,
+            "URXUTL": 16,
+            "URXUTU": 632
+          },
+          "scope_counts_recorded": {
+            "URXUBA": 6034,
+            "URXUCD": 3978,
+            "URXUCO": 6116,
+            "URXUCS": 6120,
+            "URXUMN": 1934,
+            "URXUMO": 6120,
+            "URXUPB": 5128,
+            "URXUSB": 5060,
+            "URXUSN": 5054,
+            "URXUTL": 6106,
+            "URXUTU": 5488
+          },
+          "source_columns": 28,
+          "survey_weight": "WTSA2YR",
+          "weight_file": "UM_I"
+        },
+        "P/UM": {
+          "eligible_positive_weight_records": 4727,
+          "resampling_psus": 49,
+          "rows": 4890,
+          "scope_counts_excluded": {
+            "URXUBA": 102,
+            "URXUCD": 2720,
+            "URXUCO": 54,
+            "URXUMN": 6192,
+            "URXUPB": 64,
+            "URXUSB": 1568,
+            "URXUSN": 1646,
+            "URXUTL": 26,
+            "URXUTU": 858
+          },
+          "scope_counts_recorded": {
+            "URXUBA": 9088,
+            "URXUCD": 6470,
+            "URXUCO": 9134,
+            "URXUCS": 9190,
+            "URXUMN": 2998,
+            "URXUMO": 9190,
+            "URXUPB": 7810,
+            "URXUSB": 7622,
+            "URXUSN": 7544,
+            "URXUTL": 9164,
+            "URXUTU": 8332
+          },
+          "source_columns": 24,
+          "survey_weight": "WTSAPRP",
+          "weight_file": "UM_P"
+        }
+      },
+      "published_llods": {
+        "H/CUSEZN": {
+          "LBXSCU": 2.5,
+          "LBXSSE": 4.5,
+          "LBXSZN": 2.9
+        },
+        "I/CUSEZN": {
+          "LBXSCU": 2.5,
+          "LBXSSE": 4.5,
+          "LBXSZN": 2.9
+        },
+        "I/UM": {
+          "URXUBA": 0.06,
+          "URXUCD": 0.036,
+          "URXUCO": 0.023,
+          "URXUCS": 0.086,
+          "URXUMN": 0.13,
+          "URXUMO": 0.8,
+          "URXUPB": 0.03,
+          "URXUSB": 0.022,
+          "URXUSN": 0.09,
+          "URXUSR": 2.34,
+          "URXUTL": 0.018,
+          "URXUTU": 0.018,
+          "URXUUR": 0.002
+        },
+        "P/UM": {
+          "URXUBA": 0.084,
+          "URXUCD": 0.055,
+          "URXUCO": 0.024,
+          "URXUCS": 0.13,
+          "URXUMN": 0.13,
+          "URXUMO": 0.8,
+          "URXUPB": 0.03,
+          "URXUSB": 0.022,
+          "URXUSN": 0.2,
+          "URXUTL": 0.018,
+          "URXUTU": 0.018
+        }
+      },
+      "source_note": "Raw axis counts include overlapping age/sex scopes. No patient rows are published."
+    },
+    "typed_value_reconstructions": 298816
+  },
+  "cooperation": {
+    "data_scope": {
+      "J": {
+        "fewer_than_two_paired_bp_measurements": 702,
+        "no_explicit_interview_answer": 9,
+        "paired": 4554,
+        "younger_than_population_scope": 3439
+      },
+      "L": {
+        "fewer_than_two_paired_bp_measurements": 207,
+        "no_explicit_interview_answer": 4,
+        "paired": 5853,
+        "younger_than_population_scope": 2796
+      }
+    },
+    "design": {
+      "age_bands": [
+        "age-20-39",
+        "age-40-59",
+        "age-60-plus"
+      ],
+      "exam_bands_mmHg": [
+        "<120",
+        "120\u2013<140",
+        "\u2265140"
+      ],
+      "fit_cycle": "2017\u20132018",
+      "model": "One smoothed 3\u00d72 joint table per age band. Fitting uses eligible paired counts. Scoring uses held-out MEC weights and paired stratified PSU resampling.",
+      "related_hpo": "HP:0000822",
+      "report_answers": [
+        "no",
+        "yes"
+      ],
+      "report_feature": "NHANES:BPQ020",
+      "test_cycle": "August 2021\u2013August 2023"
+    },
+    "fit": {
+      "max_abs_error": 1.3877787807814457e-17,
+      "models": 3,
+      "native_calls": 6,
+      "programs": 1
+    },
+    "holdout_target_perturbation_checks": 11706,
+    "joint": {
+      "exact_queries": 24,
+      "max_enumeration_error": 1.6653345369377348e-16,
+      "programs": 18
+    },
+    "joint_receipts_sha256": "bcf47715d3b6522f96815d98ed309907686e299731ae039be3496dc5179cd5a7",
+    "official_representative_admission": {
+      "fhir": {
+        "R4": {
+          "observations": 36,
+          "profile": "http://hl7.org/fhir/StructureDefinition/Bundle|4.0.1",
+          "receipt_sha256": "214a3e580237e30fc97b38cf1f483f12447d63057f4e3814242a0ab6581251c8",
+          "status": "conformant",
+          "validator": "7.0.10"
+        },
+        "R5": {
+          "observations": 36,
+          "profile": "http://hl7.org/fhir/StructureDefinition/Bundle|5.0.0",
+          "receipt_sha256": "e5d5c14c57501ec32b3545b68f8097419551ce0f8f4274bf864391be91a6b266",
+          "status": "conformant",
+          "validator": "7.0.10"
+        }
+      },
+      "phenopacket_v2_descriptor_cases": 12,
+      "representative_subjects": 12
+    },
+    "paired_results": {
+      "phenotype-to-record": {
+        "conditioned_log_loss": {
+          "estimate": 0.8849110342051681,
+          "high95": 0.9008816297328756,
+          "low95": 0.8709226594395222
+        },
+        "conditioned_minus_marginal": {
+          "estimate": -0.025220157741348014,
+          "high95": -0.017545482827621542,
+          "low95": -0.03292895198080025
+        },
+        "holdout_psus": 30,
+        "holdout_rows": 5853,
+        "marginal_log_loss": {
+          "estimate": 0.9101311919465161,
+          "high95": 0.9226715526928508,
+          "low95": 0.8998635740226796
+        }
+      },
+      "record-to-phenotype": {
+        "conditioned_log_loss": {
+          "estimate": 0.5219165089207733,
+          "high95": 0.5428978517260319,
+          "low95": 0.5037252667030682
+        },
+        "conditioned_minus_marginal": {
+          "estimate": -0.02522015774134791,
+          "high95": -0.017545482827621434,
+          "low95": -0.03292895198080014
+        },
+        "holdout_psus": 30,
+        "holdout_rows": 5853,
+        "marginal_log_loss": {
+          "estimate": 0.5471366666621211,
+          "high95": 0.5694828399340867,
+          "low95": 0.527903219458154
+        }
+      }
+    },
+    "phenopackets_round_trips": 10407,
+    "source_pins_sha256": "b9e3b0610a4b4ecc339b6df5e018becbdcf6e94c2d9474954d64b89ce69e7222",
+    "typed_fhir_values_both_releases": 124780
+  },
+  "cooperation_cotinine": {
+    "design": {
+      "adult_age_limits": [
+        20,
+        80
+      ],
+      "baseline_fields": [
+        "LBXCOT",
+        "LBXHCOT"
+      ],
+      "direct_outcomes": "Serum cotinine >= 10 ng/mL and serum hydroxycotinine >= 50 ng/mL",
+      "exam_rule": "Positive MEC/phlebotomy weight, adults 20+, positive serum cotinine and hydroxycotinine",
+      "fit": "NHANES 2017\u2013March 2020 pre-pandemic",
+      "holdout": "NHANES August 2021\u2013August 2023",
+      "loinc_codes": [
+        "10365-5",
+        "35140-3"
+      ],
+      "record_evidence": [
+        "absent",
+        "cotinine",
+        "hydroxycotinine",
+        "both"
+      ],
+      "report_categories": [
+        "never-smoker",
+        "former-smoker",
+        "current-smoker"
+      ],
+      "report_evidence": [
+        "absent",
+        "report"
+      ],
+      "report_fields": [
+        "SMQ020",
+        "SMQ040"
+      ],
+      "units": [
+        "ng/mL",
+        "ng/mL"
+      ],
+      "validation": "Disjoint survey waves, weighted paired log loss with stratified PSU resampling"
+    },
+    "exchange": {
+      "max_central_error": 2.220446049250313e-16,
+      "max_enumeration_error": 1.1102230246251565e-16,
+      "max_neutral_error": 1.1102230246251565e-16,
+      "message_checks": 26,
+      "neutral_controls": 4,
+      "programs": 78,
+      "queries": 78
+    },
+    "fit": {
+      "max_abs_error": 5.551115123125783e-17,
+      "models": 2,
+      "native_calls": 4,
+      "programs": 1
+    },
+    "heldout_results": {
+      "measure": {
+        "contrasts": {
+          "both_minus_absent": {
+            "estimate": -0.23070506277745426,
+            "high95": -0.2125302490533707,
+            "low95": -0.2532058588835554
+          },
+          "both_minus_cotinine": {
+            "estimate": -0.0022298030181393137,
+            "high95": 0.004884814807761921,
+            "low95": -0.008786269276243845
+          },
+          "both_minus_hydroxycotinine": {
+            "estimate": -0.07410235706324436,
+            "high95": -0.06003187457059842,
+            "low95": -0.09377907902956574
+          },
+          "cotinine_minus_absent": {
+            "estimate": -0.2284752597593149,
+            "high95": -0.2109997512153689,
+            "low95": -0.24893254960923938
+          },
+          "hydroxycotinine_minus_absent": {
+            "estimate": -0.1566027057142099,
+            "high95": -0.13870569212840927,
+            "low95": -0.1754149117015215
+          }
+        },
+        "heldout_subjects": 5513,
+        "independent_psus": 30,
+        "loss": {
+          "absent": {
+            "estimate": 0.886594894825017,
+            "high95": 0.9276360996274714,
+            "low95": 0.8505263785426826
+          },
+          "both": {
+            "estimate": 0.6558898320475628,
+            "high95": 0.6858891102910573,
+            "low95": 0.6287250091845815
+          },
+          "cotinine": {
+            "estimate": 0.658119635065702,
+            "high95": 0.6860350174451437,
+            "low95": 0.6316520484978336
+          },
+          "hydroxycotinine": {
+            "estimate": 0.7299921891108071,
+            "high95": 0.7685778547862545,
+            "low95": 0.6974233936373017
+          }
+        }
+      },
+      "report": {
+        "contrasts": {
+          "report_minus_absent": {
+            "estimate": -0.2307050627774544,
+            "high95": -0.2125302490533708,
+            "low95": -0.25320585888355557
+          }
+        },
+        "heldout_subjects": 5513,
+        "independent_psus": 30,
+        "loss": {
+          "absent": {
+            "estimate": 0.6778881747823348,
+            "high95": 0.7258922413441808,
+            "low95": 0.6355772837617446
+          },
+          "report": {
+            "estimate": 0.4471831120048805,
+            "high95": 0.4818339021476212,
+            "low95": 0.41330683830011006
+          }
+        }
+      }
+    },
+    "invalid_input_rejections": 2,
+    "masked_target_controls": 33078,
+    "order_invariance": 1,
+    "phenopackets_roundtrip": 13459,
+    "source_census": {
+      "L": {
+        "age_bands": {
+          "age-20-59": 2990,
+          "age-60-plus": 2523
+        },
+        "cotinine_ge_10_count": 1216,
+        "current_smoker_count": 643,
+        "hydroxycotinine_ge_50_count": 832,
+        "interview_unknown_or_incomplete": 7,
+        "missing_or_incoherent_cotinine": 272,
+        "outside_age_or_weight_scope": 6141,
+        "paired": 5513,
+        "positive_weight_psus": 30,
+        "survey_weight": "WTPH2YR"
+      },
+      "P": {
+        "age_bands": {
+          "age-20-59": 5031,
+          "age-60-plus": 2915
+        },
+        "cotinine_ge_10_count": 1934,
+        "current_smoker_count": 1105,
+        "hydroxycotinine_ge_50_count": 1203,
+        "interview_unknown_or_incomplete": 4,
+        "missing_or_incoherent_cotinine": 594,
+        "outside_age_or_weight_scope": 7016,
+        "paired": 7946,
+        "positive_weight_psus": 49,
+        "survey_weight": "WTMECPRP"
+      }
+    },
+    "source_pins_sha256": "32340259f21d2ac92b65e100d534d9271600a2366a82ae0e65638c27f8f963a8",
+    "synthetic_admission": {
+      "R4": {
+        "observations": 12,
+        "receipt_sha256": "dd81470f8a664cf252b99ba87122eaed6fc0e58400a63ac4186382a49d34a68f",
+        "status": "conformant",
+        "subjects": 6,
+        "validator": "7.0.10"
+      },
+      "R5": {
+        "observations": 12,
+        "receipt_sha256": "87e96444bc54a2ba57562a11a7b692ecbcb1e002ef6428f4f65855fc3a062e2e",
+        "status": "conformant",
+        "subjects": 6,
+        "validator": "7.0.10"
+      }
+    },
+    "thresholds": {
+      "age-20-59": [
+        "10",
+        "50"
+      ],
+      "age-60-plus": [
+        "10",
+        "50"
+      ]
+    },
+    "typed_r4_r5_values": 53836
+  },
+  "cooperation_dental": {
+    "cross_subject_rejections": 1,
+    "design": {
+      "availability_regimes": [
+        "exact",
+        "coarse",
+        "absent"
+      ],
+      "coarsened_interview": {
+        "coarse-0": "good or better",
+        "coarse-1": "fair or poor"
+      },
+      "coarsened_record": {
+        "coarse-0": "28",
+        "coarse-1": "fewer than 28"
+      },
+      "count_bands": [
+        "0\u201319",
+        "20\u201327",
+        "28"
+      ],
+      "dental_count": "Permanent teeth explicitly recorded as present at 28 fully assessed non-third-molar positions",
+      "fit": "NHANES 2015\u20132016",
+      "holdout": "NHANES 2017\u2013March 2020",
+      "question": "Self-rated health of teeth and gums (OHQ845)",
+      "response_categories": [
+        "good-or-better",
+        "fair",
+        "poor"
+      ],
+      "score": "Cross-wave survey-weighted log loss and paired stratified PSU uncertainty on the same held-out participants"
+    },
+    "exchange": {
+      "exact_queries": 114,
+      "max_central_error": 1.6653345369377348e-16,
+      "max_enumeration_error": 2.220446049250313e-16,
+      "max_neutral_error": 5.551115123125783e-17,
+      "message_checks": 36,
+      "neutral_controls": 6,
+      "programs": 111
+    },
+    "fit": {
+      "max_abs_error": 5.551115123125783e-17,
+      "models": 3,
+      "native_calls": 6,
+      "programs": 1
+    },
+    "heldout_results": {
+      "phenotype-to-record": {
+        "coarse_minus_absent": {
+          "estimate": -0.029663090410122394,
+          "high95": -0.023974358496551457,
+          "low95": -0.03495970464190717
+        },
+        "exact_minus_absent": {
+          "estimate": -0.033211552576258546,
+          "high95": -0.026596375422232955,
+          "low95": -0.039110594591196965
+        },
+        "exact_minus_coarse": {
+          "estimate": -0.003548462166136153,
+          "high95": -0.0007139187738599429,
+          "low95": -0.006595934707594343
+        },
+        "heldout_subjects": 7039,
+        "independent_psus": 49,
+        "loss": {
+          "absent": {
+            "estimate": 0.8723147081193287,
+            "high95": 0.8941805270006746,
+            "low95": 0.8491747838967106
+          },
+          "coarse": {
+            "estimate": 0.8426516177092064,
+            "high95": 0.8642284408524957,
+            "low95": 0.8223697774581599
+          },
+          "exact": {
+            "estimate": 0.8391031555430699,
+            "high95": 0.8603470065311238,
+            "low95": 0.8182731374159284
+          }
+        }
+      },
+      "record-to-phenotype": {
+        "coarse_minus_absent": {
+          "estimate": -0.024757245166570418,
+          "high95": -0.020150560782147792,
+          "low95": -0.02951613352494662
+        },
+        "exact_minus_absent": {
+          "estimate": -0.0332115525762585,
+          "high95": -0.026596375422232914,
+          "low95": -0.03911059459119691
+        },
+        "exact_minus_coarse": {
+          "estimate": -0.00845430740968808,
+          "high95": -0.005093399870152923,
+          "low95": -0.011807001982365761
+        },
+        "heldout_subjects": 7039,
+        "independent_psus": 49,
+        "loss": {
+          "absent": {
+            "estimate": 0.6810662711568605,
+            "high95": 0.7084691243529112,
+            "low95": 0.6551970721700965
+          },
+          "coarse": {
+            "estimate": 0.6563090259902901,
+            "high95": 0.685614084730537,
+            "low95": 0.6280800894459369
+          },
+          "exact": {
+            "estimate": 0.647854718580602,
+            "high95": 0.6760376204136337,
+            "low95": 0.6202224238688075
+          }
+        }
+      }
+    },
+    "masked_target_controls": 42234,
+    "phenopacket_descriptor_controls": 6,
+    "phenopackets_roundtrip": 11612,
+    "representative_fhir_admission": {
+      "R4": {
+        "profile": "http://hl7.org/fhir/StructureDefinition/Bundle|4.0.1",
+        "receipt_sha256": "a8662d9dde171119467251e73bc77d1ec15880c72f52fce9128a6418868af496",
+        "status": "conformant",
+        "subjects": 6,
+        "validator": "7.0.10"
+      },
+      "R5": {
+        "profile": "http://hl7.org/fhir/StructureDefinition/Bundle|5.0.0",
+        "receipt_sha256": "dee5106b84e243a6edf9d32c5efe4430459bde54edee3571d024a8ee7898a3bc",
+        "status": "conformant",
+        "subjects": 6,
+        "validator": "7.0.10"
+      }
+    },
+    "source_census": {
+      "I": {
+        "incomplete_assessed_dentition": 898,
+        "no_explicit_rating": 3,
+        "outside_adult_exam_scope": 4497,
+        "paired": 4573
+      },
+      "P": {
+        "incomplete_assessed_dentition": 1497,
+        "no_explicit_rating": 8,
+        "outside_adult_exam_scope": 7016,
+        "paired": 7039
+      }
+    },
+    "source_pins_sha256": "90f87b47803060ee22fba0c43ced827ddec9190ed98cb74a917b47b3dd821f60",
+    "typed_r4_r5_values": 23224
+  },
+  "cooperation_glycemia": {
+    "design": {
+      "categories": [
+        "no",
+        "borderline",
+        "yes"
+      ],
+      "fit": "NHANES 2017\u2013March 2020",
+      "holdout": "NHANES August 2021\u2013August 2023",
+      "phenotype": "Three explicit DIQ010 interview answers",
+      "record": "Measured glycohemoglobin percentage, classified by age-band tercile boundaries learned only from the fit wave",
+      "report_related_hpo": "HP:0000819",
+      "route": "Mask the target, run sender and recipient graphs separately, compare to centralized native inference",
+      "score": "Held-out design-weighted log loss, interval from repeated paired PSU resampling"
+    },
+    "exchange": {
+      "exact_queries": 60,
+      "max_central_error": 1.1102230246251565e-16,
+      "max_enumeration_error": 1.1102230246251565e-16,
+      "message_checks": 18,
+      "programs": 57
+    },
+    "fit": {
+      "max_abs_error": 5.551115123125783e-17,
+      "models": 3,
+      "native_calls": 6,
+      "programs": 1
+    },
+    "masked_target_controls": 11534,
+    "paired_results": {
+      "phenotype-to-record": {
+        "conditioned_log_loss": {
+          "estimate": 0.9905045854774146,
+          "high95": 1.004489351450035,
+          "low95": 0.9739866805360954
+        },
+        "conditioned_minus_marginal": {
+          "estimate": -0.12144068784952984,
+          "high95": -0.10809608668427984,
+          "low95": -0.13465874731951866
+        },
+        "held_out": 5767,
+        "independent_psus": 30,
+        "marginal_log_loss": {
+          "estimate": 1.1119452733269446,
+          "high95": 1.1202042130171443,
+          "low95": 1.103057171912845
+        }
+      },
+      "record-to-phenotype": {
+        "conditioned_log_loss": {
+          "estimate": 0.34130301206031144,
+          "high95": 0.37177945211341384,
+          "low95": 0.3107811068500563
+        },
+        "conditioned_minus_marginal": {
+          "estimate": -0.12144068784952981,
+          "high95": -0.10809608668427981,
+          "low95": -0.13465874731951863
+        },
+        "held_out": 5767,
+        "independent_psus": 30,
+        "marginal_log_loss": {
+          "estimate": 0.46274369990984127,
+          "high95": 0.49219481685517613,
+          "low95": 0.43685304886312193
+        }
+      }
+    },
+    "phe_and_fhir_representatives": {
+      "cases": 6,
+      "fhir": {
+        "R4": {
+          "observations": 6,
+          "profile": "http://hl7.org/fhir/StructureDefinition/Bundle|4.0.1",
+          "receipt_sha256": "41d1204e70434d36903e07076ca2be0928a747f4217dc845263aa2e87725d0d8",
+          "status": "conformant",
+          "validator": "7.0.10"
+        },
+        "R5": {
+          "observations": 6,
+          "profile": "http://hl7.org/fhir/StructureDefinition/Bundle|5.0.0",
+          "receipt_sha256": "10085a44e93ddb954a62919e5808a951a40f9a57e5b94c0e95e81a9f76b3e306",
+          "status": "conformant",
+          "validator": "7.0.10"
+        }
+      },
+      "phenopackets_v2_descriptor": 6
+    },
+    "phenopacket_round_trips": 13843,
+    "pins_sha256": "62aa937aabe6b0242ddc650236da30796015c77632ae5e3230a37fb711a97ca5",
+    "record_cutoffs_by_age_band": {
+      "age-20-39": [
+        5.2,
+        5.5
+      ],
+      "age-40-59": [
+        5.4,
+        5.8
+      ],
+      "age-60-plus": [
+        5.6,
+        6.1
+      ]
+    },
+    "source_census": {
+      "L": {
+        "below_adult_scope": 4124,
+        "missing_eligible_lab_or_weight": 2042,
+        "paired": 5767
+      },
+      "P": {
+        "below_adult_scope": 6328,
+        "missing_eligible_lab_or_weight": 1151,
+        "no_explicit_interview_response": 5,
+        "paired": 8076
+      }
+    },
+    "typed_values_r4_r5": 27686
+  },
+  "cooperation_hearing": {
+    "design": {
+      "audiometry_fields": {
+        "left": "AUXU1K1L",
+        "right": "AUXU1K1R"
+      },
+      "eligible_age_bands": [
+        "age-12-19",
+        "age-70-plus"
+      ],
+      "exam_bands": [
+        "-10 to 15 dB HL",
+        "20 to 35 dB HL",
+        "40 dB HL or higher"
+      ],
+      "exam_evidence_regimes": [
+        "absent",
+        "left",
+        "right",
+        "bilateral"
+      ],
+      "fit": "NHANES 2009\u20132010",
+      "holdout": "NHANES 2017\u2013March 2020",
+      "interview_harmonization": {
+        "development": "AUQ131 asks about unaided hearing without a hearing aid",
+        "holdout": "AUQ054 also explicitly names personal amplifiers and other devices",
+        "shared_construct": "Six identically ordered reported categories of unaided hearing"
+      },
+      "loinc_codes": {
+        "left": "89016-0",
+        "right": "89017-8"
+      },
+      "report_bands": [
+        "excellent or good",
+        "little trouble",
+        "moderate trouble, a lot of trouble, or deaf"
+      ],
+      "report_evidence_regimes": [
+        "absent",
+        "interview"
+      ],
+      "score": "Paired design-weighted log loss with stratified PSU intervals on the same held-out participants"
+    },
+    "exchange": {
+      "max_central_error": 3.3306690738754696e-16,
+      "max_enumeration_error": 5.551115123125783e-16,
+      "max_neutral_error": 1.1102230246251565e-16,
+      "message_checks": 40,
+      "neutral_controls": 4,
+      "programs": 120,
+      "queries": 120
+    },
+    "fit": {
+      "max_abs_error": 1.3877787807814457e-17,
+      "models": 2,
+      "native_calls": 4,
+      "programs": 1
+    },
+    "heldout_results": {
+      "phenotype-to-record": {
+        "contrasts": {
+          "interview_minus_absent": {
+            "estimate": -0.08032170592642088,
+            "high95": -0.057491606589493226,
+            "low95": -0.10268447061455202
+          }
+        },
+        "heldout_subjects": 2672,
+        "independent_psus": 49,
+        "loss": {
+          "absent": {
+            "estimate": 0.9691008012393281,
+            "high95": 1.017349250890403,
+            "low95": 0.9140924747983942
+          },
+          "interview": {
+            "estimate": 0.8887790953129072,
+            "high95": 0.9399045203588098,
+            "low95": 0.8300374685701529
+          }
+        }
+      },
+      "record-to-phenotype": {
+        "contrasts": {
+          "bilateral_minus_absent": {
+            "estimate": -0.08032170592642064,
+            "high95": -0.057491606589493004,
+            "low95": -0.10268447061455184
+          },
+          "bilateral_minus_left": {
+            "estimate": -0.01151170651855315,
+            "high95": -0.002227505541384583,
+            "low95": -0.02064741633582189
+          },
+          "bilateral_minus_right": {
+            "estimate": -0.014297602834469087,
+            "high95": -0.00728826251872313,
+            "low95": -0.020760672130791916
+          },
+          "left_minus_absent": {
+            "estimate": -0.06880999940786749,
+            "high95": -0.046710398866203366,
+            "low95": -0.0907837872644281
+          },
+          "right_minus_absent": {
+            "estimate": -0.06602410309195156,
+            "high95": -0.04659396164281733,
+            "low95": -0.08532046268383492
+          }
+        },
+        "heldout_subjects": 2672,
+        "independent_psus": 49,
+        "loss": {
+          "absent": {
+            "estimate": 0.600434351548765,
+            "high95": 0.641405283397301,
+            "low95": 0.559100518895722
+          },
+          "bilateral": {
+            "estimate": 0.5201126456223444,
+            "high95": 0.562586427835377,
+            "low95": 0.47131515872549395
+          },
+          "left": {
+            "estimate": 0.5316243521408974,
+            "high95": 0.5721997627401758,
+            "low95": 0.4861000869257399
+          },
+          "right": {
+            "estimate": 0.5344102484568134,
+            "high95": 0.5785410041663803,
+            "low95": 0.484655510310204
+          }
+        }
+      }
+    },
+    "invalid_input_rejections": 2,
+    "masked_target_controls": 16032,
+    "order_invariance": 1,
+    "phenopacket_descriptor_controls": 4,
+    "phenopackets_roundtrip": 4730,
+    "representative_fhir_admission": {
+      "R4": {
+        "profile": "http://hl7.org/fhir/StructureDefinition/Bundle|4.0.1",
+        "projected_thresholds": 8,
+        "receipt_sha256": "c5fcfade4ecdf8e6f79f546e9d339363d4f7efe0f51fa6a51a1701cb51002239",
+        "status": "conformant",
+        "subjects": 4,
+        "validator": "7.0.10"
+      },
+      "R5": {
+        "profile": "http://hl7.org/fhir/StructureDefinition/Bundle|5.0.0",
+        "projected_thresholds": 8,
+        "receipt_sha256": "db95f12f22161ad6263dc132d1bf1f3f2ceb9af637c2e0396d8dcdab7a54f2ef",
+        "status": "conformant",
+        "subjects": 4,
+        "validator": "7.0.10"
+      }
+    },
+    "source_census": {
+      "F": {
+        "groups": {
+          "age-12-19": 1209,
+          "age-70-plus": 849
+        },
+        "incomplete_or_unmeasured_bilateral_exam": 309,
+        "no_explicit_interview_answer": 1,
+        "outside_shared_age_and_weight_scope": 8169,
+        "paired": 2058,
+        "positive_weight_psus": 31
+      },
+      "P": {
+        "groups": {
+          "age-12-19": 1608,
+          "age-70-plus": 1064
+        },
+        "incomplete_or_unmeasured_bilateral_exam": 686,
+        "outside_shared_age_and_weight_scope": 12202,
+        "paired": 2672,
+        "positive_weight_psus": 49
+      }
+    },
+    "source_pins_sha256": "39bc9b1db53328e740ad0c44785bb2be3522c77ab604386264986cceef4f952b",
+    "typed_r4_r5_values": 18920
+  },
+  "cooperation_lipids": {
+    "design": {
+      "adult_age_limits": [
+        20,
+        80
+      ],
+      "baseline_fields": [
+        "LBXTC",
+        "LBDHDD"
+      ],
+      "direct_outcomes": "Non-HDL cholesterol (TC - HDL >= 160 mg/dL) and direct HDL split at development age-band median",
+      "exam_rule": "Positive MEC/phlebotomy weight, adults 20+, positive serum total cholesterol and HDL with TC > HDL",
+      "fit": "NHANES 2017\u2013March 2020 pre-pandemic",
+      "holdout": "NHANES August 2021\u2013August 2023",
+      "loinc_codes": [
+        "2093-3",
+        "2085-9"
+      ],
+      "record_evidence": [
+        "absent",
+        "non_hdl",
+        "hdl",
+        "both"
+      ],
+      "report_categories": [
+        "no-reported-high-cholesterol",
+        "reported-high-cholesterol"
+      ],
+      "report_evidence": [
+        "absent",
+        "report"
+      ],
+      "report_fields": [
+        "BPQ080"
+      ],
+      "units": [
+        "mg/dL",
+        "mg/dL"
+      ],
+      "validation": "Disjoint survey waves, weighted paired log loss with stratified PSU resampling"
+    },
+    "exchange": {
+      "max_central_error": 2.220446049250313e-16,
+      "max_enumeration_error": 1.6653345369377348e-16,
+      "max_neutral_error": 2.220446049250313e-16,
+      "message_checks": 24,
+      "neutral_controls": 4,
+      "programs": 72,
+      "queries": 72
+    },
+    "fit": {
+      "max_abs_error": 1.3877787807814457e-17,
+      "models": 2,
+      "native_calls": 4,
+      "programs": 1
+    },
+    "heldout_results": {
+      "measure": {
+        "contrasts": {
+          "both_minus_absent": {
+            "estimate": -0.015175108899559274,
+            "high95": -0.007391404436716279,
+            "low95": -0.02301156124871269
+          },
+          "both_minus_hdl": {
+            "estimate": -0.012546795270076556,
+            "high95": -0.0052998530393926074,
+            "low95": -0.019654539282211052
+          },
+          "both_minus_non_hdl": {
+            "estimate": -0.0014973037533540735,
+            "high95": 0.001282929916233211,
+            "low95": -0.003775604757442603
+          },
+          "hdl_minus_absent": {
+            "estimate": -0.002628313629482716,
+            "high95": 0.0009603169831126737,
+            "low95": -0.0059511029266461355
+          },
+          "non_hdl_minus_absent": {
+            "estimate": -0.013677805146205198,
+            "high95": -0.005923597718113184,
+            "low95": -0.021182674343543782
+          }
+        },
+        "heldout_subjects": 5465,
+        "independent_psus": 30,
+        "loss": {
+          "absent": {
+            "estimate": 0.601911519592987,
+            "high95": 0.6167270453083721,
+            "low95": 0.5852577943021556
+          },
+          "both": {
+            "estimate": 0.5867364106934276,
+            "high95": 0.6056164832252151,
+            "low95": 0.5672843651857706
+          },
+          "hdl": {
+            "estimate": 0.5992832059635042,
+            "high95": 0.61343113845283,
+            "low95": 0.5842558651859274
+          },
+          "non_hdl": {
+            "estimate": 0.5882337144467817,
+            "high95": 0.6073871526012758,
+            "low95": 0.56844966983735
+          }
+        }
+      },
+      "report": {
+        "contrasts": {
+          "report_minus_absent": {
+            "estimate": -0.015175108899559303,
+            "high95": -0.007391404436716315,
+            "low95": -0.023011561248712713
+          }
+        },
+        "heldout_subjects": 5465,
+        "independent_psus": 30,
+        "loss": {
+          "absent": {
+            "estimate": 1.2354419910524816,
+            "high95": 1.253388609675173,
+            "low95": 1.2172829379733139
+          },
+          "report": {
+            "estimate": 1.2202668821529228,
+            "high95": 1.2406305949160832,
+            "low95": 1.1997859719918476
+          }
+        }
+      }
+    },
+    "invalid_input_rejections": 2,
+    "masked_target_controls": 32790,
+    "order_invariance": 1,
+    "phenopackets_roundtrip": 13333,
+    "source_census": {
+      "L": {
+        "age_bands": {
+          "age-20-59": 2971,
+          "age-60-plus": 2494
+        },
+        "interview_unknown_or_incomplete": 33,
+        "missing_or_incoherent_lipids": 294,
+        "non_hdl_ge_160_count": 1289,
+        "outside_age_or_weight_scope": 6141,
+        "paired": 5465,
+        "positive_weight_psus": 30,
+        "reported_high_cholesterol_yes": 2271,
+        "survey_weight": "WTPH2YR"
+      },
+      "P": {
+        "age_bands": {
+          "age-20-59": 5000,
+          "age-60-plus": 2868
+        },
+        "interview_unknown_or_incomplete": 53,
+        "missing_or_incoherent_lipids": 623,
+        "non_hdl_ge_160_count": 1799,
+        "outside_age_or_weight_scope": 7016,
+        "paired": 7868,
+        "positive_weight_psus": 49,
+        "reported_high_cholesterol_yes": 2843,
+        "survey_weight": "WTMECPRP"
+      }
+    },
+    "source_pins_sha256": "654842370cf58395f35b17af7d072bfff9dd27f140dee696f043e6acdafc4d11",
+    "synthetic_admission": {
+      "R4": {
+        "observations": 12,
+        "receipt_sha256": "fedc0df970a799d901426eff9c8ac8ddd250492e18b8686ba197106b56c6f30e",
+        "status": "conformant",
+        "subjects": 6,
+        "validator": "7.0.10"
+      },
+      "R5": {
+        "observations": 12,
+        "receipt_sha256": "e217ababea33bad13a1c4ed2c5a96267ea92cedbfec74d8487ca4c4caac75799",
+        "status": "conformant",
+        "subjects": 6,
+        "validator": "7.0.10"
+      }
+    },
+    "thresholds": {
+      "age-20-59": [
+        "160",
+        "50"
+      ],
+      "age-60-plus": [
+        "160",
+        "52"
+      ]
+    },
+    "typed_r4_r5_values": 53332
+  },
+  "cooperation_ordered_bp": {
+    "design": {
+      "fit": "NHANES 2017\u2013March 2020",
+      "holdout": "NHANES August 2021\u2013August 2023",
+      "measurement_interval_seconds": 60,
+      "phenotype_categories": [
+        "no-reported-notification",
+        "reported-but-not-on-two-visits",
+        "reported-on-at-least-two-visits"
+      ],
+      "phenotype_source_fields": [
+        "BPQ020",
+        "BPQ030"
+      ],
+      "phenotype_to_record": "Third reading given the first zero, one, or two readings and optional interview category",
+      "record_to_phenotype": "Interview category given the first zero, one, two, or three complete readings",
+      "research_systolic_boundary": 125,
+      "score": "Participant-disjoint, design-weighted log loss and paired stratified PSU intervals",
+      "source_fields": [
+        "BPXOSY1",
+        "BPXOSY2",
+        "BPXOSY3"
+      ]
+    },
+    "exchange": {
+      "max_central_error": 4.440892098500626e-16,
+      "max_enumeration_error": 3.3306690738754696e-16,
+      "max_neutral_error": 1.3877787807814457e-17,
+      "message_checks": 86,
+      "neutral_separator_checks": 2,
+      "programs": 210,
+      "queries": 210
+    },
+    "fit": {
+      "max_abs_error": 3.469446951953614e-18,
+      "models": 2,
+      "native_calls": 4,
+      "programs": 1
+    },
+    "heldout_results": {
+      "phenotype-to-record": {
+        "contrasts": {
+          "interview-after-0": {
+            "estimate": -0.02217207485177279,
+            "high95": -0.015219719939881115,
+            "low95": -0.02841337734015191
+          },
+          "interview-after-1": {
+            "estimate": -0.002262745970317542,
+            "high95": -0.0003015778843634699,
+            "low95": -0.004320128327317126
+          },
+          "interview-after-2": {
+            "estimate": -0.0007671780345118704,
+            "high95": 0.0013326770026573845,
+            "low95": -0.00297480473649928
+          }
+        },
+        "heldout_subjects": 5818,
+        "independent_psus": 30,
+        "loss": {
+          "0-0": {
+            "estimate": 0.6133795000172053,
+            "high95": 0.6213120385771412,
+            "low95": 0.6053571614233794
+          },
+          "0-1": {
+            "estimate": 0.5912074251654325,
+            "high95": 0.601202470062404,
+            "low95": 0.5821687310285487
+          },
+          "1-0": {
+            "estimate": 0.34783426903339776,
+            "high95": 0.3627705510982204,
+            "low95": 0.33347294276580725
+          },
+          "1-1": {
+            "estimate": 0.3455715230630802,
+            "high95": 0.35914497939345363,
+            "low95": 0.3329762522297844
+          },
+          "2-0": {
+            "estimate": 0.27772709998577605,
+            "high95": 0.2911871215442199,
+            "low95": 0.2641638555681202
+          },
+          "2-1": {
+            "estimate": 0.2769599219512642,
+            "high95": 0.28912017795489214,
+            "low95": 0.2642436679534399
+          }
+        }
+      },
+      "record-to-phenotype": {
+        "contrasts": {
+          "reading-1-vs-0": {
+            "estimate": -0.022559783428657894,
+            "high95": -0.015996259772074,
+            "low95": -0.029360746437021384
+          },
+          "reading-2-vs-1": {
+            "estimate": -0.0010723825028579649,
+            "high95": 0.0019537449405820115,
+            "low95": -0.003745598371882537
+          },
+          "reading-3-vs-0": {
+            "estimate": -0.024399343966027796,
+            "high95": -0.015894537729813966,
+            "low95": -0.03292873015305664
+          },
+          "reading-3-vs-2": {
+            "estimate": -0.0007671780345119531,
+            "high95": 0.0013326770026573058,
+            "low95": -0.0029748047364993617
+          }
+        },
+        "heldout_subjects": 5818,
+        "independent_psus": 30,
+        "loss": {
+          "0-0": {
+            "estimate": 0.6906149711157283,
+            "high95": 0.713647513037301,
+            "low95": 0.6692707205219047
+          },
+          "1-0": {
+            "estimate": 0.6680551876870704,
+            "high95": 0.6903832799581308,
+            "low95": 0.6474290890694685
+          },
+          "2-0": {
+            "estimate": 0.6669828051842127,
+            "high95": 0.6916375747986285,
+            "low95": 0.6453992365811834
+          },
+          "3-0": {
+            "estimate": 0.6662156271497006,
+            "high95": 0.6899199022387967,
+            "low95": 0.6443852307103538
+          }
+        }
+      }
+    },
+    "invalid_input_rejections": 2,
+    "masked_observations": 58180,
+    "order_invariance": 1,
+    "phenopackets_roundtrip": 13414,
+    "source_census": {
+      "L": {
+        "age_bands": {
+          "age-20-49": 2248,
+          "age-50-plus": 3570
+        },
+        "no_complete_report_category": 24,
+        "outside_age_or_weight_scope": 5869,
+        "paired": 5818,
+        "positive_weight_psus": 30,
+        "unavailable_pressure_sequence": 222
+      },
+      "P": {
+        "age_bands": {
+          "age-20-49": 3515,
+          "age-50-plus": 4081
+        },
+        "no_complete_report_category": 23,
+        "outside_age_or_weight_scope": 7016,
+        "paired": 7596,
+        "positive_weight_psus": 49,
+        "unavailable_pressure_sequence": 925
+      }
+    },
+    "source_pins_sha256": "27f2607f91b6b669827f274a66a24569f6f13dc30e743b5e5bcc58230f336945",
+    "synthetic_admission": {
+      "R4": {
+        "observations": 18,
+        "receipt_sha256": "79f300c4c06cd8de584251dba02d936c268b9cc81fab31d0f55fe33a3f1e9944",
+        "status": "conformant",
+        "subjects": 6,
+        "validator": "7.0.10"
+      },
+      "R5": {
+        "observations": 18,
+        "receipt_sha256": "3df51b8fb8e5b339fc46255f6ca33ed6bc7334fb9cca7239e692e84c5c90ecf9",
+        "status": "conformant",
+        "subjects": 6,
+        "validator": "7.0.10"
+      }
+    },
+    "typed_r4_r5_values": 160968
+  },
+  "cooperation_renal": {
+    "design": {
+      "adult_age_limits": [
+        20,
+        80
+      ],
+      "baseline_fields": [
+        "URXUMS",
+        "URXUCR"
+      ],
+      "direct_outcomes": "Albumin-to-creatinine ratio (>= 30 mg/g albuminuria threshold) and urine creatinine split at development age-band median",
+      "exam_rule": "Positive MEC weight, adults 20+, positive recorded urine albumin (mg/L) and creatinine (mg/dL)",
+      "fit": "NHANES 2017\u2013March 2020 pre-pandemic",
+      "holdout": "NHANES August 2021\u2013August 2023",
+      "loinc_codes": [
+        "14957-5",
+        "2161-8"
+      ],
+      "record_evidence": [
+        "absent",
+        "ratio",
+        "creatinine",
+        "both"
+      ],
+      "report_categories": [
+        "no-reported-kidney-disease",
+        "reported-weak-failing-kidneys"
+      ],
+      "report_evidence": [
+        "absent",
+        "report"
+      ],
+      "report_fields": [
+        "KIQ022"
+      ],
+      "units": [
+        "mg/L",
+        "mg/dL"
+      ],
+      "validation": "Disjoint survey waves, MEC-weighted paired log loss with stratified PSU resampling"
+    },
+    "exchange": {
+      "max_central_error": 1.1102230246251565e-16,
+      "max_enumeration_error": 1.6653345369377348e-16,
+      "max_neutral_error": 1.1102230246251565e-16,
+      "message_checks": 24,
+      "neutral_controls": 4,
+      "programs": 72,
+      "queries": 72
+    },
+    "fit": {
+      "max_abs_error": 6.938893903907228e-18,
+      "models": 2,
+      "native_calls": 4,
+      "programs": 1
+    },
+    "heldout_results": {
+      "measure": {
+        "contrasts": {
+          "both_minus_absent": {
+            "estimate": -0.006456948499642511,
+            "high95": -0.0024231965420298362,
+            "low95": -0.010730675321036436
+          },
+          "both_minus_creatinine": {
+            "estimate": -0.005917444397209499,
+            "high95": -0.0016740541026439336,
+            "low95": -0.01035210372992414
+          },
+          "both_minus_ratio": {
+            "estimate": 0.0003944459447916692,
+            "high95": 0.0013039193601210172,
+            "low95": -0.00047694371808358843
+          },
+          "creatinine_minus_absent": {
+            "estimate": -0.000539504102433015,
+            "high95": 0.0003499059973474984,
+            "low95": -0.0013797035894201214
+          },
+          "ratio_minus_absent": {
+            "estimate": -0.0068513944444341815,
+            "high95": -0.002481154382652128,
+            "low95": -0.011437522528768541
+          }
+        },
+        "heldout_subjects": 5901,
+        "independent_psus": 30,
+        "loss": {
+          "absent": {
+            "estimate": 0.1203247659582171,
+            "high95": 0.13962354394984003,
+            "low95": 0.10115501447830802
+          },
+          "both": {
+            "estimate": 0.1138678174585746,
+            "high95": 0.13076969248255707,
+            "low95": 0.09715049383408057
+          },
+          "creatinine": {
+            "estimate": 0.11978526185578409,
+            "high95": 0.1388595823136575,
+            "low95": 0.10039811718579247
+          },
+          "ratio": {
+            "estimate": 0.11347337151378295,
+            "high95": 0.13022400040868218,
+            "low95": 0.09677011231166581
+          }
+        }
+      },
+      "report": {
+        "contrasts": {
+          "report_minus_absent": {
+            "estimate": -0.0064569484996426065,
+            "high95": -0.0024231965420299373,
+            "low95": -0.01073067532103653
+          }
+        },
+        "heldout_subjects": 5901,
+        "independent_psus": 30,
+        "loss": {
+          "absent": {
+            "estimate": 1.0156577232910522,
+            "high95": 1.0349478985039038,
+            "low95": 0.998865483063295
+          },
+          "report": {
+            "estimate": 1.00920077479141,
+            "high95": 1.0277519642742967,
+            "low95": 0.9927389361615431
+          }
+        }
+      }
+    },
+    "invalid_input_rejections": 2,
+    "masked_target_controls": 35406,
+    "order_invariance": 1,
+    "phenopackets_roundtrip": 14207,
+    "source_census": {
+      "L": {
+        "acr_ge_30_count": 719,
+        "age_bands": {
+          "age-20-59": 3223,
+          "age-60-plus": 2678
+        },
+        "interview_unknown_or_incomplete": 9,
+        "max_acr_formula_diff_vs_urdact": 0.005,
+        "missing_or_nonpositive_urine_chemistry": 154,
+        "outside_age_or_weight_scope": 5869,
+        "paired": 5901,
+        "positive_weight_psus": 30,
+        "reported_kidney_disease_yes": 212,
+        "survey_weight": "WTMEC2YR"
+      },
+      "P": {
+        "acr_ge_30_count": 1161,
+        "age_bands": {
+          "age-20-59": 5296,
+          "age-60-plus": 3010
+        },
+        "interview_unknown_or_incomplete": 13,
+        "max_acr_formula_diff_vs_urdact": 0.005,
+        "missing_or_nonpositive_urine_chemistry": 225,
+        "outside_age_or_weight_scope": 7016,
+        "paired": 8306,
+        "positive_weight_psus": 49,
+        "reported_kidney_disease_yes": 322,
+        "survey_weight": "WTMECPRP"
+      }
+    },
+    "source_pins_sha256": "1637740f7c5b163891b1e50b3fc028fa0ccc7224a0506954a9825953d9512b1c",
+    "synthetic_admission": {
+      "R4": {
+        "observations": 12,
+        "receipt_sha256": "0b8f6ea55ecd763e2db6367156dbd5474a78e868fa0f65be899e23a1b52fc7b5",
+        "status": "conformant",
+        "subjects": 6,
+        "validator": "7.0.10"
+      },
+      "R5": {
+        "observations": 12,
+        "receipt_sha256": "f4939ba8fb0f8bd69b1cef184eae19e4f5914a0ffde086469d8293d08fb5bda6",
+        "status": "conformant",
+        "subjects": 6,
+        "validator": "7.0.10"
+      }
+    },
+    "thresholds": {
+      "age-20-59": [
+        "30",
+        "123"
+      ],
+      "age-60-plus": [
+        "30",
+        "102"
+      ]
+    },
+    "typed_r4_r5_values": 56828
+  },
+  "cooperation_spirometry": {
+    "design": {
+      "adult_age_limits": [
+        20,
+        79
+      ],
+      "baseline_fields": [
+        "SPXNFEV1",
+        "SPXNFVC"
+      ],
+      "direct_outcomes": "FVC and the ratio of publisher best-test FEV1 and FVC, split at development age-band medians",
+      "exam_rule": "Completed first test and both FEV1 and FVC with grades A or B",
+      "fit": "NHANES 2009\u20132010",
+      "holdout": "NHANES 2011\u20132012",
+      "loinc_codes": [
+        "20157-4",
+        "19876-2"
+      ],
+      "record_evidence": [
+        "absent",
+        "ratio",
+        "volume",
+        "both"
+      ],
+      "report_categories": [
+        "no-reported-history",
+        "reported-history-not-current",
+        "reported-current"
+      ],
+      "report_evidence": [
+        "absent",
+        "report"
+      ],
+      "report_fields": [
+        "MCQ010",
+        "MCQ035"
+      ],
+      "validation": "Disjoint survey waves, MEC-weighted paired log loss with stratified PSU resampling"
+    },
+    "exchange": {
+      "max_central_error": 2.220446049250313e-16,
+      "max_enumeration_error": 2.220446049250313e-16,
+      "max_neutral_error": 1.1102230246251565e-16,
+      "message_checks": 26,
+      "neutral_controls": 4,
+      "programs": 78,
+      "queries": 78
+    },
+    "fit": {
+      "max_abs_error": 2.7755575615628914e-17,
+      "models": 2,
+      "native_calls": 4,
+      "programs": 1
+    },
+    "heldout_results": {
+      "measure": {
+        "contrasts": {
+          "both_minus_absent": {
+            "estimate": -0.004237178855861405,
+            "high95": 0.002474842421264815,
+            "low95": -0.010938102825535366
+          },
+          "both_minus_ratio": {
+            "estimate": -0.0035781825590563057,
+            "high95": 0.0012447467908190135,
+            "low95": -0.008413279078926653
+          },
+          "both_minus_volume": {
+            "estimate": -0.0012354520829029488,
+            "high95": 0.0038577893117148093,
+            "low95": -0.005724539073742272
+          },
+          "ratio_minus_absent": {
+            "estimate": -0.0006589962968050979,
+            "high95": 0.0029393516789520233,
+            "low95": -0.0038718542764891364
+          },
+          "volume_minus_absent": {
+            "estimate": -0.003001726772958456,
+            "high95": 0.0018114670806451542,
+            "low95": -0.007368886869337349
+          }
+        },
+        "heldout_subjects": 3709,
+        "independent_psus": 31,
+        "loss": {
+          "absent": {
+            "estimate": 0.5219966913047042,
+            "high95": 0.5911371136199249,
+            "low95": 0.45532674089406155
+          },
+          "both": {
+            "estimate": 0.5177595124488428,
+            "high95": 0.5874901686553008,
+            "low95": 0.4518486419774721
+          },
+          "ratio": {
+            "estimate": 0.521337695007899,
+            "high95": 0.5879669729025244,
+            "low95": 0.4553134460769565
+          },
+          "volume": {
+            "estimate": 0.5189949645317455,
+            "high95": 0.589721192231529,
+            "low95": 0.4509052821816232
+          }
+        }
+      },
+      "report": {
+        "contrasts": {
+          "report_minus_absent": {
+            "estimate": -0.00423717885586162,
+            "high95": 0.0024748424212645876,
+            "low95": -0.010938102825535577
+          }
+        },
+        "heldout_subjects": 3709,
+        "independent_psus": 31,
+        "loss": {
+          "absent": {
+            "estimate": 1.379127111309507,
+            "high95": 1.383682673773679,
+            "low95": 1.374791681737397
+          },
+          "report": {
+            "estimate": 1.3748899324536454,
+            "high95": 1.3816320422851454,
+            "low95": 1.3681050117518427
+          }
+        }
+      }
+    },
+    "invalid_input_rejections": 2,
+    "masked_target_controls": 22254,
+    "order_invariance": 1,
+    "phenopackets_roundtrip": 7870,
+    "source_census": {
+      "F": {
+        "age_bands": {
+          "age-20-49": 2425,
+          "age-50-79": 1736
+        },
+        "incomplete_or_lower_quality_exam": 1481,
+        "interview_unknown_or_incomplete": 21,
+        "outside_age_or_weight_scope": 4874,
+        "paired": 4161,
+        "positive_weight_psus": 31
+      },
+      "G": {
+        "age_bands": {
+          "age-20-49": 2186,
+          "age-50-79": 1523
+        },
+        "incomplete_or_lower_quality_exam": 1272,
+        "interview_unknown_or_incomplete": 12,
+        "outside_age_or_weight_scope": 4763,
+        "paired": 3709,
+        "positive_weight_psus": 31
+      }
+    },
+    "source_pins_sha256": "b461b0d17eec4b0715b61fd65dc34c09b50fed47414f754cbd3676b671eef20d",
+    "synthetic_admission": {
+      "R4": {
+        "observations": 12,
+        "receipt_sha256": "e43b068056be729e672199a04450ea7512f6f3c4fbe0c97bc64130227bee84a5",
+        "status": "conformant",
+        "subjects": 6,
+        "validator": "7.0.10"
+      },
+      "R5": {
+        "observations": 12,
+        "receipt_sha256": "18cf90eed362e32aacbce87c20f7ed7faf72cb9c2286aaf80078b4bc4f11c64c",
+        "status": "conformant",
+        "subjects": 6,
+        "validator": "7.0.10"
+      }
+    },
+    "thresholds": {
+      "age-20-49": [
+        "3077/3781",
+        "4143"
+      ],
+      "age-50-79": [
+        "684519/903898",
+        "3424.5"
+      ]
+    },
+    "typed_r4_r5_values": 31480
+  },
+  "cooperation_weight": {
+    "design": {
+      "adult_age_limits": [
+        20,
+        80
+      ],
+      "baseline_fields": [
+        "BMXBMI",
+        "BMXWAIST"
+      ],
+      "direct_outcomes": "Measured BMI >= 30 kg/m2 and central obesity waist >= 102 cm (men) / 88 cm (women)",
+      "exam_rule": "Positive MEC weight, adults 20+, positive measured BMI and waist circumference with complete valid self-reported height and weight",
+      "fit": "NHANES 2017\u2013March 2020 pre-pandemic",
+      "holdout": "NHANES August 2021\u2013August 2023",
+      "loinc_codes": [
+        "39156-5",
+        "56114-2"
+      ],
+      "record_evidence": [
+        "absent",
+        "bmi",
+        "waist",
+        "both"
+      ],
+      "report_categories": [
+        "not-reported-obese",
+        "reported-obese"
+      ],
+      "report_evidence": [
+        "absent",
+        "report"
+      ],
+      "report_fields": [
+        "WHD010",
+        "WHD020"
+      ],
+      "units": [
+        "kg/m2",
+        "cm"
+      ],
+      "validation": "Disjoint survey waves, weighted paired log loss with stratified PSU resampling"
+    },
+    "exchange": {
+      "max_central_error": 1.6653345369377348e-16,
+      "max_enumeration_error": 1.6653345369377348e-16,
+      "max_neutral_error": 1.1102230246251565e-16,
+      "message_checks": 24,
+      "neutral_controls": 4,
+      "programs": 72,
+      "queries": 72
+    },
+    "fit": {
+      "max_abs_error": 5.551115123125783e-17,
+      "models": 2,
+      "native_calls": 4,
+      "programs": 1
+    },
+    "heldout_results": {
+      "measure": {
+        "contrasts": {
+          "bmi_minus_absent": {
+            "estimate": -0.4017863794966915,
+            "high95": -0.3810516684345255,
+            "low95": -0.41843475771108796
+          },
+          "both_minus_absent": {
+            "estimate": -0.40962493105799425,
+            "high95": -0.3898705689496547,
+            "low95": -0.4264340614374519
+          },
+          "both_minus_bmi": {
+            "estimate": -0.007838551561302807,
+            "high95": -0.004729945603695429,
+            "low95": -0.011019985586466944
+          },
+          "both_minus_waist": {
+            "estimate": -0.20211847004631386,
+            "high95": -0.17955753896131812,
+            "low95": -0.22031625324937482
+          },
+          "waist_minus_absent": {
+            "estimate": -0.20750646101168038,
+            "high95": -0.19284722616300184,
+            "low95": -0.22155030748322066
+          }
+        },
+        "heldout_subjects": 5647,
+        "independent_psus": 30,
+        "loss": {
+          "absent": {
+            "estimate": 0.6484335918264473,
+            "high95": 0.6611646312848332,
+            "low95": 0.6359005375619617
+          },
+          "bmi": {
+            "estimate": 0.24664721232975587,
+            "high95": 0.2724368468362184,
+            "low95": 0.2235652001351206
+          },
+          "both": {
+            "estimate": 0.238808660768453,
+            "high95": 0.2641594714245029,
+            "low95": 0.2175192701447521
+          },
+          "waist": {
+            "estimate": 0.44092713081476675,
+            "high95": 0.4622778491592599,
+            "low95": 0.42044367959285495
+          }
+        }
+      },
+      "report": {
+        "contrasts": {
+          "report_minus_absent": {
+            "estimate": -0.40962493105799425,
+            "high95": -0.38987056894965466,
+            "low95": -0.4264340614374519
+          }
+        },
+        "heldout_subjects": 5647,
+        "independent_psus": 30,
+        "loss": {
+          "absent": {
+            "estimate": 1.090425359771288,
+            "high95": 1.1032775435526592,
+            "low95": 1.075673299815676
+          },
+          "report": {
+            "estimate": 0.6808004287132938,
+            "high95": 0.7028396884206324,
+            "low95": 0.6624974777130048
+          }
+        }
+      }
+    },
+    "invalid_input_rejections": 2,
+    "masked_target_controls": 33882,
+    "order_invariance": 1,
+    "phenopackets_roundtrip": 13415,
+    "source_census": {
+      "L": {
+        "age_bands": {
+          "age-20-59": 3088,
+          "age-60-plus": 2559
+        },
+        "measured_bmi_obese_count": 2290,
+        "measured_central_obesity_count": 3462,
+        "missing_or_incoherent_body_measures": 319,
+        "missing_or_incoherent_self_report": 98,
+        "outside_age_or_weight_scope": 5869,
+        "paired": 5647,
+        "positive_weight_psus": 30,
+        "reported_obese_count": 1998,
+        "survey_weight": "WTMEC2YR"
+      },
+      "P": {
+        "age_bands": {
+          "age-20-59": 4975,
+          "age-60-plus": 2793
+        },
+        "measured_bmi_obese_count": 3317,
+        "measured_central_obesity_count": 4718,
+        "missing_or_incoherent_body_measures": 507,
+        "missing_or_incoherent_self_report": 269,
+        "outside_age_or_weight_scope": 7016,
+        "paired": 7768,
+        "positive_weight_psus": 49,
+        "reported_obese_count": 2922,
+        "survey_weight": "WTMECPRP"
+      }
+    },
+    "source_pins_sha256": "d7f2ade208bf567c6a995876ae898d4463f527eaecf77ba2220e56953e270d64",
+    "synthetic_admission": {
+      "R4": {
+        "observations": 8,
+        "receipt_sha256": "1edf3ce42fb2d3d023f105e60cd704584509ff4f4dd9f36636fb7709cb588adf",
+        "status": "conformant",
+        "subjects": 4,
+        "validator": "7.0.10"
+      },
+      "R5": {
+        "observations": 8,
+        "receipt_sha256": "89944e92084f20fb09e844baf75847c4df1ca0d4d939ca826423dbc03930b8e8",
+        "status": "conformant",
+        "subjects": 4,
+        "validator": "7.0.10"
+      }
+    },
+    "thresholds": {
+      "age-20-59": [
+        "30",
+        "102",
+        "88"
+      ],
+      "age-60-plus": [
+        "30",
+        "102",
+        "88"
+      ]
+    },
+    "typed_r4_r5_values": 53660
+  },
+  "cumulative_gnn_programs": 2229,
+  "fhir": {
+    "alternatives": {
+      "inherited_verified_base_pairs": 7,
+      "inherited_verified_operational_paths": 9,
+      "verified_operational_paths": 9
+    },
+    "attempted_exact_pairs": 9,
+    "attempted_targets": 9,
+    "authority": {
+      "core_manifest_sha256": "209ee095badf37de53aacd1a888a3e7a7fca6fa18ba32951432f58045b32745a",
+      "current_core_release": {
+        "status": "trial-use",
+        "version": "5.0.0"
+      },
+      "entity_name_use": {
+        "captured_hl7_editions": {
+          "1.0.0": "2.0.0",
+          "2.0.0": "2.0.0",
+          "2.1.0": "2.0.0",
+          "3.0.0": "2.0.0",
+          "3.1.0": "2.0.0",
+          "4.0.0": "2.0.0",
+          "5.0.0": "2.0.0",
+          "5.1.0": "2.0.0",
+          "5.2.0": "2.0.0",
+          "5.3.0": "2.0.0",
+          "5.4.0": "3.0.0",
+          "5.5.0": "3.0.0",
+          "6.0.0": "3.0.0",
+          "6.0.1": "3.0.0",
+          "6.0.2": "3.0.0",
+          "6.1.0": "3.0.0",
+          "6.2.0": "3.0.0",
+          "6.3.0": "3.0.0",
+          "6.4.0": "3.0.0",
+          "6.5.0": "3.0.0",
+          "7.0.0": "3.0.0",
+          "7.0.1": "3.0.0",
+          "7.1.0": "3.0.0",
+          "7.2.0": "3.0.0",
+          "7.3.0": "3.0.0",
+          "7.4.0": "3.0.0",
+          "7.5.0": "3.0.0"
+        },
+        "current_extension": {
+          "binding": "http://terminology.hl7.org/ValueSet/v3-EntityNameUseR2",
+          "canonical": "http://hl7.org/fhir/StructureDefinition/iso21090-EN-use",
+          "sha256": "3bfba237da1f1b8e6ead318bd332486e1eb030b3526eed03221ff31e967a5cf8",
+          "version": "5.4.1"
+        },
+        "exact_version_available_in_captured_editions": false,
+        "required_binding": "http://terminology.hl7.org/ValueSet/v3-EntityNameUseR2|4.0.1"
+      },
+      "fresh_bounds": {
+        "authority_sha256": "0b982979fa15451ab10658f2d6aa217e66de055cbdccc056a7fbc72ea5dea8e5",
+        "batch_domain": {
+          "binding": "http://hl7.org/fhir/ValueSet/bundle-type|5.0.0",
+          "codes": [
+            "document",
+            "message",
+            "transaction",
+            "transaction-response",
+            "batch",
+            "batch-response",
+            "history",
+            "searchset",
+            "collection",
+            "subscription-notification"
+          ],
+          "intersection": [],
+          "required_pattern": "bundle"
+        },
+        "draft_lineage": {
+          "6.0.0-ballot5": {
+            "batch_type": "bundle",
+            "history_patch_discriminator": null
+          },
+          "6.0.0-snapshot1": {
+            "batch_type": "bundle",
+            "history_patch_discriminator": null
+          }
+        },
+        "entity_name_use": {
+          "comparison_expansion_total": 19,
+          "comparison_version": "3.0.0",
+          "exact_expansion_http_status": 422,
+          "exact_version": "4.0.1"
+        },
+        "guidance": {
+          "R4": {
+            "allowed_context": [
+              {
+                "expression": "PlanDefinition",
+                "type": "element"
+              }
+            ],
+            "minimum": 1,
+            "required_location": "GuidanceResponse.extension:cdsHooksEndpoint"
+          },
+          "R5": {
+            "allowed_context": [
+              {
+                "expression": "PlanDefinition",
+                "type": "element"
+              }
+            ],
+            "minimum": 1,
+            "required_location": "GuidanceResponse.extension:cdsHooksEndpoint"
+          }
+        },
+        "history": {
+          "available_http_methods": [
+            "GET",
+            "HEAD",
+            "POST",
+            "PUT",
+            "DELETE",
+            "PATCH"
+          ],
+          "declared_allowed_methods": [
+            "DELETE",
+            "GET",
+            "PUT"
+          ],
+          "published_slices": {
+            "delete": {
+              "max": "*",
+              "method": "DELETE"
+            },
+            "get": {
+              "max": "*",
+              "method": "GET"
+            },
+            "patch": {
+              "max": "0",
+              "method": null
+            },
+            "post": {
+              "max": "0",
+              "method": "POST"
+            },
+            "put": {
+              "max": "*",
+              "method": "PUT"
+            }
+          }
+        }
+      },
+      "latest_stable_validator": "7.0.10",
+      "manifest_sha256": "5a5b0495e06a9ef2fdb76510ef04f3b98d4efad28971779c23985e5ee6d5394a",
+      "post19_focus": {
+        "active_mass_panel_terms": {
+          "cholesterol": {
+            "authority_sha256": "11a71eb73aca8daa85ece48c38e2194c6e76671b3ff3bb0b06509f8b928a75b2",
+            "code": "2093-3",
+            "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+            "property": "MCnc",
+            "status": "ACTIVE"
+          },
+          "hdlcholesterol": {
+            "authority_sha256": "6c3750a847c1fa942ef44be0b1f9df9f6eb4b53173062b9e7e1e670c761e62b8",
+            "code": "2085-9",
+            "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma",
+            "property": "MCnc",
+            "status": "ACTIVE"
+          },
+          "ldlcholesterol": {
+            "authority_sha256": "0cbd6abc786c3ef365bbfbe333ccc8b7276a6c9b537b22f212b5e687507c5303",
+            "code": "18262-6",
+            "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay",
+            "property": "MCnc",
+            "status": "ACTIVE"
+          },
+          "triglyceride": {
+            "authority_sha256": "45a0ca3d9bd93e0a2063707271e40e057965127164e925af86d002fe85076ca3",
+            "code": "2571-8",
+            "display": "Triglyceride [Mass/volume] in Serum or Plasma",
+            "property": "MCnc",
+            "status": "ACTIVE"
+          }
+        },
+        "direct_ldl_allowed_bindings": {
+          "R4": {
+            "authority_sha256": "0c683f8680108b12a5c7d2f741ec297781a3482fe9bfec4788d1bb2cfc3cf7a3",
+            "codes": [
+              "13457-7",
+              "18262-6"
+            ],
+            "value_set": "http://hl7.org/fhir/ValueSet/ldlcholesterol-codes",
+            "version": "4.0.1"
+          },
+          "R5": {
+            "authority_sha256": "13faaf2d0122463d76cd436bbc3a0dbabdd609ba27ca453066435a4c3be63c62",
+            "codes": [
+              "13457-7",
+              "18262-6"
+            ],
+            "value_set": "http://hl7.org/fhir/ValueSet/lipid-ldl-codes",
+            "version": "5.0.0"
+          }
+        },
+        "exposure_risk_successor": {
+          "authority_sha256": "1ae35dbf79a294ac7b9359ed650e1d25048b980454c28843f4103905a86a28cb",
+          "canonical": "http://hl7.org/fhir/StructureDefinition/allergyintolerance-substanceExposureRisk",
+          "exact_expression": "substanceExposureRisk.exists() and code.empty()",
+          "exact_version": "4.0.1",
+          "successor_host_guard": "AllergyIntolerance.code.empty()",
+          "successor_version": "5.4.1"
+        },
+        "manifest_sha256": "32930963a2f2df87ff019d27a14702df38ea9a9a901a41e4dca353abfc1e68f3",
+        "published_display_probes": {
+          "2085-9": {
+            "accepted": false,
+            "authority_sha256": "a87fc34adaf1f9d00fadeba5d0afe84780938468a7908e6bf3e5c28d9373c9e4",
+            "fixed_or_pattern_display": "HDL Cholesterol"
+          },
+          "35200-5": {
+            "accepted": false,
+            "authority_sha256": "09e835ede21866426415ea7ac291f95228f3b0e284d22765260b8408e3eba616",
+            "fixed_or_pattern_display": "Cholesterol [Moles/\u200bvolume] in Serum or Plasma"
+          },
+          "35217-9": {
+            "accepted": false,
+            "authority_sha256": "3b8c90fd80ac56e9df7d9a060b8118a48b71cf9218e50e04b96ad0dcd21adc66",
+            "fixed_or_pattern_display": "Triglyceride [Moles/\u200bvolume] in Serum or Plasma"
+          }
+        },
+        "publisher_component_sha256": {
+          "R4/cholesterol": "c2cdd2b57eed12e4f8d9d9fc863e0bec54b4c25f7b3342513c16fd37b719bc7c",
+          "R4/hdlcholesterol": "1cd2281a80ea7d77bd2bb94f5e9c8afe1bed1c2659bd4f3c745f8318752f01e4",
+          "R4/ldlcholesterol": "309260b22f1b36785387fca8511450f2f60fc60f2c95e666a15742c5c96a121d",
+          "R4/triglyceride": "b8e5a8cc945babbeaf676e56bc2f9d9d1dcd102e0e397c85dd66fee321d7eecf",
+          "R5/cholesterol": "459e9e64035745b3534c0ce43342456e119f9b7ea3b29bcb82e4cd3bb86d016b",
+          "R5/hdlcholesterol": "6702f706e313dca4f347f0f710f80fb246350c52bd868c4a3c9dc9efa14c9c4b",
+          "R5/ldlcholesterol": "e090866faf8a3765bf9f76797e0698eb200376e8c003aee482f003a0d2993e8c",
+          "R5/triglyceride": "203b2094bac8c8f62cb4132efeebe2af43b3575b699c82ef5186dd87f9faea0b"
+        }
+      },
+      "post20_successors": {
+        "entity_name_use_tx": {
+          "or_accepted": true,
+          "unversioned_expansion_total": 19,
+          "unversioned_expansion_version": "3.0.0",
+          "versioned_401_http_status": 422,
+          "zzinvalid_accepted": false
+        },
+        "extensions": {
+          "allergyintolerance-substanceExposureRisk": {
+            "artifact_sha256": "af9c5ca16c451d567882aba414250ee28c48d38467d8271e019823bd3be7f512",
+            "canonical": "http://hl7.org/fhir/StructureDefinition/allergyintolerance-substanceExposureRisk",
+            "context": [
+              {
+                "expression": "AllergyIntolerance",
+                "type": "element"
+              }
+            ],
+            "context_invariant": [
+              "AllergyIntolerance.code.empty()"
+            ],
+            "version": "5.4.1"
+          },
+          "cqf-cdsHooksEndpoint": {
+            "artifact_sha256": "7e428f093f42b97d3bf182609704bdb74322c6ea67fd7f3a706ecc7effadfa74",
+            "canonical": "http://hl7.org/fhir/StructureDefinition/cqf-cdsHooksEndpoint",
+            "context": [
+              {
+                "expression": "PlanDefinition",
+                "type": "element"
+              }
+            ],
+            "context_invariant": null,
+            "version": "5.4.1"
+          },
+          "iso21090-EN-use": {
+            "artifact_sha256": "c8387812cb0fbcc508faeb4d64bae4dacd0978850e32b3ce1b7ee3d961e618d0",
+            "canonical": "http://hl7.org/fhir/StructureDefinition/iso21090-EN-use",
+            "context": [
+              {
+                "expression": "HumanName",
+                "type": "element"
+              }
+            ],
+            "context_invariant": null,
+            "version": "5.4.1"
+          }
+        },
+        "manifest_sha256": "d6e8603ac7206e1fc50d79083f5164ff830875672676f088d94443e48b1a9007",
+        "package_bytes": 841888,
+        "package_id": "hl7.fhir.uv.extensions.r4",
+        "package_sha256": "6f8d9d176d3d84c7579892e3100fef8b51345e0f501bd6a85335a49ae4c761ac",
+        "package_url": "https://packages2.fhir.org/packages/hl7.fhir.uv.extensions.r4/5.4.1",
+        "package_version": "5.4.1"
+      },
+      "post21_r5_and_molar": {
+        "active_molar_panel_terms": {
+          "cholesterol": {
+            "authority_sha256": "b14b7b88f0d10a6a6bfb8898ac2de09c6e8cc2a82f2bd01bfaaa805f3685a0fd",
+            "code": "14647-2",
+            "display": "Cholesterol [Moles/volume] in Serum or Plasma",
+            "property": "SCnc",
+            "status": "ACTIVE"
+          },
+          "hdlcholesterol": {
+            "authority_sha256": "f377fd99531d77e0f30447c8c9238a431454a87e45039d4e03ea343500898465",
+            "code": "14646-4",
+            "display": "Cholesterol in HDL [Moles/volume] in Serum or Plasma",
+            "property": "SCnc",
+            "status": "ACTIVE"
+          },
+          "ldlcholesterol": {
+            "authority_sha256": "499340e9893ba1ac5b95413b2234734ed799964b0c2be0821321aa95470ada9d",
+            "code": "39469-2",
+            "display": "Cholesterol in LDL [Moles/volume] in Serum or Plasma by calculation",
+            "property": "SCnc",
+            "status": "ACTIVE"
+          },
+          "triglyceride": {
+            "authority_sha256": "c8831b8ac570d365667485c30d5a51d10bfd998b60fbfd7d4e8bf5d8e3f329fd",
+            "code": "14927-8",
+            "display": "Triglyceride [Moles/volume] in Serum or Plasma",
+            "property": "SCnc",
+            "status": "ACTIVE"
+          }
+        },
+        "extensions": {
+          "allergyintolerance-substanceExposureRisk": {
+            "artifact_sha256": "2612d19c112785d19213690e3d7264e03faf3c91436dc4a2b5118483d4c175c6",
+            "canonical": "http://hl7.org/fhir/StructureDefinition/allergyintolerance-substanceExposureRisk",
+            "context": [
+              {
+                "expression": "AllergyIntolerance",
+                "type": "element"
+              }
+            ],
+            "context_invariant": [
+              "AllergyIntolerance.code.empty()"
+            ],
+            "version": "5.4.1"
+          },
+          "cqf-cdsHooksEndpoint": {
+            "artifact_sha256": "2ee91ef5626160aa433400d4c3c6d7994f700af5a24bfb1099a074542c28e152",
+            "canonical": "http://hl7.org/fhir/StructureDefinition/cqf-cdsHooksEndpoint",
+            "context": [
+              {
+                "expression": "PlanDefinition",
+                "type": "element"
+              }
+            ],
+            "context_invariant": null,
+            "version": "5.4.1"
+          },
+          "iso21090-EN-use": {
+            "artifact_sha256": "ed05268572e60d6b7026ed42cc75911f407f487a7e14e3697f495d3362420ab6",
+            "canonical": "http://hl7.org/fhir/StructureDefinition/iso21090-EN-use",
+            "context": [
+              {
+                "expression": "HumanName",
+                "type": "element"
+              }
+            ],
+            "context_invariant": null,
+            "version": "5.4.1"
+          }
+        },
+        "manifest_sha256": "8fd38e9c3dbd818cff3cb9aaa603b57724609df8816c03d85b63a09c63f1d15f",
+        "package_bytes": 1340879,
+        "package_id": "hl7.fhir.uv.extensions.r5",
+        "package_sha256": "dcd32b9d791491718d772ebe808c20c59417bb7ba03fc4362c79de7656ffd86f",
+        "package_url": "https://packages2.fhir.org/packages/hl7.fhir.uv.extensions.r5/5.4.1",
+        "package_version": "5.4.1"
+      },
+      "publisher_and_installed_exact_parity": {
+        "R4/allergyintolerance-substanceExposureRisk": {
+          "canonical": "http://hl7.org/fhir/StructureDefinition/allergyintolerance-substanceExposureRisk",
+          "installed_package": "hl7.fhir.r4.core#4.0.1",
+          "installed_sha256": "af3a8bf2977fe03b0165525da73ecb28885155c9c4438e02dec6230dbb12a4f6",
+          "published_sha256": "8d7bd94c6d5bca12ebd64b96717ddf329e0140f16383d3c6338e9bca2772c4d8",
+          "published_url": "https://hl7.org/fhir/R4/extension-allergyintolerance-substanceexposurerisk.json",
+          "same_snapshot_differential_sha256": "42812dac9e321b14946ea283bddb97ced651d689adbf6681c1fd6636b88427ef",
+          "version": "4.0.1"
+        },
+        "R4/cdshooksguidanceresponse": {
+          "canonical": "http://hl7.org/fhir/StructureDefinition/cdshooksguidanceresponse",
+          "installed_package": "hl7.fhir.r4.core#4.0.1",
+          "installed_sha256": "61ea85568ce5f85bee6fa864dfa826f4d5aa0c0b723804f951a3578db86e85a1",
+          "published_sha256": "88af118fed7d283d64d447ea35cf7eeee8489e7a77236f9d0d40be63dfa6700e",
+          "published_url": "https://hl7.org/fhir/R4/cdshooksguidanceresponse.profile.json",
+          "same_snapshot_differential_sha256": "f348bbc7e3cc95d87614c9bdbf071120fe6680a565af055b41853104bbc22e3e",
+          "version": "4.0.1"
+        },
+        "R4/iso21090-EN-use": {
+          "canonical": "http://hl7.org/fhir/StructureDefinition/iso21090-EN-use",
+          "installed_package": "hl7.fhir.r4.core#4.0.1",
+          "installed_sha256": "f44e872b3cdc4db13403927348cc119235566272b4edd852bfd1becbf10d99ad",
+          "published_sha256": "1c5286e139fa5ca7780a2ca4228788a3eb09d754f3b3cabb7c61255aa2121143",
+          "published_url": "https://hl7.org/fhir/R4/extension-iso21090-en-use.json",
+          "same_snapshot_differential_sha256": "6ce40bedb3834fedab5b36d8082cfb3d00a5d106eb65d87b96096d93610aecb0",
+          "version": "4.0.1"
+        },
+        "R4/lipidprofile": {
+          "canonical": "http://hl7.org/fhir/StructureDefinition/lipidprofile",
+          "installed_package": "hl7.fhir.r4.core#4.0.1",
+          "installed_sha256": "07129b2ab6eef308f45357031c255eefaada844c6ba226fcf55c3d6690c59cce",
+          "published_sha256": "c3b985b181e5bf6193d3d3739bc669e8b0da0126ee43ea545f0985d4baec60b2",
+          "published_url": "https://hl7.org/fhir/R4/lipidprofile.profile.json",
+          "same_snapshot_differential_sha256": "9284934297ce3d8f6786db7af872fb1453e2dd1436d40a27571be4610d679159",
+          "version": "4.0.1"
+        },
+        "R5/batch-bundle": {
+          "canonical": "http://hl7.org/fhir/StructureDefinition/batch-bundle",
+          "installed_package": "hl7.fhir.r5.core#5.0.0",
+          "installed_sha256": "274ae9cefe0bdf332100c89177abfb9fa6bc3beedbf7271e5e3e3b582ed6ab0c",
+          "published_sha256": "28598d375f60c9f059f610e08dc908692220b3f4f123eb3e95803f2166aabdf3",
+          "published_url": "https://hl7.org/fhir/R5/batch-bundle.profile.json",
+          "same_snapshot_differential_sha256": "b368763cee8f064bb94846dbb8fdf932f80109e1afa66e2b4e11e9775ac107c7",
+          "version": "5.0.0"
+        },
+        "R5/cdshooksguidanceresponse": {
+          "canonical": "http://hl7.org/fhir/StructureDefinition/cdshooksguidanceresponse",
+          "installed_package": "hl7.fhir.r5.core#5.0.0",
+          "installed_sha256": "bd33a118498365c63dcfc3a6195a6f6ec579507619cb06082d02a67513a6658c",
+          "published_sha256": "6cde976bc1e820ff99e19f4e2bebf0a4044389e3de97348a4da22cbdb0451cb3",
+          "published_url": "https://hl7.org/fhir/R5/cdshooksguidanceresponse.profile.json",
+          "same_snapshot_differential_sha256": "36ec6045a1d5a8d61aef8e0b1f539f65dc6a48f90650f2744f4b0d75bc73c4c8",
+          "version": "5.0.0"
+        },
+        "R5/history-bundle": {
+          "canonical": "http://hl7.org/fhir/StructureDefinition/history-bundle",
+          "installed_package": "hl7.fhir.r5.core#5.0.0",
+          "installed_sha256": "088b67bb8693de1f82daa5c689d259a1be2bb3633583f9aeb5dd961c4acbb66a",
+          "published_sha256": "42a6e1c6a41b05d3d8560cdbfdbb079f8289df3f61fa7dd9ef14b21b0ef511e4",
+          "published_url": "https://hl7.org/fhir/R5/history-bundle.profile.json",
+          "same_snapshot_differential_sha256": "9f84ba29bea38f1da74a49f4e0d2f97f4cd7046897da6e86e35269e2b29040da",
+          "version": "5.0.0"
+        },
+        "R5/lipidprofile": {
+          "canonical": "http://hl7.org/fhir/StructureDefinition/lipidprofile",
+          "installed_package": "hl7.fhir.r5.core#5.0.0",
+          "installed_sha256": "196bc4cd651b75c44a4131b22c1ea33699b0de0544fe08912905c16722064233",
+          "published_sha256": "a8c89c214a1b9aaee9b58fa89c71c916c133f5136398295d535dc911e3f0d179",
+          "published_url": "https://hl7.org/fhir/R5/lipidprofile.profile.json",
+          "same_snapshot_differential_sha256": "8aac13d7af1e6d3fe855d442aef75406a0cd5b6e30c8a9e661ce58a5cfcdaf7c",
+          "version": "5.0.0"
+        },
+        "R5/subscription-notification-bundle": {
+          "canonical": "http://hl7.org/fhir/StructureDefinition/subscription-notification-bundle",
+          "installed_package": "hl7.fhir.r5.core#5.0.0",
+          "installed_sha256": "30a01d9c5bcfd09602d00e96b8affe85795a5c34be90f8d874cea731b80731d4",
+          "published_sha256": "61b99b8e4b4a8aa82e907d684593f048c7b0b8c1a2d16708c9528bc17ed42869",
+          "published_url": "https://hl7.org/fhir/R5/subscription-notification-bundle.profile.json",
+          "same_snapshot_differential_sha256": "20be582227a91d1051bc2a9d78edc87cd10b77ea31490fccf51040103a1758c1",
+          "version": "5.0.0"
+        }
+      },
+      "validator_sha256": "ffbde7e60e6a949a0bc6f73461732f06f47fad96e2df13bd95094c83e5143e37"
+    },
+    "baseline_targets": 933,
+    "correction_artifacts": 18,
+    "corrections_sha256": "8c5bc1249e35af06b66594dfc0929b2c2313aba1a562efbcb5c0d874b5a9d775",
+    "diagnostic_only": {
+      "attempted_pairs": 66,
+      "targets_with_conformant_diagnostic_pair": 9,
+      "verified_pairs": 66
+    },
+    "earlier_verified_targets": 924,
+    "fresh_verified_pairs": 0,
+    "fresh_verified_targets": 0,
+    "ledger_sha256": {
+      "diagnostic-R4-live.json": "a035b3c7afbd8d63295289826640354296130e3ce80e7229ffb8bce30df507d0",
+      "diagnostic-R5-live.json": "7baf568338ea9814ca11c88524ff047cb03b8a88e8fb714c20c612b02d51bc0b",
+      "exact-R4-live.json": "de4316ad6d3af825173faabf42bc6daece077eb97a7395329e28306511b88d60",
+      "exact-R4-offline.json": "12b818b5bf56ac03f21404b7dc2e5ebaabb29173b5f384540647c09e913d6d41",
+      "exact-R5-live.json": "ba62cd363c2e173a49dcea86196658d8b7d396c15e0d0f79b2279541fb02c0c5",
+      "exact-R5-offline.json": "5963535bed290017a48e96ab8c6830430fb1090df904b91665ee64d77957497e",
+      "official-successor-R5-live.json": "52f9a416958342501291cf8435ba6e19ca01d1b60d040eaf6fa78a8ff37645d6"
+    },
+    "matrix_sha256": "024a668ee9b794d438b95cece7c27b3e4f207e6b2eecc8919da56fb0915aef53",
+    "native_admission": {
+      "matrix_sha256": "024a668ee9b794d438b95cece7c27b3e4f207e6b2eecc8919da56fb0915aef53",
+      "native_cases": 62,
+      "programs": 5,
+      "suites": {
+        "diagnostic-R4": {
+          "cases": 14,
+          "dispositions": {
+            "conformant": 6,
+            "invalid": 6,
+            "mismatch": 2
+          },
+          "proof_sha256": "e7a865d3922f968a12df513546ce3fe073a5b0099a7dfe870de2a85f530bfafe"
+        },
+        "diagnostic-R5": {
+          "cases": 14,
+          "dispositions": {
+            "conformant": 6,
+            "invalid": 6,
+            "mismatch": 2
+          },
+          "proof_sha256": "3d32309274ff0ebf27d658831b86e250f796f0a2eea53df9984af1f02f9a3f37"
+        },
+        "exact-R4": {
+          "cases": 10,
+          "dispositions": {
+            "invalid": 7,
+            "manual_review": 1,
+            "mismatch": 2
+          },
+          "proof_sha256": "493e6d62e5f97aebb3681818b802168e1df5de92f420ad97d1249cc207c47d66"
+        },
+        "exact-R5": {
+          "cases": 12,
+          "dispositions": {
+            "invalid": 9,
+            "mismatch": 2,
+            "unresolved": 1
+          },
+          "proof_sha256": "38b5e7d85daae79565074a9c6bb32fbfc6e7062136ee9132cb5801404bea0bac"
+        },
+        "official-successor-R5": {
+          "cases": 12,
+          "dispositions": {
+            "conformant": 5,
+            "invalid": 5,
+            "mismatch": 2
+          },
+          "proof_sha256": "220f75b375c54d3b1ef511ebfde1aaf8e4a51bce81f0b1423fdc50154e4200e9"
+        }
+      }
+    },
+    "positional_subscription_diagnostic": {
+      "attempted_pairs": 10,
+      "correction": "R5/subscription-notification-bundle-position",
+      "target": "https://gnn.invalid/StructureDefinition/post17-subscription-position",
+      "verified_pairs": 10
+    },
+    "post18_diagnostic": {
+      "attempted_pairs": 17,
+      "profile_scopes": 5,
+      "repair_replay_sha256": "a3967c133473fbef8d27aba1c85356fc5e7be0b311e130a5f3f0d20ca9b38caf",
+      "verified_pairs": 17
+    },
+    "post19_diagnostic": {
+      "attempted_pairs": 18,
+      "profile_scopes": 3,
+      "repair_replay_sha256": "5a82109489c0ef0e9b2ab2a460f70fb11000d7de54823ebdad2ac93e61bceb26",
+      "verified_pairs": 18
+    },
+    "post20_official_successors": {
+      "host_context_controls": 1,
+      "official_successors_sha256": "42e9d854a5bc943cec1d65b25608ecd7e8a9f18b64d61065620a565d4f548c8e",
+      "package": "hl7.fhir.uv.extensions.r4#5.4.1",
+      "package_tree_sha256": "b7bc215156f2eb9a74f6479809d503b72b41cccc8af257ee071916ca62df3403",
+      "qualified_editions": [
+        "http://hl7.org/fhir/StructureDefinition/allergyintolerance-substanceExposureRisk|5.4.1",
+        "http://hl7.org/fhir/StructureDefinition/iso21090-EN-use|5.4.1"
+      ],
+      "qualifying_pairs": 4,
+      "verified_host_context_controls": 1,
+      "verified_qualifying_pairs": 4,
+      "wrappers_used": 0
+    },
+    "post21_molar_lipid_diagnostic": {
+      "attempted_pairs": 12,
+      "profile_scopes": 2,
+      "repair_replay_sha256": "4b255c47c49883e78cdaca69a5cd49a4187e26722acea6c970128d61bd6b644d",
+      "verified_pairs": 12
+    },
+    "post21_official_r5_successors": {
+      "host_context_controls": 1,
+      "official_successors_sha256": "d759edc6d0cbe866506d9ec5a12d14c10700958249e5d86f79af7fbe8cb33847",
+      "package": "hl7.fhir.uv.extensions.r5#5.4.1",
+      "package_tree_sha256": "e324dbb1092763e1e70d5a8366108afbf646d69f01ca6b8d0330694439b432fc",
+      "qualified_editions": [
+        "http://hl7.org/fhir/StructureDefinition/allergyintolerance-substanceExposureRisk|5.4.1",
+        "http://hl7.org/fhir/StructureDefinition/iso21090-EN-use|5.4.1"
+      ],
+      "qualifying_pairs": 4,
+      "verified_host_context_controls": 1,
+      "verified_qualifying_pairs": 4,
+      "wrappers_used": 0
+    },
+    "programs": 5,
+    "remaining": 9,
+    "remaining_at_start": 9,
+    "schema": "gnn-life-post21-fhir/v1",
+    "total_verified": 924
+  },
+  "field_replay": {
+    "batches": 314,
+    "cases": 158614,
+    "core_comparison": true,
+    "families": {
+      "beta_bernoulli": 14139,
+      "categorical": 61551,
+      "deterministic": 58378,
+      "dirichlet_categorical": 7081,
+      "gamma_poisson": 16095,
+      "gaussian": 1359,
+      "lognormal": 11
+    },
+    "field_count": 28239,
+    "julia": "1.13.4",
+    "manifest_sha256": "2d304cd1b6290ed8f93967fd8884713340dd86877f3a5ec66a14462d5a808403",
+    "maximum_absolute_error": 1.999999999998e-12,
+    "reproduced_summary_sha256": "bd0d9ec557a1a86fe5395c4270844915a4a83f11f518343273d3a11289feb395",
+    "roles": {
+      "anatomy_assigned": 2513,
+      "annotation_selected": 747,
+      "bounded_multiplicity": 3,
+      "code_token": 1835,
+      "comparison_annotation": 36737,
+      "constraint_absent": 648,
+      "constraint_equal": 652,
+      "constraint_pattern": 70,
+      "constraint_range": 12,
+      "count": 2,
+      "days_within_week": 1,
+      "discrete_time_hazard": 3,
+      "discriminator": 17,
+      "documentation": 2,
+      "encoded_source_value": 99,
+      "exact_packet_field": 52,
+      "finite_hierarchical_recording_model": 1,
+      "fixed_cardinality": 3760,
+      "fixed_value": 652,
+      "gamma_poisson_overdispersion": 1,
+      "heavy_tailed_binned_measurement": 1,
+      "identifier_form": 1453,
+      "local_reference_resolution": 4,
+      "logical_subclass_pair": 2,
+      "multiplicity": 9883,
+      "mutually_exclusive_wire_alternative": 74,
+      "observed_length": 6156,
+      "obsolete_term": 19060,
+      "occurrence": 13417,
+      "ordinal_severity": 2,
+      "ordinal_value": 638,
+      "positive_duration_component": 3,
+      "prohibited": 648,
+      "prohibited_field": 1,
+      "quality_assigned": 1943,
+      "rare_recorded_event": 1,
+      "recorded_cardinality": 1,
+      "reference_form": 2293,
+      "repeated_cardinality": 41,
+      "repeated_container": 1,
+      "reported_enum": 12,
+      "reported_indicator": 5,
+      "reported_measurement": 3,
+      "reported_nonnegative_integer": 11,
+      "schema_root": 944,
+      "sourced_comparative_link": 16833,
+      "structural_zero_measurement": 1,
+      "structured_value": 14739,
+      "time_of_day": 116,
+      "trait_presence": 19508,
+      "type_selection": 739,
+      "typed_structure": 190,
+      "value": 2084
+    },
+    "rxinfer": "6.1.0",
+    "status": {
+      "constraint_checked": 58378,
+      "native_verified": 100236
+    }
+  },
+  "local_ehr": {
+    "authority_license": "ODbL-1.0",
+    "modeling_scope": "Historical replay with state likelihoods estimated in a separate training partition. State is a relative hematocrit proxy. The validated timeline uses measurements with matching percent units and recognition in the pinned terminology context.",
+    "native": {
+      "enumeration_performed": true,
+      "matrix_sha256": "d8e2bfa7bf4695e88bb0418559986035b82d7bc46e11ee7401e64d2f1e84d426",
+      "numerical": {
+        "max_central_error": 0.0,
+        "max_enumeration_error": 2.609024107869118e-15,
+        "native_exact_queries": 42
+      },
+      "programs": 6,
+      "receipts_sha256": "acb5b19e7ee77ffde45c9cb2b8ce2dfa6bfa79ec2336d7d19e1c43e034477ac0",
+      "releases": [
+        "R4"
+      ],
+      "snapshots": 6
+    },
+    "profile_validation": {
+      "receipt_sha256": "f020ea298f548bbdd4c1cb2c1c656a0d987ca302ec6c943260efce4de9e425a6",
+      "required_profile": "http://hl7.org/fhir/StructureDefinition/Bundle|4.0.1",
+      "status": "conformant",
+      "suite": "MIMIC",
+      "validator": "7.0.10"
+    },
+    "reproduction": {
+      "native_with_enumeration_byte_identical": true,
+      "strict_core_programs": 6,
+      "strict_proof_sha256": "96f56a353d4f3d707097048ddc2cef7d6fb886e5fafbfbd6b99fe0a42519d5f5"
+    },
+    "scope": "One eligible subject-disjoint held-out encounter. Raw identities and shifted calendar origin are omitted.",
+    "selected_assays": 6,
+    "selected_lab_observations": 16,
+    "source": "https://physionet.org/content/mimic-iv-fhir-demo/2.1.0/",
+    "source_type": "Open-access de-identified R4 observations"
+  },
+  "native_reexecutions": {
+    "alcohol": {
+      "native_reproduced": true,
+      "sha256": "fe4421b12fabad0b927268115fc58cc9cfecb2f7705296325bc640c77a2c15d2"
+    },
+    "lipids": {
+      "native_reproduced": true,
+      "sha256": "c749c518db0085cc9ff87566f225d416ecac665118a9597375a1285edd143410"
+    }
+  },
+  "new_gnn_programs": 5,
+  "phenotype": {
+    "native": {
+      "calls": 360,
+      "maximum_oracle_error": 7.105427357601002e-15,
+      "models": 180,
+      "models_sha256": "51563605f21fee6b398247d5e26186deceedb863a5a8d205150a476795b2b0e4",
+      "programs": 2
+    },
+    "phenopacket_value_reconstructions": 65628,
+    "qualification": {
+      "direct_variables": 36,
+      "evaluated_by_study_role": {
+        "alcohol_frequency": 4,
+        "alcohol_quantity": 4,
+        "alcohol_use": 4,
+        "heavy_drinking": 24
+      },
+      "heldout_endpoint_rows": 65628,
+      "hierarchical_heldout_endpoint_rows": 33667,
+      "hierarchical_variables": 35,
+      "source_columns_inventoried": 11,
+      "source_outcome_channels_inventoried": 36,
+      "variables_evaluated": 36
+    },
+    "source_audit": {
+      "development_psu_disjoint": true,
+      "exact_uniform_predictions": [],
+      "heldout_score_mutations_detected": 36,
+      "independent_validation_wave": "L",
+      "mutated_heldout_values_fit_invariant": 65628,
+      "published_component_design": {
+        "L": {
+          "codebook_fields": 9,
+          "design_psus": 30,
+          "positive_weight_age_eligible": 6337,
+          "source_rows": 6337,
+          "survey_weight": "WTINT2YR"
+        },
+        "P": {
+          "codebook_fields": 11,
+          "design_psus": 49,
+          "positive_weight_age_eligible": 8965,
+          "source_rows": 8965,
+          "survey_weight": "WTINTPRP"
+        }
+      }
+    }
+  },
+  "phenotype_cvfitness": {
+    "native": {
+      "calls": 1020,
+      "maximum_oracle_error": 1.1368683772161603e-13,
+      "models": 510,
+      "models_sha256": "cf5be84dd404d88e02083984c4f088a0fd2da8121ab98851976f46ad0c20bbc3",
+      "programs": 4
+    },
+    "phenopacket_value_reconstructions": 141653,
+    "qualification": {
+      "direct_variables": 140,
+      "evaluated_by_study_role": {
+        "measured_task_performance": 105,
+        "published_test_workflow": 35
+      },
+      "heldout_endpoint_rows": 141653,
+      "hierarchical_heldout_endpoint_rows": 77433,
+      "hierarchical_variables": 88,
+      "source_columns_inventoried": 66,
+      "source_outcome_channels_inventoried": 205,
+      "variables_evaluated": 140
+    },
+    "source_audit": {
+      "development_psu_disjoint": true,
+      "exact_uniform_predictions": [],
+      "heldout_score_mutations_detected": 140,
+      "independent_validation_wave": "C",
+      "mutated_heldout_values_fit_invariant": 144772,
+      "published_component_design": {
+        "B": {
+          "codebook_fields": 66,
+          "design_psus": 30,
+          "positive_mec_weight_age_eligible": 5152,
+          "source_rows": 5152,
+          "survey_weight": "WTMEC2YR"
+        },
+        "C": {
+          "codebook_fields": 66,
+          "design_psus": 30,
+          "positive_mec_weight_age_eligible": 4663,
+          "source_rows": 4663,
+          "survey_weight": "WTMEC2YR"
+        }
+      }
+    }
+  },
+  "phenotype_depression": {
+    "native": {
+      "calls": 610,
+      "maximum_oracle_error": 3.552713678800501e-15,
+      "models": 305,
+      "models_sha256": "9ea92efd0a1c6dc74eeeaa9de15a3d917c49e8581ebefdafb31e1cccd8ec43a6",
+      "programs": 3
+    },
+    "phenopacket_value_reconstructions": 127727,
+    "qualification": {
+      "direct_variables": 47,
+      "evaluated_by_study_role": {
+        "depressive_symptom": 35,
+        "depressive_symptom_summary": 8,
+        "functional_impact": 4
+      },
+      "heldout_endpoint_rows": 127727,
+      "hierarchical_heldout_endpoint_rows": 91044,
+      "hierarchical_variables": 47,
+      "source_columns_inventoried": 11,
+      "source_outcome_channels_inventoried": 48,
+      "variables_evaluated": 47
+    },
+    "source_audit": {
+      "development_psu_disjoint": true,
+      "exact_uniform_predictions": [],
+      "heldout_score_mutations_detected": 47,
+      "independent_validation_wave": "L",
+      "mutated_heldout_values_fit_invariant": 129216,
+      "published_component_design": {
+        "L": {
+          "codebook_fields": 11,
+          "design_psus": 30,
+          "positive_weight_age_eligible": 6337,
+          "source_rows": 6337,
+          "survey_weight": "WTINT2YR"
+        },
+        "P": {
+          "codebook_fields": 11,
+          "design_psus": 49,
+          "positive_weight_age_eligible": 8965,
+          "source_rows": 8965,
+          "survey_weight": "WTINTPRP"
+        }
+      }
+    }
+  },
+  "phenotype_sleep": {
+    "native": {
+      "calls": 396,
+      "maximum_oracle_error": 3.552713678800501e-15,
+      "models": 198,
+      "models_sha256": "4f7417402aefe36109b169e3e574cf584bc306551af8f2cdfbd2cde30b0f348d",
+      "programs": 2
+    },
+    "phenopacket_value_reconstructions": 99964,
+    "qualification": {
+      "direct_variables": 32,
+      "evaluated_by_study_role": {
+        "derived_sleep_timing": 16,
+        "reported_sleep_duration": 16
+      },
+      "heldout_endpoint_rows": 99964,
+      "hierarchical_heldout_endpoint_rows": 59155,
+      "hierarchical_variables": 32,
+      "source_columns_inventoried": 11,
+      "source_outcome_channels_inventoried": 32,
+      "variables_evaluated": 32
+    },
+    "source_audit": {
+      "development_psu_disjoint": true,
+      "exact_uniform_predictions": [],
+      "heldout_score_mutations_detected": 32,
+      "independent_validation_wave": "L",
+      "mutated_heldout_values_fit_invariant": 99964,
+      "published_component_design": {
+        "L": {
+          "codebook_fields": 7,
+          "design_psus": 30,
+          "positive_weight_age_eligible": 6337,
+          "source_rows": 8501,
+          "survey_weight": "WTMEC2YR"
+        },
+        "P": {
+          "codebook_fields": 11,
+          "design_psus": 49,
+          "positive_weight_age_eligible": 8965,
+          "source_rows": 10195,
+          "survey_weight": "WTMECPRP"
+        }
+      }
+    }
+  },
+  "phenotype_smoking": {
+    "native": {
+      "calls": 234,
+      "maximum_oracle_error": 2.842170943040401e-14,
+      "models": 117,
+      "models_sha256": "edec6dd4d78155390db8ebfe27b5eee3b6fd8e1a0aeb112b3e2f6cfebc314fac",
+      "programs": 1
+    },
+    "phenopacket_value_reconstructions": 28665,
+    "qualification": {
+      "direct_variables": 21,
+      "evaluated_by_study_role": {
+        "reported_product_choice": 4,
+        "reported_smoking_quantity": 8,
+        "reported_smoking_status": 9
+      },
+      "heldout_endpoint_rows": 28665,
+      "hierarchical_heldout_endpoint_rows": 14553,
+      "hierarchical_variables": 20,
+      "source_columns_inventoried": 16,
+      "source_outcome_channels_inventoried": 22,
+      "variables_evaluated": 21
+    },
+    "source_audit": {
+      "development_psu_disjoint": true,
+      "exact_uniform_predictions": [],
+      "heldout_score_mutations_detected": 21,
+      "independent_validation_wave": "L",
+      "mutated_heldout_values_fit_invariant": 28688,
+      "published_component_design": {
+        "L": {
+          "codebook_fields": 9,
+          "design_psus": 30,
+          "positive_interview_weight_age_eligible": 9015,
+          "source_rows": 9015,
+          "survey_weight": "WTINT2YR"
+        },
+        "P": {
+          "codebook_fields": 16,
+          "design_psus": 49,
+          "positive_interview_weight_age_eligible": 11137,
+          "source_rows": 11137,
+          "survey_weight": "WTINTPRP"
+        }
+      }
+    }
+  },
+  "phenotype_urinary": {
+    "native": {
+      "calls": 234,
+      "maximum_oracle_error": 1.1102230246251565e-16,
+      "models": 117,
+      "models_sha256": "93799fa869fadc80069add91e14eda27ded562079ac9b92c4275e16f7e946a4f",
+      "programs": 1
+    },
+    "phenopacket_value_reconstructions": 63492,
+    "qualification": {
+      "direct_variables": 29,
+      "evaluated_by_study_role": {
+        "activity_impact": 4,
+        "dialysis_report": 2,
+        "kidney_condition_report": 4,
+        "leakage_amount": 3,
+        "leakage_frequency": 4,
+        "stress_leakage": 4,
+        "urge_leakage": 4,
+        "urinary_leakage": 4
+      },
+      "heldout_endpoint_rows": 63492,
+      "hierarchical_heldout_endpoint_rows": 26018,
+      "hierarchical_variables": 26,
+      "source_columns_inventoried": 18,
+      "source_outcome_channels_inventoried": 32,
+      "variables_evaluated": 29
+    },
+    "source_audit": {
+      "development_psu_disjoint": true,
+      "exact_uniform_predictions": [],
+      "heldout_score_mutations_detected": 29,
+      "independent_validation_wave": "L",
+      "mutated_heldout_values_fit_invariant": 63874,
+      "published_component_design": {
+        "L": {
+          "codebook_fields": 10,
+          "design_psus": 30,
+          "positive_weight_age_eligible": 6064,
+          "source_rows": 7809,
+          "survey_weight": "WTMEC2YR"
+        },
+        "P": {
+          "codebook_fields": 17,
+          "design_psus": 49,
+          "positive_weight_age_eligible": 8544,
+          "source_rows": 9232,
+          "survey_weight": "WTMECPRP"
+        }
+      }
+    }
+  },
+  "phenotype_weight": {
+    "native": {
+      "calls": 240,
+      "maximum_oracle_error": 4.547473508864641e-13,
+      "models": 120,
+      "models_sha256": "78ae2aa3a1000b7be4fbc53e06a2073d21a7411c1d50fef90652e5ee33cb0810",
+      "programs": 1
+    },
+    "phenopacket_value_reconstructions": 87464,
+    "qualification": {
+      "direct_variables": 28,
+      "evaluated_by_study_role": {
+        "reported_anthropometry": 24,
+        "reported_weight_control": 4
+      },
+      "heldout_endpoint_rows": 87464,
+      "hierarchical_heldout_endpoint_rows": 36106,
+      "hierarchical_variables": 24,
+      "source_columns_inventoried": 39,
+      "source_outcome_channels_inventoried": 28,
+      "variables_evaluated": 28
+    },
+    "source_audit": {
+      "development_psu_disjoint": true,
+      "exact_uniform_predictions": [],
+      "heldout_score_mutations_detected": 28,
+      "independent_validation_wave": "L",
+      "mutated_heldout_values_fit_invariant": 87464,
+      "published_component_design": {
+        "L": {
+          "codebook_fields": 5,
+          "design_psus": 30,
+          "positive_weight_age_eligible": 6337,
+          "source_rows": 8501,
+          "survey_weight": "WTMEC2YR"
+        },
+        "P": {
+          "codebook_fields": 39,
+          "design_psus": 49,
+          "positive_weight_age_eligible": 8965,
+          "source_rows": 10195,
+          "survey_weight": "WTMECPRP"
+        }
+      }
+    }
+  },
+  "registry": {
+    "baseline_source_variables": 125994,
+    "inputs": {
+      "post28/public/registry/summary.json": "e4189bb8442fc6f029d35a73374992f92c7d4d05380172f55b248a0cbf6d06be",
+      "post28/public/registry/variables.jsonl.gz": "4679a930ddbfdfc9dd2d03a15fa494e3bd955b93f5bffd8bcf11089c6fc6561b",
+      "post29/public/clinical/registry-bindings.json": "ed54d05f152add3acea628a31919fe28f8e5f383e60ab56683ee3d55c6f80c20",
+      "post29/public/clinical/source-field-status.json": "79eee4469880802fb78592614321a788d11b2178a447ab9bf0d463dddbc3a76f",
+      "post29/public/clinical/summary.json": "c749c518db0085cc9ff87566f225d416ecac665118a9597375a1285edd143410",
+      "post29/public/clinical/typed-projections.json": "8b1d6fa87b4ddf083d76e75752ef21367e6aaf177cfb18fad458ac7d384ea209",
+      "post29/public/clinical/variable-status.json": "25afbb80024e7d3e4fe595143a37e75f0460dbe6f7c458b2f11b829db16fbf2f",
+      "post29/public/phenotype/registry-bindings.json": "8c76a05de4c9dbd8b1f12bbab9b7a64c73a217ce8e4e9fe543bfb9c99e13c10f",
+      "post29/public/phenotype/source-field-status.json": "85eb544372d92c0f497a1647f33647327bae44102fb1353d27a956234f58cc8f",
+      "post29/public/phenotype/summary.json": "fe4421b12fabad0b927268115fc58cc9cfecb2f7705296325bc640c77a2c15d2",
+      "post29/public/phenotype/variable-status.json": "9dc7a322bc482d9640e27c8cecc9fd5841bc5c6ad807084d89f6735f09fb4e4f"
+    },
+    "inventory": {
+      "rows": 141189,
+      "sha256": "5a08c1302416edce886b59c0532becf51d621f545d0b9dceba1b17536028ad54",
+      "uncompressed_sha256": "fcd059dbc17f381e576a27f6f23f1bd6802b1244d3a9942e7b1fa649f4965100"
+    },
+    "lanes": {
+      "clinical": {
+        "attempted": 60,
+        "contexts": 114,
+        "qualified": 60,
+        "source_fields": 17
+      },
+      "phenotype": {
+        "attempted": 36,
+        "contexts": 71,
+        "qualified": 36,
+        "source_fields": 11
+      }
+    },
+    "namespace_statuses": {
+      "fhir": {
+        "deterministic_or_structural": 2984,
+        "held_out_outcome_context": 23,
+        "mapping_or_measured_context_only": 17,
+        "no_direct_empirical_identification": 25215
+      },
+      "phenotype": {
+        "constant_reported_state": 42,
+        "deterministic_or_structural": 36312,
+        "held_out_outcome_context": 3328,
+        "insufficient_independent_observations": 18700,
+        "mapping_or_measured_context_only": 588,
+        "no_direct_empirical_identification": 42837
+      },
+      "study": {
+        "constant_reported_state": 73,
+        "deterministic_or_structural": 308,
+        "held_out_outcome_context": 4786,
+        "insufficient_independent_observations": 3797,
+        "mapping_or_measured_context_only": 1290,
+        "no_direct_empirical_identification": 889
+      }
+    },
+    "new_outcome_variables": [
+      "phenotype:nhanes:alcohol:v1:age-18-39:alq111-ever-drank",
+      "phenotype:nhanes:alcohol:v1:age-18-39:alq121-drinking-frequency",
+      "phenotype:nhanes:alcohol:v1:age-18-39:alq130-drinks-per-day",
+      "phenotype:nhanes:alcohol:v1:age-18-39:alq142-heavy-frequency",
+      "phenotype:nhanes:alcohol:v1:age-18-39:alq151-daily-heavy",
+      "phenotype:nhanes:alcohol:v1:age-18-39:alq170-past-month-any",
+      "phenotype:nhanes:alcohol:v1:age-18-39:alq170-past-month-count",
+      "phenotype:nhanes:alcohol:v1:age-18-39:alq270-rapid-any",
+      "phenotype:nhanes:alcohol:v1:age-18-39:alq280-eight-plus-any",
+      "phenotype:nhanes:alcohol:v1:age-18-plus:alq111-ever-drank",
+      "phenotype:nhanes:alcohol:v1:age-18-plus:alq121-drinking-frequency",
+      "phenotype:nhanes:alcohol:v1:age-18-plus:alq130-drinks-per-day",
+      "phenotype:nhanes:alcohol:v1:age-18-plus:alq142-heavy-frequency",
+      "phenotype:nhanes:alcohol:v1:age-18-plus:alq151-daily-heavy",
+      "phenotype:nhanes:alcohol:v1:age-18-plus:alq170-past-month-any",
+      "phenotype:nhanes:alcohol:v1:age-18-plus:alq170-past-month-count",
+      "phenotype:nhanes:alcohol:v1:age-18-plus:alq270-rapid-any",
+      "phenotype:nhanes:alcohol:v1:age-18-plus:alq280-eight-plus-any",
+      "phenotype:nhanes:alcohol:v1:age-40-59:alq111-ever-drank",
+      "phenotype:nhanes:alcohol:v1:age-40-59:alq121-drinking-frequency",
+      "phenotype:nhanes:alcohol:v1:age-40-59:alq130-drinks-per-day",
+      "phenotype:nhanes:alcohol:v1:age-40-59:alq142-heavy-frequency",
+      "phenotype:nhanes:alcohol:v1:age-40-59:alq151-daily-heavy",
+      "phenotype:nhanes:alcohol:v1:age-40-59:alq170-past-month-any",
+      "phenotype:nhanes:alcohol:v1:age-40-59:alq170-past-month-count",
+      "phenotype:nhanes:alcohol:v1:age-40-59:alq270-rapid-any",
+      "phenotype:nhanes:alcohol:v1:age-40-59:alq280-eight-plus-any",
+      "phenotype:nhanes:alcohol:v1:age-60-plus:alq111-ever-drank",
+      "phenotype:nhanes:alcohol:v1:age-60-plus:alq121-drinking-frequency",
+      "phenotype:nhanes:alcohol:v1:age-60-plus:alq130-drinks-per-day",
+      "phenotype:nhanes:alcohol:v1:age-60-plus:alq142-heavy-frequency",
+      "phenotype:nhanes:alcohol:v1:age-60-plus:alq151-daily-heavy",
+      "phenotype:nhanes:alcohol:v1:age-60-plus:alq170-past-month-any",
+      "phenotype:nhanes:alcohol:v1:age-60-plus:alq170-past-month-count",
+      "phenotype:nhanes:alcohol:v1:age-60-plus:alq270-rapid-any",
+      "phenotype:nhanes:alcohol:v1:age-60-plus:alq280-eight-plus-any",
+      "study:nhanes:lipids-panel:age-20-39:composite-dyslipidemia",
+      "study:nhanes:lipids-panel:age-20-39:elevated-ldl-friedewald",
+      "study:nhanes:lipids-panel:age-20-39:elevated-ldl-nih2",
+      "study:nhanes:lipids-panel:age-20-39:friedewald-ldl",
+      "study:nhanes:lipids-panel:age-20-39:hdl-cholesterol",
+      "study:nhanes:lipids-panel:age-20-39:high-non-hdl-cholesterol",
+      "study:nhanes:lipids-panel:age-20-39:high-total-cholesterol",
+      "study:nhanes:lipids-panel:age-20-39:high-triglycerides",
+      "study:nhanes:lipids-panel:age-20-39:log-triglycerides",
+      "study:nhanes:lipids-panel:age-20-39:low-hdl-cholesterol",
+      "study:nhanes:lipids-panel:age-20-39:martin-hopkins-ldl",
+      "study:nhanes:lipids-panel:age-20-39:nih-ldl2",
+      "study:nhanes:lipids-panel:age-20-39:non-hdl-cholesterol",
+      "study:nhanes:lipids-panel:age-20-39:tc-hdl-ratio",
+      "study:nhanes:lipids-panel:age-20-39:total-cholesterol",
+      "study:nhanes:lipids-panel:age-20-plus:composite-dyslipidemia",
+      "study:nhanes:lipids-panel:age-20-plus:elevated-ldl-friedewald",
+      "study:nhanes:lipids-panel:age-20-plus:elevated-ldl-nih2",
+      "study:nhanes:lipids-panel:age-20-plus:friedewald-ldl",
+      "study:nhanes:lipids-panel:age-20-plus:hdl-cholesterol",
+      "study:nhanes:lipids-panel:age-20-plus:high-non-hdl-cholesterol",
+      "study:nhanes:lipids-panel:age-20-plus:high-total-cholesterol",
+      "study:nhanes:lipids-panel:age-20-plus:high-triglycerides",
+      "study:nhanes:lipids-panel:age-20-plus:log-triglycerides",
+      "study:nhanes:lipids-panel:age-20-plus:low-hdl-cholesterol",
+      "study:nhanes:lipids-panel:age-20-plus:martin-hopkins-ldl",
+      "study:nhanes:lipids-panel:age-20-plus:nih-ldl2",
+      "study:nhanes:lipids-panel:age-20-plus:non-hdl-cholesterol",
+      "study:nhanes:lipids-panel:age-20-plus:tc-hdl-ratio",
+      "study:nhanes:lipids-panel:age-20-plus:total-cholesterol",
+      "study:nhanes:lipids-panel:age-40-59:composite-dyslipidemia",
+      "study:nhanes:lipids-panel:age-40-59:elevated-ldl-friedewald",
+      "study:nhanes:lipids-panel:age-40-59:elevated-ldl-nih2",
+      "study:nhanes:lipids-panel:age-40-59:friedewald-ldl",
+      "study:nhanes:lipids-panel:age-40-59:hdl-cholesterol",
+      "study:nhanes:lipids-panel:age-40-59:high-non-hdl-cholesterol",
+      "study:nhanes:lipids-panel:age-40-59:high-total-cholesterol",
+      "study:nhanes:lipids-panel:age-40-59:high-triglycerides",
+      "study:nhanes:lipids-panel:age-40-59:log-triglycerides",
+      "study:nhanes:lipids-panel:age-40-59:low-hdl-cholesterol",
+      "study:nhanes:lipids-panel:age-40-59:martin-hopkins-ldl",
+      "study:nhanes:lipids-panel:age-40-59:nih-ldl2",
+      "study:nhanes:lipids-panel:age-40-59:non-hdl-cholesterol",
+      "study:nhanes:lipids-panel:age-40-59:tc-hdl-ratio",
+      "study:nhanes:lipids-panel:age-40-59:total-cholesterol",
+      "study:nhanes:lipids-panel:age-60-plus:composite-dyslipidemia",
+      "study:nhanes:lipids-panel:age-60-plus:elevated-ldl-friedewald",
+      "study:nhanes:lipids-panel:age-60-plus:elevated-ldl-nih2",
+      "study:nhanes:lipids-panel:age-60-plus:friedewald-ldl",
+      "study:nhanes:lipids-panel:age-60-plus:hdl-cholesterol",
+      "study:nhanes:lipids-panel:age-60-plus:high-non-hdl-cholesterol",
+      "study:nhanes:lipids-panel:age-60-plus:high-total-cholesterol",
+      "study:nhanes:lipids-panel:age-60-plus:high-triglycerides",
+      "study:nhanes:lipids-panel:age-60-plus:log-triglycerides",
+      "study:nhanes:lipids-panel:age-60-plus:low-hdl-cholesterol",
+      "study:nhanes:lipids-panel:age-60-plus:martin-hopkins-ldl",
+      "study:nhanes:lipids-panel:age-60-plus:nih-ldl2",
+      "study:nhanes:lipids-panel:age-60-plus:non-hdl-cholesterol",
+      "study:nhanes:lipids-panel:age-60-plus:tc-hdl-ratio",
+      "study:nhanes:lipids-panel:age-60-plus:total-cholesterol"
+    ],
+    "prior_inventory_rows": 141065,
+    "schema": "gnn-life-post29-calibration-registry/v1",
+    "scope": "Published measurements, source reporting, hierarchical estimates, single-wave gaps, and typed mappings retain their exact study scope.",
+    "statuses": {
+      "constant_reported_state": 115,
+      "deterministic_or_structural": 39604,
+      "held_out_outcome_context": 8137,
+      "insufficient_independent_observations": 22497,
+      "mapping_or_measured_context_only": 1895,
+      "no_direct_empirical_identification": 68941
+    }
+  },
+  "release": "2026.12.17.post29",
+  "runtime": {
+    "RxInfer": "6.1.0",
+    "checkout_scope": "Read-only pinned source export with baseline renderer patch.",
+    "core_patch_sha256": "518b6bbde49e689d073d1984ffef41130581fd92b24cd050fb194774d9a3070a",
+    "dependencies": {
+      "Generalized_Notation_Notation": {
+        "archive_sha256": "71e9d77acf047ff4d56c9d50f35ffc3bdea73f52062cde365bcee9d737acb7a0",
+        "revision": "846af627597517ea2a12d12734c5171e7c714b31",
+        "runtime_proof_sha256": "7b6d465417f80df3ee531bbf199b6121d09b041cff2d82f99ae84a2a8092f8eb",
+        "source_files": 1307
+      },
+      "gnn-orchestrate": {
+        "archive_sha256": "09f3f6345ef58cd1e75aee4689c8f19805f1270146ddd5934fac62c24410a33a",
+        "revision": "f73131338a51b6965c29c8c766585a759932938a",
+        "runtime_proof_sha256": "759cbe31fed3cb2c93c7a322f022d6b7b8fbbcc22e272c3a6c64de5fee3b4a19",
+        "source_files": 15
+      },
+      "gnn-router": {
+        "archive_sha256": "e8768404bfbd3a430570f22c38ca331d31398108948b21cad238b3ff0d6917f1",
+        "revision": "34af340492f5972c721bc3840742ba237436dc05",
+        "runtime_proof_sha256": "b7f27c85f5aac0e62bf5bfa7fe22713dfd4c9f14beb9e15c7486d51eb2ea457c",
+        "source_files": 15
+      }
+    },
+    "julia": "1.13.4",
+    "upstream_probe_tests": 245
+  },
+  "temporal": {
+    "enumeration_performed": true,
+    "matrix_sha256": "a9292d6cc1dfcb7c62bfa1a3ce1b97104a791fb10de940dc36819c73f7e7e72e",
+    "numerical": {
+      "cooperative_message_checks": 20,
+      "max_central_error": 1.7763568394002505e-15,
+      "max_enumeration_error": 2.4980018054066022e-15,
+      "max_r4_r5_error": 0.0,
+      "native_exact_queries": 492
+    },
+    "programs": 50,
+    "receipts_sha256": "316f3c7946040715886c4256a297f6ca9af6cb577e31162e36e01de315568552",
+    "releases": [
+      "R4",
+      "R5"
+    ],
+    "snapshots": 10
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "subject_id": "synthetic-drosophila",
+  "taxon_id": "NCBITaxon:7227",
+  "findings": [
+    {
+      "id": "drosophila-exam-1",
+      "term_id": "FBcv:0000416",
+      "status": "present",
+      "evidence_ids": [
+        "drosophila-source-1"
+      ]
+    }
+  ]
+}

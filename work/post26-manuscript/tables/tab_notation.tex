@@ -1,0 +1,27 @@
+\begin{tabular}{@{}lp{0.78\linewidth}@{}}
+\toprule
+Symbol & Meaning \\
+\midrule
+$J$ & JSON document; $V(J)$ its occurrence set and $r$ its root \\
+$b(v)$, $\pi(v)$, $\kappa(v)$ & ASCII token bytes, parent occurrence and key/index of occurrence $v$ \\
+$\mathrm{ptr}(v)$ & RFC 6901 JSON pointer from parent links \\
+$h(J)$ & SHA-256 digest of canonical reconstructed JSON \\
+$\Phi_R$ & base FHIR $R$ catalog binding from pointer to element and type \\
+$y_i$, $\theta$, $\sigma^2$ & observation, latent mean and observation variance \\
+$A_{o,s}$ & GNN observation likelihood matrix; column $s$ is $P(o\mid s)$ \\
+$B_{s',s,u}$ & GNN transition tensor; column $(s,u)$ is $P(s'\mid s,u)$ \\
+$C_o$, $D_s$ & outcome-preference vector and initial-state prior; $D\in\Delta(\mathcal{S})$ \\
+$q(s_t)$, $q^-(s_t)$ & filtering belief and one-step predicted belief over latent state $s_t$ \\
+$\mu_0,\tau_0^2$ & Normal prior mean and variance (possibly donor-derived) \\
+$\mu_n,\tau_n^2$ & Normal posterior mean and variance after $n$ observations \\
+$\mathbf{n},\boldsymbol{\alpha}$ & category count vector and Dirichlet prior/posterior parameter \\
+$m$, $m_b^\star$ & donor prior mass and tuned band-specific mass \\
+$w_i$ & survey design weight of held-out participant $i$ \\
+$\ell(\cdot)$ & log loss, coverage indicator or Brier score \\
+$x_M$, $x_P$ & measured record-scope and reported phenotype-scope variables \\
+$\mu_E(x_S)$ & exact separator message from evidence $E$ over separator scope $S$ \\
+$q_E(x_P)$ & receiver posterior query after combining message and local conditional \\
+$\mathcal{I}(X;Y)$ & mutual information between record and report scopes \\
+$\mathcal{Q}(\mathcal{P})$ & profile qualification tuple (witnesses, validator, package, disposition) \\
+\bottomrule
+\end{tabular}

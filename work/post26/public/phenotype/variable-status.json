@@ -1,0 +1,1538 @@
+[
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 3121
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 6272
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2929
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2836
+      }
+    },
+    "component": "SLQ",
+    "derived": "reported_weekday_sleep_hours",
+    "endpoint": "age-18-plus:sld012",
+    "label": "Weekday or workday sleep hours",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Recorded usual weekday or workday sleep hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLD012"
+    ],
+    "status": "evaluated",
+    "study_role": "reported_sleep_duration",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-18-plus:sld012"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 3129
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 6270
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2924
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2828
+      }
+    },
+    "component": "SLQ",
+    "derived": "reported_weekend_sleep_hours",
+    "endpoint": "age-18-plus:sld013",
+    "label": "Weekend sleep hours",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Recorded usual weekend sleep hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLD013"
+    ],
+    "status": "evaluated",
+    "study_role": "reported_sleep_duration",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-18-plus:sld013"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 3115
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 6250
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2919
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2822
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekend_minus_weekday_sleep_hours",
+    "endpoint": "age-18-plus:weekend-minus-weekday",
+    "label": "Weekend minus weekday sleep hours",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Difference between recorded weekend and weekday sleep hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLD012",
+      "SLD013"
+    ],
+    "status": "evaluated",
+    "study_role": "reported_sleep_duration",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-18-plus:weekend-minus-weekday"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [
+      "7 hours or more",
+      "Less than 7 hours"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 3121
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 6272
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2929
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2836
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekday_sleep_below_7h",
+    "endpoint": "age-18-plus:short-sleep-weekday",
+    "label": "Weekday sleep below 7 hours",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Weekday sleep below seven hours from recorded usual sleep hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLD012"
+    ],
+    "status": "evaluated",
+    "study_role": "reported_sleep_duration",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-18-plus:short-sleep-weekday"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 3102
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 6233
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2914
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2815
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekday_clock_sleep_hours",
+    "endpoint": "age-18-plus:weekday-clock-duration",
+    "label": "Derived weekday sleep duration from clock times",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived weekday sleep duration from recorded sleep and wake clock times",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLQ300",
+      "SLQ310"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_sleep_timing",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-18-plus:weekday-clock-duration"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 3102
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 6233
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2914
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2815
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekday_sleep_midpoint_clock_hours",
+    "endpoint": "age-18-plus:weekday-midpoint",
+    "label": "Derived weekday sleep midpoint clock time",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived weekday sleep midpoint clock time in hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLQ300",
+      "SLQ310"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_sleep_timing",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "clock hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-18-plus:weekday-midpoint"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 3109
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 6226
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2912
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2808
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekend_clock_sleep_hours",
+    "endpoint": "age-18-plus:weekend-clock-duration",
+    "label": "Derived weekend sleep duration from clock times",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived weekend sleep duration from recorded sleep and wake clock times",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLQ320",
+      "SLQ330"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_sleep_timing",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-18-plus:weekend-clock-duration"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 3109
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 6226
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2912
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2808
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekend_sleep_midpoint_clock_hours",
+    "endpoint": "age-18-plus:weekend-midpoint",
+    "label": "Derived weekend sleep midpoint clock time",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived weekend sleep midpoint clock time in hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLQ320",
+      "SLQ330"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_sleep_timing",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "clock hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-18-plus:weekend-midpoint"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1075
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1824
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 963
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 965
+      }
+    },
+    "component": "SLQ",
+    "derived": "reported_weekday_sleep_hours",
+    "endpoint": "age-18-39:sld012",
+    "label": "Weekday or workday sleep hours",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Recorded usual weekday or workday sleep hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLD012"
+    ],
+    "status": "evaluated",
+    "study_role": "reported_sleep_duration",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-18-39:sld012"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1074
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1821
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 961
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 962
+      }
+    },
+    "component": "SLQ",
+    "derived": "reported_weekend_sleep_hours",
+    "endpoint": "age-18-39:sld013",
+    "label": "Weekend sleep hours",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Recorded usual weekend sleep hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLD013"
+    ],
+    "status": "evaluated",
+    "study_role": "reported_sleep_duration",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-18-39:sld013"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1072
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1819
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 961
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 960
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekend_minus_weekday_sleep_hours",
+    "endpoint": "age-18-39:weekend-minus-weekday",
+    "label": "Weekend minus weekday sleep hours",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Difference between recorded weekend and weekday sleep hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLD012",
+      "SLD013"
+    ],
+    "status": "evaluated",
+    "study_role": "reported_sleep_duration",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-18-39:weekend-minus-weekday"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [
+      "7 hours or more",
+      "Less than 7 hours"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1075
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1824
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 963
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 965
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekday_sleep_below_7h",
+    "endpoint": "age-18-39:short-sleep-weekday",
+    "label": "Weekday sleep below 7 hours",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Weekday sleep below seven hours from recorded usual sleep hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLD012"
+    ],
+    "status": "evaluated",
+    "study_role": "reported_sleep_duration",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-18-39:short-sleep-weekday"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1068
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1815
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 960
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 961
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekday_clock_sleep_hours",
+    "endpoint": "age-18-39:weekday-clock-duration",
+    "label": "Derived weekday sleep duration from clock times",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived weekday sleep duration from recorded sleep and wake clock times",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLQ300",
+      "SLQ310"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_sleep_timing",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-18-39:weekday-clock-duration"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1068
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1815
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 960
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 961
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekday_sleep_midpoint_clock_hours",
+    "endpoint": "age-18-39:weekday-midpoint",
+    "label": "Derived weekday sleep midpoint clock time",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived weekday sleep midpoint clock time in hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLQ300",
+      "SLQ310"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_sleep_timing",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "clock hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-18-39:weekday-midpoint"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1070
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1808
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 959
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 958
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekend_clock_sleep_hours",
+    "endpoint": "age-18-39:weekend-clock-duration",
+    "label": "Derived weekend sleep duration from clock times",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived weekend sleep duration from recorded sleep and wake clock times",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLQ320",
+      "SLQ330"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_sleep_timing",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-18-39:weekend-clock-duration"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1070
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1808
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 959
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 958
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekend_sleep_midpoint_clock_hours",
+    "endpoint": "age-18-39:weekend-midpoint",
+    "label": "Derived weekend sleep midpoint clock time",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived weekend sleep midpoint clock time in hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLQ320",
+      "SLQ330"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_sleep_timing",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "clock hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-18-39:weekend-midpoint"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 988
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1718
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 903
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 888
+      }
+    },
+    "component": "SLQ",
+    "derived": "reported_weekday_sleep_hours",
+    "endpoint": "age-40-59:sld012",
+    "label": "Weekday or workday sleep hours",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Recorded usual weekday or workday sleep hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLD012"
+    ],
+    "status": "evaluated",
+    "study_role": "reported_sleep_duration",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-40-59:sld012"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 993
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1716
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 901
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 887
+      }
+    },
+    "component": "SLQ",
+    "derived": "reported_weekend_sleep_hours",
+    "endpoint": "age-40-59:sld013",
+    "label": "Weekend sleep hours",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Recorded usual weekend sleep hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLD013"
+    ],
+    "status": "evaluated",
+    "study_role": "reported_sleep_duration",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-40-59:sld013"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 987
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1711
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 898
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 885
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekend_minus_weekday_sleep_hours",
+    "endpoint": "age-40-59:weekend-minus-weekday",
+    "label": "Weekend minus weekday sleep hours",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Difference between recorded weekend and weekday sleep hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLD012",
+      "SLD013"
+    ],
+    "status": "evaluated",
+    "study_role": "reported_sleep_duration",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-40-59:weekend-minus-weekday"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "7 hours or more",
+      "Less than 7 hours"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 988
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1718
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 903
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 888
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekday_sleep_below_7h",
+    "endpoint": "age-40-59:short-sleep-weekday",
+    "label": "Weekday sleep below 7 hours",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Weekday sleep below seven hours from recorded usual sleep hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLD012"
+    ],
+    "status": "evaluated",
+    "study_role": "reported_sleep_duration",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-40-59:short-sleep-weekday"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 985
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1704
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 898
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 879
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekday_clock_sleep_hours",
+    "endpoint": "age-40-59:weekday-clock-duration",
+    "label": "Derived weekday sleep duration from clock times",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived weekday sleep duration from recorded sleep and wake clock times",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLQ300",
+      "SLQ310"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_sleep_timing",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-40-59:weekday-clock-duration"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 985
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1704
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 898
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 879
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekday_sleep_midpoint_clock_hours",
+    "endpoint": "age-40-59:weekday-midpoint",
+    "label": "Derived weekday sleep midpoint clock time",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived weekday sleep midpoint clock time in hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLQ300",
+      "SLQ310"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_sleep_timing",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "clock hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-40-59:weekday-midpoint"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 987
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1704
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 896
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 880
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekend_clock_sleep_hours",
+    "endpoint": "age-40-59:weekend-clock-duration",
+    "label": "Derived weekend sleep duration from clock times",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived weekend sleep duration from recorded sleep and wake clock times",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLQ320",
+      "SLQ330"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_sleep_timing",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-40-59:weekend-clock-duration"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 987
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1704
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 896
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 880
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekend_sleep_midpoint_clock_hours",
+    "endpoint": "age-40-59:weekend-midpoint",
+    "label": "Derived weekend sleep midpoint clock time",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived weekend sleep midpoint clock time in hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLQ320",
+      "SLQ330"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_sleep_timing",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "clock hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-40-59:weekend-midpoint"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1058
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2730
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1063
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 983
+      }
+    },
+    "component": "SLQ",
+    "derived": "reported_weekday_sleep_hours",
+    "endpoint": "age-60-plus:sld012",
+    "label": "Weekday or workday sleep hours",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Recorded usual weekday or workday sleep hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLD012"
+    ],
+    "status": "evaluated",
+    "study_role": "reported_sleep_duration",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-60-plus:sld012"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1062
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2733
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1062
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 979
+      }
+    },
+    "component": "SLQ",
+    "derived": "reported_weekend_sleep_hours",
+    "endpoint": "age-60-plus:sld013",
+    "label": "Weekend sleep hours",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Recorded usual weekend sleep hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLD013"
+    ],
+    "status": "evaluated",
+    "study_role": "reported_sleep_duration",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-60-plus:sld013"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1056
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2720
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1060
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 977
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekend_minus_weekday_sleep_hours",
+    "endpoint": "age-60-plus:weekend-minus-weekday",
+    "label": "Weekend minus weekday sleep hours",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Difference between recorded weekend and weekday sleep hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLD012",
+      "SLD013"
+    ],
+    "status": "evaluated",
+    "study_role": "reported_sleep_duration",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-60-plus:weekend-minus-weekday"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "7 hours or more",
+      "Less than 7 hours"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1058
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2730
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1063
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 983
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekday_sleep_below_7h",
+    "endpoint": "age-60-plus:short-sleep-weekday",
+    "label": "Weekday sleep below 7 hours",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Weekday sleep below seven hours from recorded usual sleep hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLD012"
+    ],
+    "status": "evaluated",
+    "study_role": "reported_sleep_duration",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-60-plus:short-sleep-weekday"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1049
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2714
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1056
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 975
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekday_clock_sleep_hours",
+    "endpoint": "age-60-plus:weekday-clock-duration",
+    "label": "Derived weekday sleep duration from clock times",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived weekday sleep duration from recorded sleep and wake clock times",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLQ300",
+      "SLQ310"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_sleep_timing",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-60-plus:weekday-clock-duration"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1049
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2714
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1056
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 975
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekday_sleep_midpoint_clock_hours",
+    "endpoint": "age-60-plus:weekday-midpoint",
+    "label": "Derived weekday sleep midpoint clock time",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived weekday sleep midpoint clock time in hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLQ300",
+      "SLQ310"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_sleep_timing",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "clock hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-60-plus:weekday-midpoint"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1052
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2714
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1057
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 970
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekend_clock_sleep_hours",
+    "endpoint": "age-60-plus:weekend-clock-duration",
+    "label": "Derived weekend sleep duration from clock times",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived weekend sleep duration from recorded sleep and wake clock times",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLQ320",
+      "SLQ330"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_sleep_timing",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-60-plus:weekend-clock-duration"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1052
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2714
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1057
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 970
+      }
+    },
+    "component": "SLQ",
+    "derived": "weekend_sleep_midpoint_clock_hours",
+    "endpoint": "age-60-plus:weekend-midpoint",
+    "label": "Derived weekend sleep midpoint clock time",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived weekend sleep midpoint clock time in hours",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "SLQ320",
+      "SLQ330"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_sleep_timing",
+    "study_title": "NHANES Sleep Duration and Sleep Timing",
+    "unit": "clock hours",
+    "variable_id": "phenotype:nhanes:sleep:v1:age-60-plus:weekend-midpoint"
+  }
+]

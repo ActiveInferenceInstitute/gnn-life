@@ -1,0 +1,1802 @@
+[
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2972
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5476
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2732
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2666
+      }
+    },
+    "component": "ALQ",
+    "derived": "ever_drank_alcohol",
+    "endpoint": "age-18-plus:alq111-ever-drank",
+    "label": "Ever had a drink of alcohol",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported ever having a drink of any kind of alcohol",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ111"
+    ],
+    "status": "evaluated",
+    "study_role": "alcohol_use",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-18-plus:alq111-ever-drank"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [
+      "Never in the last year",
+      "Less than monthly",
+      "Monthly",
+      "Weekly",
+      "Daily or nearly daily"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2694
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 4917
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2471
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2334
+      }
+    },
+    "component": "ALQ",
+    "derived": "drinking_frequency",
+    "endpoint": "age-18-plus:alq121-drinking-frequency",
+    "label": "Past-year drinking frequency",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported five-level frequency of drinking alcoholic beverages in the past year",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ121"
+    ],
+    "status": "evaluated",
+    "study_role": "alcohol_frequency",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-18-plus:alq121-drinking-frequency"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2154
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 4055
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1918
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 1781
+      }
+    },
+    "component": "ALQ",
+    "derived": "drinks_per_day",
+    "endpoint": "age-18-plus:alq130-drinks-per-day",
+    "label": "Average drinks per drinking day",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported average number of alcoholic drinks per day in the past year",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ130"
+    ],
+    "status": "evaluated",
+    "study_role": "alcohol_quantity",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "drinks/day",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-18-plus:alq130-drinks-per-day"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [
+      "Never in the last year",
+      "Less than monthly",
+      "Monthly",
+      "Weekly",
+      "Daily or nearly daily"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2152
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 4062
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1915
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 1777
+      }
+    },
+    "component": "ALQ",
+    "derived": "heavy_drinking_frequency",
+    "endpoint": "age-18-plus:alq142-heavy-frequency",
+    "label": "Past-year heavy drinking frequency",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported five-level frequency of four or five drinks on an occasion in the past year",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ142"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-18-plus:alq142-heavy-frequency"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 890
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2353
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 780
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 770
+      }
+    },
+    "component": "ALQ",
+    "derived": "rapid_drinking_any",
+    "endpoint": "age-18-plus:alq270-rapid-any",
+    "label": "Any four or five drinks in two hours",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported any four or five drinks within about two hours in the past year",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ270"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-18-plus:alq270-rapid-any"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 895
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2352
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 787
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 778
+      }
+    },
+    "component": "ALQ",
+    "derived": "eight_plus_any",
+    "endpoint": "age-18-plus:alq280-eight-plus-any",
+    "label": "Any eight or more drinks in one day",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported any eight or more drinks in one day in the past year",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ280"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-18-plus:alq280-eight-plus-any"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2693
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 4895
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2466
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2332
+      }
+    },
+    "component": "ALQ",
+    "derived": "daily_heavy_drinking",
+    "endpoint": "age-18-plus:alq151-daily-heavy",
+    "label": "Ever four or five drinks every day",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported ever having four or five or more drinks every day",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ151"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-18-plus:alq151-daily-heavy"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2114
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2352
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1878
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 1769
+      }
+    },
+    "component": "ALQ",
+    "derived": "past_month_heavy_any",
+    "endpoint": "age-18-plus:alq170-past-month-any",
+    "label": "Any heavy drinking occasion in past 30 days",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported any four or five drinks on an occasion in the past 30 days",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ170"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-18-plus:alq170-past-month-any"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2114
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2352
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1878
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 1769
+      }
+    },
+    "component": "ALQ",
+    "derived": "past_month_heavy_episodes",
+    "endpoint": "age-18-plus:alq170-past-month-count",
+    "label": "Heavy drinking occasions in past 30 days",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported number of four or five drink occasions in the past 30 days (0 to 30)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ170"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "occasions",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-18-plus:alq170-past-month-count"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1002
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1583
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 896
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 910
+      }
+    },
+    "component": "ALQ",
+    "derived": "ever_drank_alcohol",
+    "endpoint": "age-18-39:alq111-ever-drank",
+    "label": "Ever had a drink of alcohol",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported ever having a drink of any kind of alcohol",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ111"
+    ],
+    "status": "evaluated",
+    "study_role": "alcohol_use",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-18-39:alq111-ever-drank"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [
+      "Never in the last year",
+      "Less than monthly",
+      "Monthly",
+      "Weekly",
+      "Daily or nearly daily"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 897
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1387
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 791
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 787
+      }
+    },
+    "component": "ALQ",
+    "derived": "drinking_frequency",
+    "endpoint": "age-18-39:alq121-drinking-frequency",
+    "label": "Past-year drinking frequency",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported five-level frequency of drinking alcoholic beverages in the past year",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ121"
+    ],
+    "status": "evaluated",
+    "study_role": "alcohol_frequency",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-18-39:alq121-drinking-frequency"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 824
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1271
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 717
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 701
+      }
+    },
+    "component": "ALQ",
+    "derived": "drinks_per_day",
+    "endpoint": "age-18-39:alq130-drinks-per-day",
+    "label": "Average drinks per drinking day",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported average number of alcoholic drinks per day in the past year",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ130"
+    ],
+    "status": "evaluated",
+    "study_role": "alcohol_quantity",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "drinks/day",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-18-39:alq130-drinks-per-day"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [
+      "Never in the last year",
+      "Less than monthly",
+      "Monthly",
+      "Weekly",
+      "Daily or nearly daily"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 824
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1278
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 714
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 700
+      }
+    },
+    "component": "ALQ",
+    "derived": "heavy_drinking_frequency",
+    "endpoint": "age-18-39:alq142-heavy-frequency",
+    "label": "Past-year heavy drinking frequency",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported five-level frequency of four or five drinks on an occasion in the past year",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ142"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-18-39:alq142-heavy-frequency"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 454
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 931
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 374
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 401
+      }
+    },
+    "component": "ALQ",
+    "derived": "rapid_drinking_any",
+    "endpoint": "age-18-39:alq270-rapid-any",
+    "label": "Any four or five drinks in two hours",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported any four or five drinks within about two hours in the past year",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ270"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-18-39:alq270-rapid-any"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 459
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 933
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 375
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 403
+      }
+    },
+    "component": "ALQ",
+    "derived": "eight_plus_any",
+    "endpoint": "age-18-39:alq280-eight-plus-any",
+    "label": "Any eight or more drinks in one day",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported any eight or more drinks in one day in the past year",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ280"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-18-39:alq280-eight-plus-any"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 897
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1384
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 791
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 787
+      }
+    },
+    "component": "ALQ",
+    "derived": "daily_heavy_drinking",
+    "endpoint": "age-18-39:alq151-daily-heavy",
+    "label": "Ever four or five drinks every day",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported ever having four or five or more drinks every day",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ151"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-18-39:alq151-daily-heavy"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 818
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 930
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 703
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 692
+      }
+    },
+    "component": "ALQ",
+    "derived": "past_month_heavy_any",
+    "endpoint": "age-18-39:alq170-past-month-any",
+    "label": "Any heavy drinking occasion in past 30 days",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported any four or five drinks on an occasion in the past 30 days",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ170"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-18-39:alq170-past-month-any"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 818
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 930
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 703
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 692
+      }
+    },
+    "component": "ALQ",
+    "derived": "past_month_heavy_episodes",
+    "endpoint": "age-18-39:alq170-past-month-count",
+    "label": "Heavy drinking occasions in past 30 days",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported number of four or five drink occasions in the past 30 days (0 to 30)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ170"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "occasions",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-18-39:alq170-past-month-count"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 941
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1482
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 846
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 849
+      }
+    },
+    "component": "ALQ",
+    "derived": "ever_drank_alcohol",
+    "endpoint": "age-40-59:alq111-ever-drank",
+    "label": "Ever had a drink of alcohol",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported ever having a drink of any kind of alcohol",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ111"
+    ],
+    "status": "evaluated",
+    "study_role": "alcohol_use",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-40-59:alq111-ever-drank"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Never in the last year",
+      "Less than monthly",
+      "Monthly",
+      "Weekly",
+      "Daily or nearly daily"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 858
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1370
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 786
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 747
+      }
+    },
+    "component": "ALQ",
+    "derived": "drinking_frequency",
+    "endpoint": "age-40-59:alq121-drinking-frequency",
+    "label": "Past-year drinking frequency",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported five-level frequency of drinking alcoholic beverages in the past year",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ121"
+    ],
+    "status": "evaluated",
+    "study_role": "alcohol_frequency",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-40-59:alq121-drinking-frequency"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 690
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1163
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 625
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 606
+      }
+    },
+    "component": "ALQ",
+    "derived": "drinks_per_day",
+    "endpoint": "age-40-59:alq130-drinks-per-day",
+    "label": "Average drinks per drinking day",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported average number of alcoholic drinks per day in the past year",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ130"
+    ],
+    "status": "evaluated",
+    "study_role": "alcohol_quantity",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "drinks/day",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-40-59:alq130-drinks-per-day"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Never in the last year",
+      "Less than monthly",
+      "Monthly",
+      "Weekly",
+      "Daily or nearly daily"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 689
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1160
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 624
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 603
+      }
+    },
+    "component": "ALQ",
+    "derived": "heavy_drinking_frequency",
+    "endpoint": "age-40-59:alq142-heavy-frequency",
+    "label": "Past-year heavy drinking frequency",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported five-level frequency of four or five drinks on an occasion in the past year",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ142"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-40-59:alq142-heavy-frequency"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 276
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 702
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 267
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 252
+      }
+    },
+    "component": "ALQ",
+    "derived": "rapid_drinking_any",
+    "endpoint": "age-40-59:alq270-rapid-any",
+    "label": "Any four or five drinks in two hours",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported any four or five drinks within about two hours in the past year",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ270"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-40-59:alq270-rapid-any"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 277
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 703
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 269
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 255
+      }
+    },
+    "component": "ALQ",
+    "derived": "eight_plus_any",
+    "endpoint": "age-40-59:alq280-eight-plus-any",
+    "label": "Any eight or more drinks in one day",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported any eight or more drinks in one day in the past year",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ280"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-40-59:alq280-eight-plus-any"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 858
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1361
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 785
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 746
+      }
+    },
+    "component": "ALQ",
+    "derived": "daily_heavy_drinking",
+    "endpoint": "age-40-59:alq151-daily-heavy",
+    "label": "Ever four or five drinks every day",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported ever having four or five or more drinks every day",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ151"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-40-59:alq151-daily-heavy"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 674
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 702
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 608
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 590
+      }
+    },
+    "component": "ALQ",
+    "derived": "past_month_heavy_any",
+    "endpoint": "age-40-59:alq170-past-month-any",
+    "label": "Any heavy drinking occasion in past 30 days",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported any four or five drinks on an occasion in the past 30 days",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ170"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-40-59:alq170-past-month-any"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 674
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 702
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 608
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 590
+      }
+    },
+    "component": "ALQ",
+    "derived": "past_month_heavy_episodes",
+    "endpoint": "age-40-59:alq170-past-month-count",
+    "label": "Heavy drinking occasions in past 30 days",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported number of four or five drink occasions in the past 30 days (0 to 30)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ170"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "occasions",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-40-59:alq170-past-month-count"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1029
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2411
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 990
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 907
+      }
+    },
+    "component": "ALQ",
+    "derived": "ever_drank_alcohol",
+    "endpoint": "age-60-plus:alq111-ever-drank",
+    "label": "Ever had a drink of alcohol",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported ever having a drink of any kind of alcohol",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ111"
+    ],
+    "status": "evaluated",
+    "study_role": "alcohol_use",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-60-plus:alq111-ever-drank"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Never in the last year",
+      "Less than monthly",
+      "Monthly",
+      "Weekly",
+      "Daily or nearly daily"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 939
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2160
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 894
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 800
+      }
+    },
+    "component": "ALQ",
+    "derived": "drinking_frequency",
+    "endpoint": "age-60-plus:alq121-drinking-frequency",
+    "label": "Past-year drinking frequency",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported five-level frequency of drinking alcoholic beverages in the past year",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ121"
+    ],
+    "status": "evaluated",
+    "study_role": "alcohol_frequency",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-60-plus:alq121-drinking-frequency"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 640
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1621
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 576
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 474
+      }
+    },
+    "component": "ALQ",
+    "derived": "drinks_per_day",
+    "endpoint": "age-60-plus:alq130-drinks-per-day",
+    "label": "Average drinks per drinking day",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported average number of alcoholic drinks per day in the past year",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ130"
+    ],
+    "status": "evaluated",
+    "study_role": "alcohol_quantity",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "drinks/day",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-60-plus:alq130-drinks-per-day"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Never in the last year",
+      "Less than monthly",
+      "Monthly",
+      "Weekly",
+      "Daily or nearly daily"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 639
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1624
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 577
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 474
+      }
+    },
+    "component": "ALQ",
+    "derived": "heavy_drinking_frequency",
+    "endpoint": "age-60-plus:alq142-heavy-frequency",
+    "label": "Past-year heavy drinking frequency",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported five-level frequency of four or five drinks on an occasion in the past year",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ142"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-60-plus:alq142-heavy-frequency"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 160
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 720
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 139
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 117
+      }
+    },
+    "component": "ALQ",
+    "derived": "rapid_drinking_any",
+    "endpoint": "age-60-plus:alq270-rapid-any",
+    "label": "Any four or five drinks in two hours",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported any four or five drinks within about two hours in the past year",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ270"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-60-plus:alq270-rapid-any"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 159
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 716
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 143
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 120
+      }
+    },
+    "component": "ALQ",
+    "derived": "eight_plus_any",
+    "endpoint": "age-60-plus:alq280-eight-plus-any",
+    "label": "Any eight or more drinks in one day",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported any eight or more drinks in one day in the past year",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ280"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-60-plus:alq280-eight-plus-any"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 938
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2150
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 890
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 799
+      }
+    },
+    "component": "ALQ",
+    "derived": "daily_heavy_drinking",
+    "endpoint": "age-60-plus:alq151-daily-heavy",
+    "label": "Ever four or five drinks every day",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported ever having four or five or more drinks every day",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ151"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-60-plus:alq151-daily-heavy"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 622
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 720
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 567
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 487
+      }
+    },
+    "component": "ALQ",
+    "derived": "past_month_heavy_any",
+    "endpoint": "age-60-plus:alq170-past-month-any",
+    "label": "Any heavy drinking occasion in past 30 days",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported any four or five drinks on an occasion in the past 30 days",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ170"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-60-plus:alq170-past-month-any"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 622
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 720
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 567
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 487
+      }
+    },
+    "component": "ALQ",
+    "derived": "past_month_heavy_episodes",
+    "endpoint": "age-60-plus:alq170-past-month-count",
+    "label": "Heavy drinking occasions in past 30 days",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported number of four or five drink occasions in the past 30 days (0 to 30)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "ALQ170"
+    ],
+    "status": "evaluated",
+    "study_role": "heavy_drinking",
+    "study_title": "NHANES Alcohol Use and Heavy Drinking Interview",
+    "unit": "occasions",
+    "variable_id": "phenotype:nhanes:alcohol:v1:age-60-plus:alq170-past-month-count"
+  }
+]

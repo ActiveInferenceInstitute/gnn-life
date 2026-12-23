@@ -1,0 +1,18 @@
+GNN Life
+
+Copyright 2026 Daniel Ari Friedman / Active Inference Institute.
+
+Code in the domain packages and repository scripts is licensed under the Apache
+License 2.0. The manuscript, figures, aggregate evidence and documentation are
+licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+The bundled healthcare-record catalogs are derived from the HL7 FHIR R4 and R5
+specification artifacts. FHIR is (c) and (R) HL7. The right to maintain FHIR
+remains vested in HL7. https://hl7.org/fhir/R4/license.html and
+https://hl7.org/fhir/R5/license.html. The synthetic fixtures use project-defined
+test codes. Ontology and terminology sources (HPO, DPO, HAO, PATO, uPheno, OBO,
+Phenopackets, LOINC, UCUM, openEHR, OMOP) retain their own attributions and
+licenses as recorded in the manuscript bibliography and release artifacts.
+
+No raw participant-level records are included. Only public-use aggregate
+statistics, receipts, model parameters and synthetic examples are published.

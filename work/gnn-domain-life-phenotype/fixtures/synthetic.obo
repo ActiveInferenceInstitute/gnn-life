@@ -1,0 +1,12 @@
+format-version: 1.2
+ontology: example
+
+[Term]
+id: EXAMPLE:0001
+name: observed trait variation
+synonym: "trait variation" EXACT []
+
+[Term]
+id: EXAMPLE:0002
+name: increased trait magnitude
+is_a: EXAMPLE:0001

@@ -1,0 +1,575 @@
+{
+  "archive": "gnn-life-rxinfer-2026.12.17.post29.zip",
+  "artifact_sha256": {
+    "gnn-life-coverage-post29.html": "4c038a2a007d5a2303c006a378175ede24e664da36362291ac5988167506a3cd",
+    "gnn-life-qualification-post29.json": "8b929ad9cf3001ad72579ee2a938a1c4f7e179cb5173860f37670769092d8567",
+    "gnn-life-rxinfer-2026.12.17.post29.SHA256": "324258520d1ecf99e8762aac869bf30538a0af621f7e19ec52e6d95c2057e032",
+    "gnn-life-rxinfer-2026.12.17.post29.zip": "1dacc2625d0850c7c05755f1f6006572e956f89d36f8d58f608f4e7b7f0324bd",
+    "gnn-life-verification-post29.json": "21352e30f4bf1d4f28964318a5f2c3442795a9bb44ef2333059d2e2fde04b590"
+  },
+  "checked": {
+    "archive_members": 7042,
+    "browser": {
+      "public_sha256": "4c038a2a007d5a2303c006a378175ede24e664da36362291ac5988167506a3cd",
+      "status": "not_rerun_post29"
+    },
+    "native_conjugate_fit_prediction_pairs": 35718,
+    "new_strict_models": 5,
+    "scratch_retirement": null,
+    "standalone": [
+      "FHIR R4",
+      "human HPO",
+      "Drosophila phenotype"
+    ]
+  },
+  "cooperation": {
+    "design": {
+      "adult_age_limits": [
+        20,
+        80
+      ],
+      "baseline_fields": [
+        "BMXBMI",
+        "BMXWAIST"
+      ],
+      "direct_outcomes": "Measured BMI >= 30 kg/m2 and central obesity waist >= 102 cm (men) / 88 cm (women)",
+      "exam_rule": "Positive MEC weight, adults 20+, positive measured BMI and waist circumference with complete valid self-reported height and weight",
+      "fit": "NHANES 2017\u2013March 2020 pre-pandemic",
+      "holdout": "NHANES August 2021\u2013August 2023",
+      "loinc_codes": [
+        "39156-5",
+        "56114-2"
+      ],
+      "record_evidence": [
+        "absent",
+        "bmi",
+        "waist",
+        "both"
+      ],
+      "report_categories": [
+        "not-reported-obese",
+        "reported-obese"
+      ],
+      "report_evidence": [
+        "absent",
+        "report"
+      ],
+      "report_fields": [
+        "WHD010",
+        "WHD020"
+      ],
+      "units": [
+        "kg/m2",
+        "cm"
+      ],
+      "validation": "Disjoint survey waves, weighted paired log loss with stratified PSU resampling"
+    },
+    "exchange": {
+      "max_central_error": 1.6653345369377348e-16,
+      "max_enumeration_error": 1.6653345369377348e-16,
+      "max_neutral_error": 1.1102230246251565e-16,
+      "message_checks": 24,
+      "neutral_controls": 4,
+      "programs": 72,
+      "queries": 72
+    },
+    "fit": {
+      "max_abs_error": 5.551115123125783e-17,
+      "models": 2,
+      "native_calls": 4,
+      "programs": 1
+    },
+    "heldout_results": {
+      "measure": {
+        "contrasts": {
+          "bmi_minus_absent": {
+            "estimate": -0.4017863794966915,
+            "high95": -0.3810516684345255,
+            "low95": -0.41843475771108796
+          },
+          "both_minus_absent": {
+            "estimate": -0.40962493105799425,
+            "high95": -0.3898705689496547,
+            "low95": -0.4264340614374519
+          },
+          "both_minus_bmi": {
+            "estimate": -0.007838551561302807,
+            "high95": -0.004729945603695429,
+            "low95": -0.011019985586466944
+          },
+          "both_minus_waist": {
+            "estimate": -0.20211847004631386,
+            "high95": -0.17955753896131812,
+            "low95": -0.22031625324937482
+          },
+          "waist_minus_absent": {
+            "estimate": -0.20750646101168038,
+            "high95": -0.19284722616300184,
+            "low95": -0.22155030748322066
+          }
+        },
+        "heldout_subjects": 5647,
+        "independent_psus": 30,
+        "loss": {
+          "absent": {
+            "estimate": 0.6484335918264473,
+            "high95": 0.6611646312848332,
+            "low95": 0.6359005375619617
+          },
+          "bmi": {
+            "estimate": 0.24664721232975587,
+            "high95": 0.2724368468362184,
+            "low95": 0.2235652001351206
+          },
+          "both": {
+            "estimate": 0.238808660768453,
+            "high95": 0.2641594714245029,
+            "low95": 0.2175192701447521
+          },
+          "waist": {
+            "estimate": 0.44092713081476675,
+            "high95": 0.4622778491592599,
+            "low95": 0.42044367959285495
+          }
+        }
+      },
+      "report": {
+        "contrasts": {
+          "report_minus_absent": {
+            "estimate": -0.40962493105799425,
+            "high95": -0.38987056894965466,
+            "low95": -0.4264340614374519
+          }
+        },
+        "heldout_subjects": 5647,
+        "independent_psus": 30,
+        "loss": {
+          "absent": {
+            "estimate": 1.090425359771288,
+            "high95": 1.1032775435526592,
+            "low95": 1.075673299815676
+          },
+          "report": {
+            "estimate": 0.6808004287132938,
+            "high95": 0.7028396884206324,
+            "low95": 0.6624974777130048
+          }
+        }
+      }
+    },
+    "invalid_input_rejections": 2,
+    "masked_target_controls": 33882,
+    "order_invariance": 1,
+    "phenopackets_roundtrip": 13415,
+    "source_census": {
+      "L": {
+        "age_bands": {
+          "age-20-59": 3088,
+          "age-60-plus": 2559
+        },
+        "measured_bmi_obese_count": 2290,
+        "measured_central_obesity_count": 3462,
+        "missing_or_incoherent_body_measures": 319,
+        "missing_or_incoherent_self_report": 98,
+        "outside_age_or_weight_scope": 5869,
+        "paired": 5647,
+        "positive_weight_psus": 30,
+        "reported_obese_count": 1998,
+        "survey_weight": "WTMEC2YR"
+      },
+      "P": {
+        "age_bands": {
+          "age-20-59": 4975,
+          "age-60-plus": 2793
+        },
+        "measured_bmi_obese_count": 3317,
+        "measured_central_obesity_count": 4718,
+        "missing_or_incoherent_body_measures": 507,
+        "missing_or_incoherent_self_report": 269,
+        "outside_age_or_weight_scope": 7016,
+        "paired": 7768,
+        "positive_weight_psus": 49,
+        "reported_obese_count": 2922,
+        "survey_weight": "WTMECPRP"
+      }
+    },
+    "source_pins_sha256": "d7f2ade208bf567c6a995876ae898d4463f527eaecf77ba2220e56953e270d64",
+    "synthetic_admission": {
+      "R4": {
+        "observations": 8,
+        "receipt_sha256": "1edf3ce42fb2d3d023f105e60cd704584509ff4f4dd9f36636fb7709cb588adf",
+        "status": "conformant",
+        "subjects": 4,
+        "validator": "7.0.10"
+      },
+      "R5": {
+        "observations": 8,
+        "receipt_sha256": "89944e92084f20fb09e844baf75847c4df1ca0d4d939ca826423dbc03930b8e8",
+        "status": "conformant",
+        "subjects": 4,
+        "validator": "7.0.10"
+      }
+    },
+    "thresholds": {
+      "age-20-59": [
+        "30",
+        "102",
+        "88"
+      ],
+      "age-60-plus": [
+        "30",
+        "102",
+        "88"
+      ]
+    },
+    "typed_r4_r5_values": 53660
+  },
+  "fhir": {
+    "matrix_sha256": "024a668ee9b794d438b95cece7c27b3e4f207e6b2eecc8919da56fb0915aef53",
+    "molar_lipid_diagnostic": {
+      "attempted_pairs": 12,
+      "profile_scopes": 2,
+      "repair_replay_sha256": "4b255c47c49883e78cdaca69a5cd49a4187e26722acea6c970128d61bd6b644d",
+      "verified_pairs": 12
+    },
+    "open_profiles": [
+      {
+        "canonical": "http://hl7.org/fhir/StructureDefinition/allergyintolerance-substanceExposureRisk",
+        "closure_gate": "Frozen R4 4.0.1 profile admits a valid host witness and rejects an attributable invariant fault.",
+        "correction_artifacts": [
+          "R4/allergyintolerance-substanceExposureRisk"
+        ],
+        "diagnostic_variants_in_matrix": 5,
+        "disposition": "published_invariant_on_extension",
+        "latest_witness_dispositions": [
+          "invalid"
+        ],
+        "next_action": "Official 5.4.1 editions qualified separately in BOTH R4 and R5 (zero wrappers); watch for any 4.0.1 erratum.",
+        "official_successor_edition": "hl7.fhir.uv.extensions.r4#5.4.1",
+        "official_successor_status": "verified",
+        "snapshot_sha256": "af3a8bf2977fe03b0165525da73ecb28885155c9c4438e02dec6230dbb12a4f6",
+        "status": "tested_unresolved",
+        "suite": "R4",
+        "version": "4.0.1"
+      },
+      {
+        "canonical": "http://hl7.org/fhir/StructureDefinition/cdshooksguidanceresponse",
+        "closure_gate": "Publisher-pinned profile and extension have compatible placement and single required-field mutation is attributed.",
+        "correction_artifacts": [
+          "R4/cdshooksguidanceresponse",
+          "R4/cqf-cdsHooksEndpoint"
+        ],
+        "diagnostic_variants_in_matrix": 4,
+        "disposition": "published_extension_context_conflict",
+        "latest_witness_dispositions": [
+          "invalid"
+        ],
+        "next_action": "Confirmed blocked even under cqf-cdsHooksEndpoint|5.4.1 in both R4 and R5 (PlanDefinition-only). Watch for upstream context/differential change.",
+        "snapshot_sha256": "61ea85568ce5f85bee6fa864dfa826f4d5aa0c0b723804f951a3578db86e85a1",
+        "status": "tested_unresolved",
+        "suite": "R4",
+        "version": "4.0.1"
+      },
+      {
+        "canonical": "http://hl7.org/fhir/StructureDefinition/iso21090-EN-use",
+        "closure_gate": "Official exact-4.0.1 membership evidence plus conformant and invalid-code controls under unchanged profile.",
+        "correction_artifacts": [
+          "R4/iso21090-EN-use"
+        ],
+        "diagnostic_variants_in_matrix": 3,
+        "disposition": "published_versioned_value_set_unavailable",
+        "latest_witness_dispositions": [
+          "manual_review"
+        ],
+        "next_action": "Official 5.4.1 editions qualified separately in BOTH R4 and R5 against live v3-EntityNameUseR2|3.0.0; watch for any 4.0.1 ValueSet publication.",
+        "official_successor_edition": "hl7.fhir.uv.extensions.r4#5.4.1",
+        "official_successor_status": "verified",
+        "snapshot_sha256": "f44e872b3cdc4db13403927348cc119235566272b4edd852bfd1becbf10d99ad",
+        "status": "tested_unresolved",
+        "suite": "R4",
+        "version": "4.0.1"
+      },
+      {
+        "canonical": "http://hl7.org/fhir/StructureDefinition/lipidprofile",
+        "closure_gate": "A complete exact four-result panel validates under pinned published displays, and its single mutation is attributed.",
+        "correction_artifacts": [
+          "R4/lipidprofile",
+          "R4/cholesterol",
+          "R4/triglyceride",
+          "R4/hdlcholesterol"
+        ],
+        "diagnostic_variants_in_matrix": 14,
+        "disposition": "fixed_published_loinc_displays_rejected",
+        "latest_witness_dispositions": [
+          "invalid"
+        ],
+        "next_action": "Both mass/direct-LDL (Post19) and molar/calculated-LDL (Post21) diagnostic branches qualified in R4 and R5. Watch for upstream display/LOINC update.",
+        "snapshot_sha256": "07129b2ab6eef308f45357031c255eefaada844c6ba226fcf55c3d6690c59cce",
+        "status": "tested_unresolved",
+        "suite": "R4",
+        "version": "4.0.1"
+      },
+      {
+        "canonical": "http://hl7.org/fhir/StructureDefinition/batch-bundle",
+        "closure_gate": "Exact artifact has consistent literal and terminology and admits a valid batch with attributable negative control.",
+        "correction_artifacts": [
+          "R5/batch-bundle"
+        ],
+        "diagnostic_variants_in_matrix": 4,
+        "disposition": "contradictory_required_code_and_pattern",
+        "latest_witness_dispositions": [
+          "invalid"
+        ],
+        "next_action": "Upstream pattern literal 'bundle' has empty intersection with BundleType domain (persists in R6 drafts).",
+        "snapshot_sha256": "274ae9cefe0bdf332100c89177abfb9fa6bc3beedbf7271e5e3e3b582ed6ab0c",
+        "status": "tested_unresolved",
+        "suite": "R5",
+        "version": "5.0.0"
+      },
+      {
+        "canonical": "http://hl7.org/fhir/StructureDefinition/cdshooksguidanceresponse",
+        "closure_gate": "Publisher-pinned profile and extension have compatible placement and single required-field mutation is attributed.",
+        "correction_artifacts": [
+          "R5/cdshooksguidanceresponse",
+          "R5/cqf-cdsHooksEndpoint"
+        ],
+        "diagnostic_variants_in_matrix": 4,
+        "disposition": "published_extension_context_conflict",
+        "latest_witness_dispositions": [
+          "invalid"
+        ],
+        "next_action": "Confirmed blocked even under cqf-cdsHooksEndpoint|5.4.1 in both R4 and R5 (PlanDefinition-only). Watch for upstream context/differential change.",
+        "snapshot_sha256": "bd33a118498365c63dcfc3a6195a6f6ec579507619cb06082d02a67513a6658c",
+        "status": "tested_unresolved",
+        "suite": "R5",
+        "version": "5.0.0"
+      },
+      {
+        "canonical": "http://hl7.org/fhir/StructureDefinition/history-bundle",
+        "closure_gate": "Exact valid history entries classify as intended and PATCH mutation is rejected at the targeted constraint.",
+        "correction_artifacts": [
+          "R5/history-bundle"
+        ],
+        "diagnostic_variants_in_matrix": 7,
+        "disposition": "unconstrained_prohibited_patch_slice",
+        "latest_witness_dispositions": [
+          "invalid"
+        ],
+        "next_action": "Upstream prohibited PATCH slice lacks discriminator (persists in R6 drafts).",
+        "snapshot_sha256": "088b67bb8693de1f82daa5c689d259a1be2bb3633583f9aeb5dd961c4acbb66a",
+        "status": "tested_unresolved",
+        "suite": "R5",
+        "version": "5.0.0"
+      },
+      {
+        "canonical": "http://hl7.org/fhir/StructureDefinition/lipidprofile",
+        "closure_gate": "A complete exact four-result panel validates under pinned published displays, and its single mutation is attributed.",
+        "correction_artifacts": [
+          "R5/lipidprofile",
+          "R5/cholesterol",
+          "R5/triglyceride",
+          "R5/hdlcholesterol"
+        ],
+        "diagnostic_variants_in_matrix": 14,
+        "disposition": "fixed_published_loinc_displays_rejected",
+        "latest_witness_dispositions": [
+          "invalid"
+        ],
+        "next_action": "Both mass/direct-LDL (Post19) and molar/calculated-LDL (Post21) diagnostic branches qualified in R4 and R5. Watch for upstream display/LOINC update.",
+        "snapshot_sha256": "196bc4cd651b75c44a4131b22c1ea33699b0de0544fe08912905c16722064233",
+        "status": "tested_unresolved",
+        "suite": "R5",
+        "version": "5.0.0"
+      },
+      {
+        "canonical": "http://hl7.org/fhir/StructureDefinition/subscription-notification-bundle",
+        "closure_gate": "Exact profile admits witness and attributes fault while preserving both slices and fullUrl/search/response scope.",
+        "correction_artifacts": [
+          "R5/subscription-notification-bundle",
+          "R5/subscription-notification-bundle-position"
+        ],
+        "diagnostic_variants_in_matrix": 11,
+        "disposition": "unresolvable_published_slice_path",
+        "latest_witness_dispositions": [
+          "unresolved"
+        ],
+        "next_action": "Upstream slice path unresolved inside entry (Post17 positional diagnostic preserved).",
+        "snapshot_sha256": "30a01d9c5bcfd09602d00e96b8affe85795a5c34be90f8d874cea731b80731d4",
+        "status": "tested_unresolved",
+        "suite": "R5",
+        "version": "5.0.0"
+      }
+    ],
+    "r4_official_successors": {
+      "host_context_controls": 1,
+      "official_successors_sha256": "42e9d854a5bc943cec1d65b25608ecd7e8a9f18b64d61065620a565d4f548c8e",
+      "package": "hl7.fhir.uv.extensions.r4#5.4.1",
+      "package_tree_sha256": "b7bc215156f2eb9a74f6479809d503b72b41cccc8af257ee071916ca62df3403",
+      "qualified_editions": [
+        "http://hl7.org/fhir/StructureDefinition/allergyintolerance-substanceExposureRisk|5.4.1",
+        "http://hl7.org/fhir/StructureDefinition/iso21090-EN-use|5.4.1"
+      ],
+      "qualifying_pairs": 4,
+      "verified_host_context_controls": 1,
+      "verified_qualifying_pairs": 4,
+      "wrappers_used": 0
+    },
+    "r5_official_successors": {
+      "host_context_controls": 1,
+      "official_successors_sha256": "d759edc6d0cbe866506d9ec5a12d14c10700958249e5d86f79af7fbe8cb33847",
+      "package": "hl7.fhir.uv.extensions.r5#5.4.1",
+      "package_tree_sha256": "e324dbb1092763e1e70d5a8366108afbf646d69f01ca6b8d0330694439b432fc",
+      "qualified_editions": [
+        "http://hl7.org/fhir/StructureDefinition/allergyintolerance-substanceExposureRisk|5.4.1",
+        "http://hl7.org/fhir/StructureDefinition/iso21090-EN-use|5.4.1"
+      ],
+      "qualifying_pairs": 4,
+      "verified_host_context_controls": 1,
+      "verified_qualifying_pairs": 4,
+      "wrappers_used": 0
+    },
+    "total_exact": 933,
+    "verified_exact": 924
+  },
+  "fresh_native_runtime_proofs": {
+    "alcohol": {
+      "native_reproduced": true,
+      "sha256": "fe4421b12fabad0b927268115fc58cc9cfecb2f7705296325bc640c77a2c15d2"
+    },
+    "lipids": {
+      "native_reproduced": true,
+      "sha256": "c749c518db0085cc9ff87566f225d416ecac665118a9597375a1285edd143410"
+    }
+  },
+  "new_study_summary": {
+    "clinical": {
+      "direct_variables": 60,
+      "evaluated_by_population": {
+        "age-20-39": 15,
+        "age-20-plus": 15,
+        "age-40-59": 15,
+        "age-60-plus": 15
+      },
+      "evaluated_by_study_role": {
+        "derived_lipids": 8,
+        "lipid_threshold": 28,
+        "measured_lipids": 24
+      },
+      "heldout_endpoint_rows": 122090,
+      "hierarchical_heldout_endpoint_rows": 41157,
+      "hierarchical_variables": 54,
+      "source_columns_inventoried": 17,
+      "source_outcome_channels_inventoried": 60,
+      "variables_evaluated": 60
+    },
+    "phenotype": {
+      "direct_variables": 36,
+      "evaluated_by_study_role": {
+        "alcohol_frequency": 4,
+        "alcohol_quantity": 4,
+        "alcohol_use": 4,
+        "heavy_drinking": 24
+      },
+      "heldout_endpoint_rows": 65628,
+      "hierarchical_heldout_endpoint_rows": 33667,
+      "hierarchical_variables": 35,
+      "source_columns_inventoried": 11,
+      "source_outcome_channels_inventoried": 36,
+      "variables_evaluated": 36
+    }
+  },
+  "next_layer": "post30",
+  "registry": {
+    "manifest": {
+      "rows": 141189,
+      "sha256": "5a08c1302416edce886b59c0532becf51d621f545d0b9dceba1b17536028ad54",
+      "uncompressed_sha256": "fcd059dbc17f381e576a27f6f23f1bd6802b1244d3a9942e7b1fa649f4965100"
+    },
+    "measured_study_queues": {
+      "clinical": {
+        "candidate_count": 60,
+        "evidence": "post29/public/clinical/variable-status.json",
+        "ineligible_by_status": {},
+        "remaining": []
+      },
+      "phenotype": {
+        "candidate_count": 36,
+        "evidence": "post29/public/phenotype/variable-status.json",
+        "ineligible_by_status": {},
+        "remaining": []
+      }
+    },
+    "namespace_statuses": {
+      "fhir": {
+        "deterministic_or_structural": 2984,
+        "held_out_outcome_context": 23,
+        "mapping_or_measured_context_only": 17,
+        "no_direct_empirical_identification": 25215
+      },
+      "phenotype": {
+        "constant_reported_state": 42,
+        "deterministic_or_structural": 36312,
+        "held_out_outcome_context": 3328,
+        "insufficient_independent_observations": 18700,
+        "mapping_or_measured_context_only": 588,
+        "no_direct_empirical_identification": 42837
+      },
+      "study": {
+        "constant_reported_state": 73,
+        "deterministic_or_structural": 308,
+        "held_out_outcome_context": 4786,
+        "insufficient_independent_observations": 3797,
+        "mapping_or_measured_context_only": 1290,
+        "no_direct_empirical_identification": 889
+      }
+    },
+    "path": "post29/public/registry/variables.jsonl.gz",
+    "statuses": {
+      "constant_reported_state": 115,
+      "deterministic_or_structural": 39604,
+      "held_out_outcome_context": 8137,
+      "insufficient_independent_observations": 22497,
+      "mapping_or_measured_context_only": 1895,
+      "no_direct_empirical_identification": 68941
+    }
+  },
+  "release": "2026.12.17.post29",
+  "replay": {
+    "exact_fhir": "PYTHONPATH=gnn-domain-life-healthcare-record python3.14 -B profiles/post21_adjudicate.py audit-native",
+    "native": "python3.14 -B post29/native_smoke.py --scratch \"$LIFE_SCRATCH\"",
+    "standalone": "sh post29/smoke_wheels.sh \"$LIFE_SCRATCH\" \"$PWD\"",
+    "verify": "python3.14 -B post29/verify.py --scratch \"$LIFE_SCRATCH\""
+  },
+  "runtime": {
+    "RxInfer": "6.1.0",
+    "checkout_scope": "Read-only pinned source export with baseline renderer patch.",
+    "core_patch_sha256": "518b6bbde49e689d073d1984ffef41130581fd92b24cd050fb194774d9a3070a",
+    "dependencies": {
+      "Generalized_Notation_Notation": {
+        "archive_sha256": "71e9d77acf047ff4d56c9d50f35ffc3bdea73f52062cde365bcee9d737acb7a0",
+        "revision": "846af627597517ea2a12d12734c5171e7c714b31",
+        "runtime_proof_sha256": "7b6d465417f80df3ee531bbf199b6121d09b041cff2d82f99ae84a2a8092f8eb",
+        "source_files": 1307
+      },
+      "gnn-orchestrate": {
+        "archive_sha256": "09f3f6345ef58cd1e75aee4689c8f19805f1270146ddd5934fac62c24410a33a",
+        "revision": "f73131338a51b6965c29c8c766585a759932938a",
+        "runtime_proof_sha256": "759cbe31fed3cb2c93c7a322f022d6b7b8fbbcc22e272c3a6c64de5fee3b4a19",
+        "source_files": 15
+      },
+      "gnn-router": {
+        "archive_sha256": "e8768404bfbd3a430570f22c38ca331d31398108948b21cad238b3ff0d6917f1",
+        "revision": "34af340492f5972c721bc3840742ba237436dc05",
+        "runtime_proof_sha256": "b7f27c85f5aac0e62bf5bfa7fe22713dfd4c9f14beb9e15c7486d51eb2ea457c",
+        "source_files": 15
+      }
+    },
+    "julia": "1.13.4",
+    "upstream_probe_tests": 245
+  },
+  "runtime_cache": {
+    "strict_core_bootstrap": "post6/README.md",
+    "validator": "/Volumes/GitVault/Local/tmp/gnn-life-fhir-post7-1eeFDsNm/cache"
+  },
+  "schema": "gnn-life-continuation/v1"
+}

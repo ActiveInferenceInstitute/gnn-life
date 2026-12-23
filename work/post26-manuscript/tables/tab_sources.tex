@@ -1,0 +1,15 @@
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.235\linewidth}>{\raggedright\arraybackslash}p{0.205\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.255\linewidth}@{}}
+\toprule
+Resource & Pinned scope & Role in GNN Life & Verified evidence \\
+\midrule
+FHIR R4 4.0.1 / R5 5.0.0 \citep{hl7fhirr4,hl7fhirr5} & 649 + 295 definitions; 12,927 + 15,312 elements & Base catalogs; reversible field graphs; typed projections & 924/933 exact targets; base typed round-trips \\
+HL7 FHIR Validator 7.0.10 \citep{hl7validator} & official Java validator; pinned packages & Profile admission; positive/fault witness pairs & 924 exact + 4 official 5.4.1 successor editions \\
+LOINC \citep{loinc}; UCUM \citep{ucum} & observation codes; units & Observation code and unit semantics; typed values & 118,200 kidney + 392,430 condition reconstructions \\
+openEHR RM 1.1.0 \citep{openehr}; OMOP CDM 5.4 \citep{omop} & typed JSON index; PERSON projection & Bounded secondary record adapters & Base JSON preserved verbatim; scope-limited \\
+HPO \citep{robinson2010hpo}; DPO \citep{dpo}; HAO \citep{hao}; PATO \citep{pato}; uPheno \citep{upheno} & 20,606; 257; 2,596; 2,847; 54,198 terms & Phenotype ontology imports; explicit relationship index & OBO, OBO Graphs JSON, OWL RDF/XML source bytes \\
+GA4GH Phenopackets v2 \citep{phenopackets} & 75 messages; 302 fields & Patient-level phenotype exchange and evidence & 99,964 sleep + 87,464 weight value round-trips \\
+NHANES 2001--2023 waves \citep{nhanes,nhanesanalytic} & participant-disjoint development/held-out cycles & Survey-weighted cohort evidence and calibration & 665 evaluated contexts; 908,454 held-out rows \\
+MIMIC-IV FHIR demo 2.1.0 \citep{mimicfhir2025,bennett2023mimicfhir} & open R4 de-identified encounter; 6 snapshots & Local EHR timeline with separate state likelihoods & 16 labs; 6 programs; 42 queries; Bundle conformant \\
+Julia 1.13.4 \citep{bezanson2017julia}; RxInfer.jl 6.1.0 \citep{rxinfer} & pinned offline manifest & Native conjugate and factor-graph execution & 34,422 models; 28,239 fields; max error $2\times10^{-12}$ \\
+\bottomrule
+\end{tabular}

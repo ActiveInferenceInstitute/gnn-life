@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: Cite the DOI below for the preprint. Cite the exact software version for computational reuse.
+title: GNN Life — Generalized Notation Notation Models for Healthcare Records and Phenotypes
+type: software
+authors:
+- family-names: Friedman
+  given-names: Daniel Ari
+  affiliation: Active Inference Institute
+  orcid: https://orcid.org/0000-0001-6232-9096
+license: Apache-2.0
+version: 2026.12.17.post29
+abstract: >-
+  GNN Life is a dual-domain Generalized Notation Notation architecture for
+  healthcare-record standards and phenotype ontologies across nine cumulative
+  releases (Post21–Post29) on participant-disjoint NHANES waves. The registry
+  holds 8,137 held-out outcome contexts across 141,189 variables, 2,229 strict
+  GNN programs and 35,718 native Julia/RxInfer models replayed with identical
+  receipts. Post27–Post29 add measured body measures, urinary leakage,
+  oscillometric blood pressure, depressive symptoms, serum lipids and alcohol
+  use. Exact FHIR qualification remains 924 of 933 targets for R4 4.0.1 / R5
+  5.0.0 plus four official 5.4.1 successors and twelve molar LDL diagnostic
+  pairs. No raw participant-level records are included.
+repository-code: https://github.com/ActiveInferenceInstitute/gnn-life
+date-released: '2026-12-23'
+keywords:
+- Generalized Notation Notation
+- FHIR R4
+- FHIR R5
+- LOINC
+- UCUM
+- Phenopackets v2
+- HPO
+- RxInfer.jl
+- conjugate inference
+- factor graphs
+- NHANES
+- reproducible research
+preferred-citation:
+  type: unpublished
+  title: 'GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes'
+  authors:
+  - family-names: Friedman
+    given-names: Daniel Ari
+    affiliation: Active Inference Institute
+    orcid: https://orcid.org/0000-0001-6232-9096
+  doi: 10.5281/zenodo.25578807
+  year: 2026
+  version: 2026.12.17.post29
+  url: https://doi.org/10.5281/zenodo.25578807

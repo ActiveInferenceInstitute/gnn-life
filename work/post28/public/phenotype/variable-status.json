@@ -1,0 +1,2534 @@
+[
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2947
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5498
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2715
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2636
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_01",
+    "endpoint": "age-18-plus:phq010-interest",
+    "label": "PHQ-9 item 1: little interest or pleasure",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 1: little interest or pleasure in doing things",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ010"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-plus:phq010-interest"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2948
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5508
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2715
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2636
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_02",
+    "endpoint": "age-18-plus:phq020-depressed",
+    "label": "PHQ-9 item 2: feeling down or hopeless",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 2: feeling down, depressed or hopeless",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ020"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-plus:phq020-depressed"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2949
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5509
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2715
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2634
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_03",
+    "endpoint": "age-18-plus:phq030-sleep",
+    "label": "PHQ-9 item 3: trouble sleeping or sleeping too much",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 3: trouble sleeping or sleeping too much",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ030"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-plus:phq030-sleep"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2949
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5506
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2713
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2635
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_04",
+    "endpoint": "age-18-plus:phq040-energy",
+    "label": "PHQ-9 item 4: feeling tired or little energy",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 4: feeling tired or having little energy",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ040"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-plus:phq040-energy"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2948
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5510
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2716
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2635
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_05",
+    "endpoint": "age-18-plus:phq050-appetite",
+    "label": "PHQ-9 item 5: poor appetite or overeating",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 5: poor appetite or overeating",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ050"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-plus:phq050-appetite"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2945
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5505
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2714
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2636
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_06",
+    "endpoint": "age-18-plus:phq060-selfworth",
+    "label": "PHQ-9 item 6: feeling bad about yourself",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 6: feeling bad about yourself",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ060"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-plus:phq060-selfworth"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2948
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5505
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2715
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2636
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_07",
+    "endpoint": "age-18-plus:phq070-concentration",
+    "label": "PHQ-9 item 7: trouble concentrating",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 7: trouble concentrating on things",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ070"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-plus:phq070-concentration"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2946
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5496
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2716
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2635
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_08",
+    "endpoint": "age-18-plus:phq080-psychomotor",
+    "label": "PHQ-9 item 8: moving or speaking slowly or too fast",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 8: moving or speaking slowly or too fast",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ080"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-plus:phq080-psychomotor"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2947
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5501
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2714
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2635
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_09",
+    "endpoint": "age-18-plus:phq090-selfharm",
+    "label": "PHQ-9 item 9: thoughts of being better off dead",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 9: thoughts of being better off dead",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ090"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-plus:phq090-selfharm"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [
+      "Not at all difficult",
+      "Somewhat difficult",
+      "Very difficult",
+      "Extremely difficult"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1946
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 4160
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1802
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 1787
+      }
+    },
+    "component": "DPQ",
+    "derived": "functional_difficulty",
+    "endpoint": "age-18-plus:phq100-difficulty",
+    "label": "Functional difficulty from depressive symptoms",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported difficulty caused by depressive symptoms",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ100"
+    ],
+    "status": "evaluated",
+    "study_role": "functional_impact",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-plus:phq100-difficulty"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2940
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5455
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2706
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2630
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq9_total_score",
+    "endpoint": "age-18-plus:phq9-total",
+    "label": "PHQ-9 total score",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 total score across nine symptom items (0 to 27)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ010",
+      "DPQ020",
+      "DPQ030",
+      "DPQ040",
+      "DPQ050",
+      "DPQ060",
+      "DPQ070",
+      "DPQ080",
+      "DPQ090"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom_summary",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "points",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-plus:phq9-total"
+  },
+  {
+    "age_scope_years": [
+      18,
+      80
+    ],
+    "categories": [
+      "Below 10 points",
+      "10 points or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2940
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5455
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2706
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2630
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq9_ge_10",
+    "endpoint": "age-18-plus:phq9-ge10",
+    "label": "PHQ-9 total at or above 10 points",
+    "population": "age-18-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 total score at or above 10 points",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ010",
+      "DPQ020",
+      "DPQ030",
+      "DPQ040",
+      "DPQ050",
+      "DPQ060",
+      "DPQ070",
+      "DPQ080",
+      "DPQ090"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom_summary",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-plus:phq9-ge10"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 998
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1588
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 894
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 906
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_01",
+    "endpoint": "age-18-39:phq010-interest",
+    "label": "PHQ-9 item 1: little interest or pleasure",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 1: little interest or pleasure in doing things",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ010"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-39:phq010-interest"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1000
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1588
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 894
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 906
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_02",
+    "endpoint": "age-18-39:phq020-depressed",
+    "label": "PHQ-9 item 2: feeling down or hopeless",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 2: feeling down, depressed or hopeless",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ020"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-39:phq020-depressed"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1000
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1590
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 894
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 906
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_03",
+    "endpoint": "age-18-39:phq030-sleep",
+    "label": "PHQ-9 item 3: trouble sleeping or sleeping too much",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 3: trouble sleeping or sleeping too much",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ030"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-39:phq030-sleep"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1000
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1590
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 894
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 906
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_04",
+    "endpoint": "age-18-39:phq040-energy",
+    "label": "PHQ-9 item 4: feeling tired or little energy",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 4: feeling tired or having little energy",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ040"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-39:phq040-energy"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 999
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1590
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 894
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 906
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_05",
+    "endpoint": "age-18-39:phq050-appetite",
+    "label": "PHQ-9 item 5: poor appetite or overeating",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 5: poor appetite or overeating",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ050"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-39:phq050-appetite"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1000
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1589
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 893
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 906
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_06",
+    "endpoint": "age-18-39:phq060-selfworth",
+    "label": "PHQ-9 item 6: feeling bad about yourself",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 6: feeling bad about yourself",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ060"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-39:phq060-selfworth"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1000
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1587
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 894
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 906
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_07",
+    "endpoint": "age-18-39:phq070-concentration",
+    "label": "PHQ-9 item 7: trouble concentrating",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 7: trouble concentrating on things",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ070"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-39:phq070-concentration"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1000
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1585
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 894
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 906
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_08",
+    "endpoint": "age-18-39:phq080-psychomotor",
+    "label": "PHQ-9 item 8: moving or speaking slowly or too fast",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 8: moving or speaking slowly or too fast",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ080"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-39:phq080-psychomotor"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1000
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1587
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 892
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 906
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_09",
+    "endpoint": "age-18-39:phq090-selfharm",
+    "label": "PHQ-9 item 9: thoughts of being better off dead",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 9: thoughts of being better off dead",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ090"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-39:phq090-selfharm"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [
+      "Not at all difficult",
+      "Somewhat difficult",
+      "Very difficult",
+      "Extremely difficult"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 717
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1331
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 634
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 636
+      }
+    },
+    "component": "DPQ",
+    "derived": "functional_difficulty",
+    "endpoint": "age-18-39:phq100-difficulty",
+    "label": "Functional difficulty from depressive symptoms",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported difficulty caused by depressive symptoms",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ100"
+    ],
+    "status": "evaluated",
+    "study_role": "functional_impact",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-39:phq100-difficulty"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 997
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1583
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 891
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 906
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq9_total_score",
+    "endpoint": "age-18-39:phq9-total",
+    "label": "PHQ-9 total score",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 total score across nine symptom items (0 to 27)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ010",
+      "DPQ020",
+      "DPQ030",
+      "DPQ040",
+      "DPQ050",
+      "DPQ060",
+      "DPQ070",
+      "DPQ080",
+      "DPQ090"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom_summary",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "points",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-39:phq9-total"
+  },
+  {
+    "age_scope_years": [
+      18,
+      39
+    ],
+    "categories": [
+      "Below 10 points",
+      "10 points or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 997
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1583
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 891
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 906
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq9_ge_10",
+    "endpoint": "age-18-39:phq9-ge10",
+    "label": "PHQ-9 total at or above 10 points",
+    "population": "age-18-39",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 total score at or above 10 points",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ010",
+      "DPQ020",
+      "DPQ030",
+      "DPQ040",
+      "DPQ050",
+      "DPQ060",
+      "DPQ070",
+      "DPQ080",
+      "DPQ090"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom_summary",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-18-39:phq9-ge10"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 938
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1488
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 845
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 843
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_01",
+    "endpoint": "age-40-59:phq010-interest",
+    "label": "PHQ-9 item 1: little interest or pleasure",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 1: little interest or pleasure in doing things",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ010"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-40-59:phq010-interest"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 938
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1489
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 845
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 845
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_02",
+    "endpoint": "age-40-59:phq020-depressed",
+    "label": "PHQ-9 item 2: feeling down or hopeless",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 2: feeling down, depressed or hopeless",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ020"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-40-59:phq020-depressed"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 938
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1487
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 845
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 844
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_03",
+    "endpoint": "age-40-59:phq030-sleep",
+    "label": "PHQ-9 item 3: trouble sleeping or sleeping too much",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 3: trouble sleeping or sleeping too much",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ030"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-40-59:phq030-sleep"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 938
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1488
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 844
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 845
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_04",
+    "endpoint": "age-40-59:phq040-energy",
+    "label": "PHQ-9 item 4: feeling tired or little energy",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 4: feeling tired or having little energy",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ040"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-40-59:phq040-energy"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 938
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1490
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 846
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 844
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_05",
+    "endpoint": "age-40-59:phq050-appetite",
+    "label": "PHQ-9 item 5: poor appetite or overeating",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 5: poor appetite or overeating",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ050"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-40-59:phq050-appetite"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 937
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1490
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 846
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 845
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_06",
+    "endpoint": "age-40-59:phq060-selfworth",
+    "label": "PHQ-9 item 6: feeling bad about yourself",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 6: feeling bad about yourself",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ060"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-40-59:phq060-selfworth"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 937
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1489
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 846
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 845
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_07",
+    "endpoint": "age-40-59:phq070-concentration",
+    "label": "PHQ-9 item 7: trouble concentrating",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 7: trouble concentrating on things",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ070"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-40-59:phq070-concentration"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 937
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1488
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 846
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 845
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_08",
+    "endpoint": "age-40-59:phq080-psychomotor",
+    "label": "PHQ-9 item 8: moving or speaking slowly or too fast",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 8: moving or speaking slowly or too fast",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ080"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-40-59:phq080-psychomotor"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 937
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1489
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 846
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 845
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_09",
+    "endpoint": "age-40-59:phq090-selfharm",
+    "label": "PHQ-9 item 9: thoughts of being better off dead",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 9: thoughts of being better off dead",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ090"
+    ],
+    "status": "insufficient_training_or_tuning_support",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-40-59:phq090-selfharm"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Not at all difficult",
+      "Somewhat difficult",
+      "Very difficult",
+      "Extremely difficult"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 611
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1111
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 539
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 582
+      }
+    },
+    "component": "DPQ",
+    "derived": "functional_difficulty",
+    "endpoint": "age-40-59:phq100-difficulty",
+    "label": "Functional difficulty from depressive symptoms",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported difficulty caused by depressive symptoms",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ100"
+    ],
+    "status": "evaluated",
+    "study_role": "functional_impact",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-40-59:phq100-difficulty"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 937
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1478
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 843
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 842
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq9_total_score",
+    "endpoint": "age-40-59:phq9-total",
+    "label": "PHQ-9 total score",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 total score across nine symptom items (0 to 27)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ010",
+      "DPQ020",
+      "DPQ030",
+      "DPQ040",
+      "DPQ050",
+      "DPQ060",
+      "DPQ070",
+      "DPQ080",
+      "DPQ090"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom_summary",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "points",
+    "variable_id": "phenotype:nhanes:depression:v1:age-40-59:phq9-total"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Below 10 points",
+      "10 points or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 937
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1478
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 843
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 842
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq9_ge_10",
+    "endpoint": "age-40-59:phq9-ge10",
+    "label": "PHQ-9 total at or above 10 points",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 total score at or above 10 points",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ010",
+      "DPQ020",
+      "DPQ030",
+      "DPQ040",
+      "DPQ050",
+      "DPQ060",
+      "DPQ070",
+      "DPQ080",
+      "DPQ090"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom_summary",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-40-59:phq9-ge10"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1011
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2422
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 976
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 887
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_01",
+    "endpoint": "age-60-plus:phq010-interest",
+    "label": "PHQ-9 item 1: little interest or pleasure",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 1: little interest or pleasure in doing things",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ010"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-60-plus:phq010-interest"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1010
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2431
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 976
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 885
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_02",
+    "endpoint": "age-60-plus:phq020-depressed",
+    "label": "PHQ-9 item 2: feeling down or hopeless",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 2: feeling down, depressed or hopeless",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ020"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-60-plus:phq020-depressed"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1011
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2432
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 976
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 884
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_03",
+    "endpoint": "age-60-plus:phq030-sleep",
+    "label": "PHQ-9 item 3: trouble sleeping or sleeping too much",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 3: trouble sleeping or sleeping too much",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ030"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-60-plus:phq030-sleep"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1011
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2428
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 975
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 884
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_04",
+    "endpoint": "age-60-plus:phq040-energy",
+    "label": "PHQ-9 item 4: feeling tired or little energy",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 4: feeling tired or having little energy",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ040"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-60-plus:phq040-energy"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1011
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2430
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 976
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 885
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_05",
+    "endpoint": "age-60-plus:phq050-appetite",
+    "label": "PHQ-9 item 5: poor appetite or overeating",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 5: poor appetite or overeating",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ050"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-60-plus:phq050-appetite"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1008
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2426
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 975
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 885
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_06",
+    "endpoint": "age-60-plus:phq060-selfworth",
+    "label": "PHQ-9 item 6: feeling bad about yourself",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 6: feeling bad about yourself",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ060"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-60-plus:phq060-selfworth"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1011
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2429
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 975
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 885
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_07",
+    "endpoint": "age-60-plus:phq070-concentration",
+    "label": "PHQ-9 item 7: trouble concentrating",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 7: trouble concentrating on things",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ070"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-60-plus:phq070-concentration"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1009
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2423
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 976
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 884
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_08",
+    "endpoint": "age-60-plus:phq080-psychomotor",
+    "label": "PHQ-9 item 8: moving or speaking slowly or too fast",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 8: moving or speaking slowly or too fast",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ080"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-60-plus:phq080-psychomotor"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Not at all",
+      "Several days",
+      "More than half the days",
+      "Nearly every day"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1010
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2425
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 976
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 884
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq_item_09",
+    "endpoint": "age-60-plus:phq090-selfharm",
+    "label": "PHQ-9 item 9: thoughts of being better off dead",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 item 9: thoughts of being better off dead",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ090"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-60-plus:phq090-selfharm"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Not at all difficult",
+      "Somewhat difficult",
+      "Very difficult",
+      "Extremely difficult"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 618
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1718
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 629
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 569
+      }
+    },
+    "component": "DPQ",
+    "derived": "functional_difficulty",
+    "endpoint": "age-60-plus:phq100-difficulty",
+    "label": "Functional difficulty from depressive symptoms",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported difficulty caused by depressive symptoms",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ100"
+    ],
+    "status": "evaluated",
+    "study_role": "functional_impact",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-60-plus:phq100-difficulty"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1006
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2394
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 972
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 882
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq9_total_score",
+    "endpoint": "age-60-plus:phq9-total",
+    "label": "PHQ-9 total score",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 total score across nine symptom items (0 to 27)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ010",
+      "DPQ020",
+      "DPQ030",
+      "DPQ040",
+      "DPQ050",
+      "DPQ060",
+      "DPQ070",
+      "DPQ080",
+      "DPQ090"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom_summary",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "points",
+    "variable_id": "phenotype:nhanes:depression:v1:age-60-plus:phq9-total"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Below 10 points",
+      "10 points or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1006
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2394
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 972
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 882
+      }
+    },
+    "component": "DPQ",
+    "derived": "phq9_ge_10",
+    "endpoint": "age-60-plus:phq9-ge10",
+    "label": "PHQ-9 total at or above 10 points",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "PHQ-9 total score at or above 10 points",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "DPQ010",
+      "DPQ020",
+      "DPQ030",
+      "DPQ040",
+      "DPQ050",
+      "DPQ060",
+      "DPQ070",
+      "DPQ080",
+      "DPQ090"
+    ],
+    "status": "evaluated",
+    "study_role": "depressive_symptom_summary",
+    "study_title": "NHANES Depressive Symptom and Functional Impact Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:depression:v1:age-60-plus:phq9-ge10"
+  }
+]

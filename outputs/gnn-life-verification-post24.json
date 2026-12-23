@@ -1,0 +1,248 @@
+{
+  "browser_offline": {
+    "public_sha256": "b94ba4ec6c95a25933ba7584e15fdf05457ce90b6510a4089065a1b460f6d538",
+    "status": "not_rerun_post24"
+  },
+  "exact_artifacts": {
+    "gnn-life-coverage-post24.html": "b94ba4ec6c95a25933ba7584e15fdf05457ce90b6510a4089065a1b460f6d538",
+    "gnn-life-qualification-post24.json": "ab81ed72fc1ae2742f5dceeb106ad4f0d2ceb61f43c68f33cf9df68a7b81da6f",
+    "gnn-life-rxinfer-2026.12.17.post24.SHA256": "a3688c2858993f5280628fd2bdd22383fb636d8e57ab98fe76561c0a3dc222a8",
+    "gnn-life-rxinfer-2026.12.17.post24.zip": "7be89b5ea250e7456ed4fd8ac79ed8fead5ff029ab5149bf95693456ede67209"
+  },
+  "extracted_qualification_reproduced": true,
+  "extracted_sha256sums_verified": true,
+  "fresh_runtime_replays": {
+    "spirometry_fresh_build_byte_identical": true,
+    "spirometry_native_proof_equal": true
+  },
+  "native_conjugate_replay": {
+    "all_outputs_reproduced": true,
+    "programs": 271,
+    "studies": {
+      "conjugate-austraits-adult-morphology": {
+        "models": 4358,
+        "native_calls": 8716
+      },
+      "conjugate-combine-mammal-genus": {
+        "models": 2930,
+        "native_calls": 5860
+      },
+      "conjugate-dgrpool-sleep-rhythm-line": {
+        "models": 744,
+        "native_calls": 1488
+      },
+      "conjugate-dgrpool-wing-line": {
+        "models": 1938,
+        "native_calls": 3876
+      },
+      "conjugate-fishmorph-genus": {
+        "models": 2526,
+        "native_calls": 5052
+      },
+      "conjugate-leptraits-wing-morphology": {
+        "models": 462,
+        "native_calls": 924
+      },
+      "conjugate-mimic-fhir-lab-observations": {
+        "models": 53,
+        "native_calls": 106
+      },
+      "conjugate-nhanes-adiposity-report": {
+        "models": 2,
+        "native_calls": 4
+      },
+      "conjugate-nhanes-assays": {
+        "models": 811,
+        "native_calls": 1622
+      },
+      "conjugate-nhanes-audiometry-coupling": {
+        "models": 12,
+        "native_calls": 24
+      },
+      "conjugate-nhanes-balance-function": {
+        "models": 244,
+        "native_calls": 488
+      },
+      "conjugate-nhanes-bilateral-hearing": {
+        "models": 2,
+        "native_calls": 4
+      },
+      "conjugate-nhanes-biomarkers": {
+        "models": 949,
+        "native_calls": 1898
+      },
+      "conjugate-nhanes-bp-cooperation": {
+        "models": 3,
+        "native_calls": 6
+      },
+      "conjugate-nhanes-cognition-performance": {
+        "models": 353,
+        "native_calls": 706
+      },
+      "conjugate-nhanes-cotinine-smoking": {
+        "models": 2,
+        "native_calls": 4
+      },
+      "conjugate-nhanes-cvfitness-exam": {
+        "models": 510,
+        "native_calls": 1020
+      },
+      "conjugate-nhanes-dental-evidence-exchange": {
+        "models": 3,
+        "native_calls": 6
+      },
+      "conjugate-nhanes-dietary-recall": {
+        "models": 5961,
+        "native_calls": 11922
+      },
+      "conjugate-nhanes-dxa-scan": {
+        "models": 2039,
+        "native_calls": 4078
+      },
+      "conjugate-nhanes-endocrine-metabolism": {
+        "models": 687,
+        "native_calls": 1374
+      },
+      "conjugate-nhanes-functioning": {
+        "models": 1427,
+        "native_calls": 2854
+      },
+      "conjugate-nhanes-functioning-pair": {
+        "models": 24,
+        "native_calls": 48
+      },
+      "conjugate-nhanes-glycemia-exchange": {
+        "models": 3,
+        "native_calls": 6
+      },
+      "conjugate-nhanes-hematology-chemistry": {
+        "models": 1101,
+        "native_calls": 2202
+      },
+      "conjugate-nhanes-lipids-report": {
+        "models": 2,
+        "native_calls": 4
+      },
+      "conjugate-nhanes-oral-health": {
+        "models": 3300,
+        "native_calls": 6600
+      },
+      "conjugate-nhanes-ordered-systolic": {
+        "models": 2,
+        "native_calls": 4
+      },
+      "conjugate-nhanes-renal-report": {
+        "models": 2,
+        "native_calls": 4
+      },
+      "conjugate-nhanes-smoking-interview": {
+        "models": 117,
+        "native_calls": 234
+      },
+      "conjugate-nhanes-spirometry-panel": {
+        "models": 436,
+        "native_calls": 872
+      },
+      "conjugate-nhanes-spirometry-report": {
+        "models": 2,
+        "native_calls": 4
+      },
+      "conjugate-nhanes-thyroid-elastography": {
+        "models": 615,
+        "native_calls": 1230
+      },
+      "conjugate-nhanes-trace-metals": {
+        "models": 724,
+        "native_calls": 1448
+      },
+      "conjugate-nhanes-weight-report": {
+        "models": 120,
+        "native_calls": 240
+      },
+      "conjugate-saproxylic-beetles-genus": {
+        "models": 1258,
+        "native_calls": 2516
+      }
+    }
+  },
+  "new_study_summary": {
+    "clinical": {
+      "direct_variables": 78,
+      "evaluated_by_population": {
+        "age-20-39": 19,
+        "age-20-plus": 20,
+        "age-40-59": 19,
+        "age-60-79": 20
+      },
+      "evaluated_by_study_role": {
+        "baseline_lung_function": 44,
+        "bronchodilator_selection": 4,
+        "exam_workflow": 8,
+        "pre_exam_status": 4,
+        "quality_attribute": 18
+      },
+      "heldout_endpoint_rows": 145985,
+      "hierarchical_heldout_endpoint_rows": 96140,
+      "hierarchical_variables": 67,
+      "source_columns_inventoried": 52,
+      "source_outcome_channels_inventoried": 80,
+      "variables_evaluated": 78
+    },
+    "clinical_native": {
+      "calls": 872,
+      "maximum_oracle_error": 2.2737367544323206e-13,
+      "models": 436,
+      "models_sha256": "a6a75810f5ef1dbf5fe9f06ef76754cfc40b22ff7d092530f174a6f9085ba9c1",
+      "programs": 4
+    },
+    "source_audit": {
+      "development_psu_disjoint": true,
+      "independent_validation_wave": "G",
+      "mutated_heldout_values_fit_invariant": 146182,
+      "published_component_design": {
+        "F": {
+          "codebook_fields": 52,
+          "design_psus": 31,
+          "positive_weight_age_eligible": 5663,
+          "source_rows": 8195,
+          "survey_weight": "WTMEC2YR"
+        },
+        "G": {
+          "codebook_fields": 52,
+          "design_psus": 31,
+          "positive_weight_age_eligible": 4993,
+          "source_rows": 7495,
+          "survey_weight": "WTMEC2YR"
+        }
+      }
+    },
+    "typed_value_reconstructions": 291970
+  },
+  "post23_replay_verification": {
+    "fhir_exact_qualified": 924,
+    "fhir_exact_total": 933,
+    "fhir_remaining_open": 9,
+    "post23_archive_unchanged": "e822b89dc2e9a17a73acdbd544d1a008ab1efd63bfa9dcf8b50c85634c3767e0",
+    "post23_qualification_unchanged": "bcf7f3e9c925b233735688e77c98848c07b5491fd73288534b0db338f0832c45",
+    "post23_verify_chain_reproduced": true
+  },
+  "registry": {
+    "held_out_outcome_context": 7751,
+    "new_outcome_variables": 78,
+    "rows": 140609
+  },
+  "release": "2026.12.17.post24",
+  "runtime": {
+    "julia": "1.13.4",
+    "rxinfer": "6.1.0"
+  },
+  "standalone_installed_wheels_executed_in_rxinfer": [
+    "FHIR R4",
+    "human HPO",
+    "Drosophila phenotype"
+  ],
+  "strict_gnn_core_validation": {
+    "clinical_documents": 4
+  },
+  "verified_archive_members": 6824
+}

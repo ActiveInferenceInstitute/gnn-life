@@ -1,0 +1,28 @@
+{
+  "sources": {
+    "dpo": 257,
+    "hao": 2596,
+    "hp": 20606,
+    "pato": 2847,
+    "phenopacket": 418,
+    "upheno": 71031
+  },
+  "families": {
+    "categorical": 61535,
+    "deterministic": 36162,
+    "gamma_poisson": 54,
+    "gaussian": 3,
+    "lognormal": 1
+  },
+  "inventory_sha256": "45c1914a3192f007096f6e38d5ce97d1524917ace699df23b61b391fc502dd15",
+  "messages": 75,
+  "field_entries": 302,
+  "term_entries": {
+    "dpo": 257,
+    "hao": 2596,
+    "hp": 20606,
+    "pato": 2847,
+    "upheno": 54198
+  },
+  "comparison_links": 16833
+}

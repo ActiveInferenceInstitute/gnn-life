@@ -1,0 +1,19 @@
+{\footnotesize
+\renewcommand{\arraystretch}{1.18}
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.12\linewidth}>{\raggedright\arraybackslash}p{0.16\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}@{}}
+\caption{GNN state-space matrix supplement. Matrices are declared in \texttt{StateSpaceBlock}; entries are parent-conditioned probabilities in column-oriented GNN notation. Model examples are local source records used for Figures~\ref{fig:gnn-state-space} and~\ref{fig:gnn-record-corpus}.}\label{tab:statespace}\\
+\toprule
+Object & Dimension & Semantics and normalization & Conjugate / computational role & Source examples \\
+\midrule
+\endfirsthead
+\toprule Object & Dimension & Semantics and normalization & Role & Examples \\ \midrule \endhead
+\bottomrule \endfoot
+$A$ & $O\times S$ & Likelihood $P(o\mid s)=A_{o,s}$; columns sum to one: $\sum_o A_{o,s}=1$ & Each column $A_{:,s}\sim\mathrm{Dirichlet}(\alpha^A_{:,s})$; posterior counts add $n_{o,s}$ & Record A, cooperation A, phenotype A \\
+$B$ & $S\times S\times U$ & Transition $P(s'\mid s,u)=B_{s',s,u}$; $\sum_{s'}B_{s',s,u}=1$ & Columns $B_{:,s,u}\sim\mathrm{Dirichlet}(\alpha^B_{:,s,u})$; posterior counts add $n_{s',s,u}$ & Record B, cooperation B \\
+$K$, $L$ & $H\times S$, $O_P\times H$ & Auxiliary phenotype transition and examination likelihood used by the longitudinal cooperation model & Same column-stochastic and Dirichlet treatment as $B$ and $A$ & Cooperation $K,L_{\mathrm{exam}}$ \\
+$C$ & $O$ & Finite outcome-preference vector; sign and scale depend on the active-inference convention and are never an observation likelihood & Used in policy scoring; not estimated by observation counts in GNN Life & Record-level policy/decision examples \\
+$D$ & $S$ & Initial-state prior $P(s_0)=D_s$; simplex constraint $\sum_s D_s=1$ & $D\sim\mathrm{Dirichlet}(\alpha^D)$; posterior adds initial-state counts & Human, Drosophila, ant, bee, record and cooperation records \\
+$q(s_t)$ & $S$ & Filtering belief over latent state at window $t$ & Exact forward update from $A$, $B$, $D$; residual norm reported by replay & Synthetic and hybrid GNN records \\
+\end{longtable}
+}

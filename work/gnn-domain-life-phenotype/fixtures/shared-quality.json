@@ -1,0 +1,16 @@
+{
+  "relation": "shared_quality",
+  "quality_id": "PATO:0000586",
+  "source": "urn:gnn-life:synthetic-entity-quality-comparison",
+  "version": "1",
+  "left": {
+    "taxon_id": "NCBITaxon:258706",
+    "term_id": "EXAMPLE:AntLargerAntenna",
+    "entity_id": "HAO:0000101"
+  },
+  "right": {
+    "taxon_id": "NCBITaxon:7460",
+    "term_id": "EXAMPLE:BeeLargerWing",
+    "entity_id": "HAO:0001089"
+  }
+}

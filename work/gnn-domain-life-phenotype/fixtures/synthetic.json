@@ -1,0 +1,14 @@
+{
+  "graphs": [
+    {
+      "id": "urn:example:ontology",
+      "nodes": [
+        {"id": "http://purl.obolibrary.org/obo/EXAMPLE_0001", "type": "CLASS", "lbl": "observed trait variation"},
+        {"id": "http://purl.obolibrary.org/obo/EXAMPLE_0002", "type": "CLASS", "lbl": "increased trait magnitude"}
+      ],
+      "edges": [
+        {"sub": "http://purl.obolibrary.org/obo/EXAMPLE_0002", "pred": "is_a", "obj": "http://purl.obolibrary.org/obo/EXAMPLE_0001"}
+      ]
+    }
+  ]
+}

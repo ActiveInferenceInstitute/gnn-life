@@ -1,0 +1,128 @@
+{
+  "build": "pdflatex -> bibtex -> pdflatex -> pdflatex (pdfTeX 1.40.29, TeX Live 2026); zero overfull/underfull/undefined warnings",
+  "counts": {
+    "assumptions": 1,
+    "bibliography_entries": 58,
+    "corollaries": 2,
+    "definitions": 9,
+    "equations_labeled": 35,
+    "figures": 20,
+    "propositions": 13,
+    "protocols": 3,
+    "remarks": 2,
+    "tables": 13
+  },
+  "cover": {
+    "bytes": 239213,
+    "file": "figures/cover.png",
+    "sha256": "3372c97673787b20b8c8e6dc2051cdf0550f960bc3edf2a08253f7b488a1f02b"
+  },
+  "date": "2026-12-23",
+  "deliverables": {
+    "cover_png": {
+      "path": "figures/cover.png",
+      "sha256": "3372c97673787b20b8c8e6dc2051cdf0550f960bc3edf2a08253f7b488a1f02b"
+    },
+    "manuscript_pdf": {
+      "path": "gnn-life-manuscript.pdf",
+      "sha256": "1b6be452cc01d9f2099e7d27d0a259fbb134236e2be3c43382398a6130517273"
+    }
+  },
+  "front_layout": {
+    "page_1": "full-page redesigned cover image",
+    "page_2": "title, subtitle, abstract, keywords, Figure 1 graphical abstract",
+    "page_3": "Figure 2 EHR format overview + Section 1 Introduction",
+    "page_4": "Figure 3 standards/ontology landscape + Section 2 background",
+    "page_5": "Section 2 continuation / Section 3 domain architecture",
+    "page_6": "Figure 4 study design/wave lattice + Section 3 continuation",
+    "page_7": "Formal foundations and notation table onward"
+  },
+  "manuscript": "GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes",
+  "new_visuals": {
+    "figure_10_layer29_page": 21,
+    "figure_5_gnn_state_space_page": 12,
+    "hyperlinks_red": true,
+    "table_3_new_studies_page": 20,
+    "table_4_studies_page": 20
+  },
+  "pdf": {
+    "bytes": 1465279,
+    "file": "gnn-life-manuscript.pdf",
+    "pages": 47,
+    "sha256": "1b6be452cc01d9f2099e7d27d0a259fbb134236e2be3c43382398a6130517273"
+  },
+  "release_basis": "2026.12.17.post29",
+  "software": {
+    "matplotlib": "Agg vector PDFs; SOURCE_DATE_EPOCH=1797984000",
+    "python": "3.14",
+    "texlive": "2026"
+  },
+  "source": {
+    "bib_sha256": "70178613f1f45c9aecae27b15b409802db8d7fa4d8be7c3e19e68f3c07c7a200",
+    "figures": {
+      "cover.pdf": "d30c59c422f2071d516b34ed9b49d9e3d0f4dfb4a1c0b8b6292614f87403798f",
+      "cover.png": "3372c97673787b20b8c8e6dc2051cdf0550f960bc3edf2a08253f7b488a1f02b",
+      "fig_cooperation.pdf": "f662dee13773f40444a24d340d368403fb8064b141da42f941cd2e959894de70",
+      "fig_cooperation.png": "5f0ee561a512d73c0a0b90836aef2e0ced72cf733214c28a16defb673224ecab",
+      "fig_ehr_overview.pdf": "ecdfbc43d6ff6658429f66934c50154fc17e81bb7103f8953739d94960ff94c7",
+      "fig_exchange.pdf": "bd975bc8fac351428d49ac7bc247fbf9ff30681e638041105b860bdb6411112a",
+      "fig_fhir.pdf": "0bee4abe59dfc4441300d9307bc9385614ee72fdf61c689e388eeb68299f996a",
+      "fig_field_replay.pdf": "8456568168970241c871c702c06b7812b4570d883868a4c9d544274df9021124",
+      "fig_field_replay.png": "b7d193fafdc19ffe69c9f40a8d1b07064af0a88ba408358fe96024fdc3734e17",
+      "fig_gnn_matrix_atlas.pdf": "d946942a5318b4bd0743c37757e93d2ce10d7003ed68d710552d2c9b34c8003e",
+      "fig_gnn_matrix_atlas.png": "2a1afd3accb53f80a8c22781a481f2b7c7d5779a4090a913573a77b6486fc74e",
+      "fig_gnn_record_corpus.pdf": "1a8e4813276b4d950eccf43f157abda00f770354b6a13f0de0b8e07072ba91a7",
+      "fig_gnn_record_corpus.png": "519d462317a6d13bd0eb14592052181c62c0c78e299ee5993ab329843d556f51",
+      "fig_gnn_statespace.pdf": "595e102e302104b2b547bb54d7df7533a89692c32fa50af2743198fa67d0cbff",
+      "fig_gnn_statespace.png": "f2f7242f847f182524a716f1028576e7b19e445ee75dbd89e599592e3c54f4b2",
+      "fig_graphical_abstract.pdf": "6f03330ae7d216c958a93d83da098f3160e774fc77f71070a72e0a23b236558d",
+      "fig_graphical_abstract.png": "1ef4a37636f4827767f3fa54ea57c0d8df5cc3fe0059aa1934f8863c941dcd76",
+      "fig_growth.pdf": "933e4754380a05c90a3c28ddd4982dc37c46cbb3e62acb2829ef3074946991a6",
+      "fig_hierarchy.pdf": "bfcaf9055b9b95825651e0ac1fe15619d2f6ac95dec8cbd0cf260155eb0fdbc0",
+      "fig_layer29.pdf": "92f7f4caa00fa88e1274633f3815b110aed2cd9cea45c4b860cabb146a13ab04",
+      "fig_layer29.png": "bc44a8409d8fcf6d1e573d8c595f1b947f6397d906e41186d5a65d83ebafbd28",
+      "fig_local_temporal.pdf": "a5797c8eceb0059ba2ac04fcb4c3fc7ea2d68b138a20041f6a248c0371f73efc",
+      "fig_local_temporal.png": "8c41f0eed3d414437342ff3f23dc9bb26eb961ae2d3dbccb566a4c6b0ace720b",
+      "fig_native_models.pdf": "6238ce08a243fce283bd64696d4878da14e7e46cfca79472b4aa0cd0ca60e996",
+      "fig_pit.pdf": "6a8ee81f494c60359520c46acb97e56c0f8708ea93b3e24b877c3407ba4fbb39",
+      "fig_post26.pdf": "12440e13b0d7f89cac990f40620a392949c12b22104d57a17179ae59ca871db6",
+      "fig_registry.pdf": "64a27ee09f4d5dae854623ae3f9e65617117e6d019bab270522edf53bd794632",
+      "fig_replay_growth.pdf": "f1b6cee2aaa1b6a8a3f52b5060ff178ba65544b39205c0a13fbabff3c1155856",
+      "fig_standards.pdf": "e19fa3fdc907158f281560b27146c5d4826cb5a8f85bbfc3eca5bb5b058a1c03",
+      "fig_study_design.pdf": "1890ad59a307d666498bb71001b9739fd743fabfe9d98cc4c22e5860ce219723"
+    },
+    "scripts": {
+      "make_assets.py": "223b90586499b835492d3e2566b0c517efe4bdbd31942e7b86765ca11db0d3bb",
+      "make_atlas_figures.py": "255f5dc1a2640293bfd55ae3a9c7264eee8be691e9103ad0c575d573915ca4b4",
+      "make_build_receipt.py": "a9d78cb50abf1a22fe62a8c9ce6167083f87e310f8dbe545662f352e5c71948b",
+      "make_extra_assets.py": "41fe866ec3a01cbfb220fc6a85779d9b246fb7b47fc886c160eab698f5aebaa2",
+      "make_front_figures.py": "47eb65a77b79838ade2c9f329c3b12b4f212b71efe9cbdbfe5aa6e7d5312bec6",
+      "make_gnn_matrix_figures.py": "e170e1a8f82aae7b75ba65073545fa2d91ecb7ac9e0682bb489396ffca7f8c06",
+      "make_post29_figures.py": "f8553869fe2ddcba5d7aeea919c7a0a7b1290d9377c3103a8d0feaad6e09e9bd",
+      "refresh_appendix_hashes.py": "ef7d02c4bf9d47d4ca4cc0c9d4cef57bc4e232cd9421345733635f4f7db333e2"
+    },
+    "tables": {
+      "appendix_hashes.tex": "f98fbcb3f7c516b1185e3adc6279838dcb223ac52757073d19c8aa643ac80176",
+      "tab_cooperation.tex": "9f9f814c0a9bcefe0d462a401823456cfdb6eb4046f65bc716cb330e3612b4d3",
+      "tab_hier_supp.tex": "68e9a6f83ac773c5d37dd67607f35808197a88650d6db613c0dbceea06cc6494",
+      "tab_hyperlinks.tex": "ad7d432090a25ad1696fd58ef0b7f993e5090413a03de1cc5ea6d82441d2a212",
+      "tab_native_roster.tex": "a9c393094cb06113ed8c9a4d24df16b71550ad1b802ada1f35affaf6095ffe2e",
+      "tab_new_studies.tex": "ea32b612b0db1f08bb3e402d260fc77d58ef036e3dc3526b14990205cbbd9f39",
+      "tab_notation.tex": "e302385c7cfc21306fc0c8259e7144ae9741dbf6f0996ea24f1fc16e0b86bbac",
+      "tab_open.tex": "e999fdb2c675450c3deaa28961cbc31442aec81cee3868727ca6bada68dfa345",
+      "tab_post26_full.tex": "f51e50ab3937e9c7e4259dc4260d95a899bad0d0806846de42b352b2cf3cce96",
+      "tab_post26_roles.tex": "5160cb5662529e5ad194efc69a91b4d9c6bc0fd1189f8616103c8ca010544915",
+      "tab_releases.tex": "9572d656c6cec44d3d0aa3d10940e81446e4cb8107126ff9cadfc49962a5832c",
+      "tab_sources.tex": "cd07dfdc92282d98133d73952942fa65a43202ec86d48aad73ca33cdb69a94cb",
+      "tab_statespace.tex": "6cda9db33518506dbc31a5a25edf51294b37a1a07a0b1f0a5765b417a7327a0b",
+      "tab_studies.tex": "23d10d9a2d23abb6d2dcece1813be34151e6bc8809117e3f4f178cec3c571478"
+    },
+    "tex_sha256": "ce15fa2aab80064c79a03dda9c90c1d3221a9169de7e8dd37b0de97d2c01a1c4"
+  },
+  "subtitle": "Reversible record graphs, state-space matrices, exact Bayesian exchange and native RxInfer verification",
+  "warnings": {
+    "Overfull": 0,
+    "Underfull": 0,
+    "undefined": 0
+  }
+}

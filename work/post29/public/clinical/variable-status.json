@@ -1,0 +1,3002 @@
+[
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2778
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5498
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2629
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2514
+      }
+    },
+    "component": "TCHOL",
+    "derived": "total_cholesterol_mg_dl",
+    "endpoint": "age-20-plus:total-cholesterol",
+    "fhir_branch": "Quantity",
+    "label": "Total cholesterol",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Total serum cholesterol in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-20-plus:total-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2775
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5497
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2627
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2512
+      }
+    },
+    "component": "HDL",
+    "derived": "hdl_cholesterol_mg_dl",
+    "endpoint": "age-20-plus:hdl-cholesterol",
+    "fhir_branch": "Quantity",
+    "label": "Direct HDL cholesterol",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Direct HDL cholesterol in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDHDD"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-20-plus:hdl-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2775
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5497
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2627
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2512
+      }
+    },
+    "component": "LIPID",
+    "derived": "non_hdl_cholesterol_mg_dl",
+    "endpoint": "age-20-plus:non-hdl-cholesterol",
+    "fhir_branch": "Quantity",
+    "label": "Non-HDL cholesterol",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived non-HDL cholesterol (total minus HDL) in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC",
+      "LBDHDD"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-20-plus:non-hdl-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2775
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5497
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2627
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2510
+      }
+    },
+    "component": "LIPID",
+    "derived": "tc_hdl_ratio",
+    "endpoint": "age-20-plus:tc-hdl-ratio",
+    "fhir_branch": "Quantity",
+    "label": "Total cholesterol to HDL ratio",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived total-cholesterol to HDL-cholesterol ratio",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC",
+      "LBDHDD"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "ratio",
+    "variable_id": "study:nhanes:lipids-panel:age-20-plus:tc-hdl-ratio"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1307
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2838
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1251
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 1178
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "log_triglycerides_ln_mg_dl",
+    "endpoint": "age-20-plus:log-triglycerides",
+    "fhir_branch": "Quantity",
+    "label": "Log triglycerides",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Log fasting serum triglycerides in ln(mg/dL)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTR",
+      "LBXTLG"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "ln(mg/dL)",
+    "variable_id": "study:nhanes:lipids-panel:age-20-plus:log-triglycerides"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1301
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2805
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1237
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 1166
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "friedewald_ldl_mg_dl",
+    "endpoint": "age-20-plus:friedewald-ldl",
+    "fhir_branch": "Quantity",
+    "label": "Friedewald LDL cholesterol",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Friedewald calculated LDL cholesterol in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDLDL"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-20-plus:friedewald-ldl"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1301
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2806
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1238
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 1166
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "martin_hopkins_ldl_mg_dl",
+    "endpoint": "age-20-plus:martin-hopkins-ldl",
+    "fhir_branch": "Quantity",
+    "label": "Martin-Hopkins LDL cholesterol",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Martin-Hopkins calculated LDL cholesterol in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDLDLM"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-20-plus:martin-hopkins-ldl"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1305
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2834
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1249
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 1175
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "nih_ldl2_mg_dl",
+    "endpoint": "age-20-plus:nih-ldl2",
+    "fhir_branch": "Quantity",
+    "label": "NIH equation 2 LDL cholesterol",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "NIH equation 2 calculated LDL cholesterol in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDLDLN"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-20-plus:nih-ldl2"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "Below 240 mg/dL",
+      "240 mg/dL or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2778
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5498
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2629
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2514
+      }
+    },
+    "component": "TCHOL",
+    "derived": "high_total_cholesterol",
+    "endpoint": "age-20-plus:high-total-cholesterol",
+    "fhir_branch": "CodeableConcept",
+    "label": "High total cholesterol (>=240 mg/dL)",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Total cholesterol at or above 240 mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-20-plus:high-total-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "Not low",
+      "Low HDL cholesterol"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2775
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5497
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2627
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2512
+      }
+    },
+    "component": "HDL",
+    "derived": "low_hdl_cholesterol",
+    "endpoint": "age-20-plus:low-hdl-cholesterol",
+    "fhir_branch": "CodeableConcept",
+    "label": "Low HDL cholesterol (sex-specific)",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Sex-specific low HDL cholesterol (below 40 mg/dL men, 50 mg/dL women)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDHDD"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-20-plus:low-hdl-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "Below 130 mg/dL",
+      "130 mg/dL or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2775
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5497
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2627
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2512
+      }
+    },
+    "component": "LIPID",
+    "derived": "high_non_hdl_cholesterol",
+    "endpoint": "age-20-plus:high-non-hdl-cholesterol",
+    "fhir_branch": "CodeableConcept",
+    "label": "High non-HDL cholesterol (>=130 mg/dL)",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Non-HDL cholesterol at or above 130 mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC",
+      "LBDHDD"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-20-plus:high-non-hdl-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "Below 150 mg/dL",
+      "150 mg/dL or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1307
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2838
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1251
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 1178
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "high_triglycerides",
+    "endpoint": "age-20-plus:high-triglycerides",
+    "fhir_branch": "CodeableConcept",
+    "label": "High triglycerides (>=150 mg/dL)",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Fasting triglycerides at or above 150 mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTR",
+      "LBXTLG"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-20-plus:high-triglycerides"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "Below 130 mg/dL",
+      "130 mg/dL or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1301
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2805
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1237
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 1166
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "elevated_ldl_friedewald",
+    "endpoint": "age-20-plus:elevated-ldl-friedewald",
+    "fhir_branch": "CodeableConcept",
+    "label": "Elevated Friedewald LDL (>=130 mg/dL)",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Friedewald LDL cholesterol at or above 130 mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDLDL"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-20-plus:elevated-ldl-friedewald"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "Below 130 mg/dL",
+      "130 mg/dL or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1305
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2834
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1249
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 1175
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "elevated_ldl_nih2",
+    "endpoint": "age-20-plus:elevated-ldl-nih2",
+    "fhir_branch": "CodeableConcept",
+    "label": "Elevated NIH equation 2 LDL (>=130 mg/dL)",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "NIH equation 2 LDL cholesterol at or above 130 mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDLDLN"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-20-plus:elevated-ldl-nih2"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "No dyslipidemia criterion",
+      "One or more criteria"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1299
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2804
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1236
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 1166
+      }
+    },
+    "component": "FAST_LIPID",
+    "derived": "composite_dyslipidemia",
+    "endpoint": "age-20-plus:composite-dyslipidemia",
+    "fhir_branch": "CodeableConcept",
+    "label": "Composite dyslipidemia criterion",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Composite dyslipidemia criterion across total cholesterol, HDL, triglycerides and Friedewald LDL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC",
+      "LBDHDD",
+      "LBXTR",
+      "LBXTLG",
+      "LBDLDL"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-20-plus:composite-dyslipidemia"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 862
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1383
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 772
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 755
+      }
+    },
+    "component": "TCHOL",
+    "derived": "total_cholesterol_mg_dl",
+    "endpoint": "age-20-39:total-cholesterol",
+    "fhir_branch": "Quantity",
+    "label": "Total cholesterol",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Total serum cholesterol in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-20-39:total-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 862
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1383
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 772
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 753
+      }
+    },
+    "component": "HDL",
+    "derived": "hdl_cholesterol_mg_dl",
+    "endpoint": "age-20-39:hdl-cholesterol",
+    "fhir_branch": "Quantity",
+    "label": "Direct HDL cholesterol",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Direct HDL cholesterol in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDHDD"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-20-39:hdl-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 862
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1383
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 772
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 753
+      }
+    },
+    "component": "LIPID",
+    "derived": "non_hdl_cholesterol_mg_dl",
+    "endpoint": "age-20-39:non-hdl-cholesterol",
+    "fhir_branch": "Quantity",
+    "label": "Non-HDL cholesterol",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived non-HDL cholesterol (total minus HDL) in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC",
+      "LBDHDD"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-20-39:non-hdl-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 862
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1383
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 772
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 751
+      }
+    },
+    "component": "LIPID",
+    "derived": "tc_hdl_ratio",
+    "endpoint": "age-20-39:tc-hdl-ratio",
+    "fhir_branch": "Quantity",
+    "label": "Total cholesterol to HDL ratio",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived total-cholesterol to HDL-cholesterol ratio",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC",
+      "LBDHDD"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "ratio",
+    "variable_id": "study:nhanes:lipids-panel:age-20-39:tc-hdl-ratio"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 391
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 676
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 372
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 354
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "log_triglycerides_ln_mg_dl",
+    "endpoint": "age-20-39:log-triglycerides",
+    "fhir_branch": "Quantity",
+    "label": "Log triglycerides",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Log fasting serum triglycerides in ln(mg/dL)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTR",
+      "LBXTLG"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "ln(mg/dL)",
+    "variable_id": "study:nhanes:lipids-panel:age-20-39:log-triglycerides"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 389
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 671
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 371
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 348
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "friedewald_ldl_mg_dl",
+    "endpoint": "age-20-39:friedewald-ldl",
+    "fhir_branch": "Quantity",
+    "label": "Friedewald LDL cholesterol",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Friedewald calculated LDL cholesterol in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDLDL"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-20-39:friedewald-ldl"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 389
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 671
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 371
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 348
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "martin_hopkins_ldl_mg_dl",
+    "endpoint": "age-20-39:martin-hopkins-ldl",
+    "fhir_branch": "Quantity",
+    "label": "Martin-Hopkins LDL cholesterol",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Martin-Hopkins calculated LDL cholesterol in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDLDLM"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-20-39:martin-hopkins-ldl"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 391
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 676
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 372
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 353
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "nih_ldl2_mg_dl",
+    "endpoint": "age-20-39:nih-ldl2",
+    "fhir_branch": "Quantity",
+    "label": "NIH equation 2 LDL cholesterol",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "NIH equation 2 calculated LDL cholesterol in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDLDLN"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-20-39:nih-ldl2"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "Below 240 mg/dL",
+      "240 mg/dL or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 862
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1383
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 772
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 755
+      }
+    },
+    "component": "TCHOL",
+    "derived": "high_total_cholesterol",
+    "endpoint": "age-20-39:high-total-cholesterol",
+    "fhir_branch": "CodeableConcept",
+    "label": "High total cholesterol (>=240 mg/dL)",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Total cholesterol at or above 240 mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-20-39:high-total-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "Not low",
+      "Low HDL cholesterol"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 862
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1383
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 772
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 753
+      }
+    },
+    "component": "HDL",
+    "derived": "low_hdl_cholesterol",
+    "endpoint": "age-20-39:low-hdl-cholesterol",
+    "fhir_branch": "CodeableConcept",
+    "label": "Low HDL cholesterol (sex-specific)",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Sex-specific low HDL cholesterol (below 40 mg/dL men, 50 mg/dL women)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDHDD"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-20-39:low-hdl-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "Below 130 mg/dL",
+      "130 mg/dL or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 862
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1383
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 772
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 753
+      }
+    },
+    "component": "LIPID",
+    "derived": "high_non_hdl_cholesterol",
+    "endpoint": "age-20-39:high-non-hdl-cholesterol",
+    "fhir_branch": "CodeableConcept",
+    "label": "High non-HDL cholesterol (>=130 mg/dL)",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Non-HDL cholesterol at or above 130 mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC",
+      "LBDHDD"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-20-39:high-non-hdl-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "Below 150 mg/dL",
+      "150 mg/dL or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 391
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 676
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 372
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 354
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "high_triglycerides",
+    "endpoint": "age-20-39:high-triglycerides",
+    "fhir_branch": "CodeableConcept",
+    "label": "High triglycerides (>=150 mg/dL)",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Fasting triglycerides at or above 150 mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTR",
+      "LBXTLG"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-20-39:high-triglycerides"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "Below 130 mg/dL",
+      "130 mg/dL or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 389
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 671
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 371
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 348
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "elevated_ldl_friedewald",
+    "endpoint": "age-20-39:elevated-ldl-friedewald",
+    "fhir_branch": "CodeableConcept",
+    "label": "Elevated Friedewald LDL (>=130 mg/dL)",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Friedewald LDL cholesterol at or above 130 mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDLDL"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-20-39:elevated-ldl-friedewald"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "Below 130 mg/dL",
+      "130 mg/dL or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 391
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 676
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 372
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 353
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "elevated_ldl_nih2",
+    "endpoint": "age-20-39:elevated-ldl-nih2",
+    "fhir_branch": "CodeableConcept",
+    "label": "Elevated NIH equation 2 LDL (>=130 mg/dL)",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "NIH equation 2 LDL cholesterol at or above 130 mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDLDLN"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-20-39:elevated-ldl-nih2"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "No dyslipidemia criterion",
+      "One or more criteria"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 389
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 671
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 371
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 348
+      }
+    },
+    "component": "FAST_LIPID",
+    "derived": "composite_dyslipidemia",
+    "endpoint": "age-20-39:composite-dyslipidemia",
+    "fhir_branch": "CodeableConcept",
+    "label": "Composite dyslipidemia criterion",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Composite dyslipidemia criterion across total cholesterol, HDL, triglycerides and Friedewald LDL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC",
+      "LBDHDD",
+      "LBXTR",
+      "LBXTLG",
+      "LBDLDL"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-20-39:composite-dyslipidemia"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 932
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1598
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 856
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 843
+      }
+    },
+    "component": "TCHOL",
+    "derived": "total_cholesterol_mg_dl",
+    "endpoint": "age-40-59:total-cholesterol",
+    "fhir_branch": "Quantity",
+    "label": "Total cholesterol",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Total serum cholesterol in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-40-59:total-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 930
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1598
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 855
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 843
+      }
+    },
+    "component": "HDL",
+    "derived": "hdl_cholesterol_mg_dl",
+    "endpoint": "age-40-59:hdl-cholesterol",
+    "fhir_branch": "Quantity",
+    "label": "Direct HDL cholesterol",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Direct HDL cholesterol in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDHDD"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-40-59:hdl-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 930
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1598
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 855
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 843
+      }
+    },
+    "component": "LIPID",
+    "derived": "non_hdl_cholesterol_mg_dl",
+    "endpoint": "age-40-59:non-hdl-cholesterol",
+    "fhir_branch": "Quantity",
+    "label": "Non-HDL cholesterol",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived non-HDL cholesterol (total minus HDL) in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC",
+      "LBDHDD"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-40-59:non-hdl-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 930
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1598
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 855
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 843
+      }
+    },
+    "component": "LIPID",
+    "derived": "tc_hdl_ratio",
+    "endpoint": "age-40-59:tc-hdl-ratio",
+    "fhir_branch": "Quantity",
+    "label": "Total cholesterol to HDL ratio",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived total-cholesterol to HDL-cholesterol ratio",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC",
+      "LBDHDD"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "ratio",
+    "variable_id": "study:nhanes:lipids-panel:age-40-59:tc-hdl-ratio"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 454
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 832
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 400
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 409
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "log_triglycerides_ln_mg_dl",
+    "endpoint": "age-40-59:log-triglycerides",
+    "fhir_branch": "Quantity",
+    "label": "Log triglycerides",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Log fasting serum triglycerides in ln(mg/dL)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTR",
+      "LBXTLG"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "ln(mg/dL)",
+    "variable_id": "study:nhanes:lipids-panel:age-40-59:log-triglycerides"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 451
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 814
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 392
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 403
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "friedewald_ldl_mg_dl",
+    "endpoint": "age-40-59:friedewald-ldl",
+    "fhir_branch": "Quantity",
+    "label": "Friedewald LDL cholesterol",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Friedewald calculated LDL cholesterol in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDLDL"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-40-59:friedewald-ldl"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 451
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 814
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 392
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 403
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "martin_hopkins_ldl_mg_dl",
+    "endpoint": "age-40-59:martin-hopkins-ldl",
+    "fhir_branch": "Quantity",
+    "label": "Martin-Hopkins LDL cholesterol",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Martin-Hopkins calculated LDL cholesterol in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDLDLM"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-40-59:martin-hopkins-ldl"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 453
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 828
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 398
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 407
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "nih_ldl2_mg_dl",
+    "endpoint": "age-40-59:nih-ldl2",
+    "fhir_branch": "Quantity",
+    "label": "NIH equation 2 LDL cholesterol",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "NIH equation 2 calculated LDL cholesterol in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDLDLN"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-40-59:nih-ldl2"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Below 240 mg/dL",
+      "240 mg/dL or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 932
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1598
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 856
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 843
+      }
+    },
+    "component": "TCHOL",
+    "derived": "high_total_cholesterol",
+    "endpoint": "age-40-59:high-total-cholesterol",
+    "fhir_branch": "CodeableConcept",
+    "label": "High total cholesterol (>=240 mg/dL)",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Total cholesterol at or above 240 mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-40-59:high-total-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Not low",
+      "Low HDL cholesterol"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 930
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1598
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 855
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 843
+      }
+    },
+    "component": "HDL",
+    "derived": "low_hdl_cholesterol",
+    "endpoint": "age-40-59:low-hdl-cholesterol",
+    "fhir_branch": "CodeableConcept",
+    "label": "Low HDL cholesterol (sex-specific)",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Sex-specific low HDL cholesterol (below 40 mg/dL men, 50 mg/dL women)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDHDD"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-40-59:low-hdl-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Below 130 mg/dL",
+      "130 mg/dL or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 930
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1598
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 855
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 843
+      }
+    },
+    "component": "LIPID",
+    "derived": "high_non_hdl_cholesterol",
+    "endpoint": "age-40-59:high-non-hdl-cholesterol",
+    "fhir_branch": "CodeableConcept",
+    "label": "High non-HDL cholesterol (>=130 mg/dL)",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Non-HDL cholesterol at or above 130 mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC",
+      "LBDHDD"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-40-59:high-non-hdl-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Below 150 mg/dL",
+      "150 mg/dL or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 454
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 832
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 400
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 409
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "high_triglycerides",
+    "endpoint": "age-40-59:high-triglycerides",
+    "fhir_branch": "CodeableConcept",
+    "label": "High triglycerides (>=150 mg/dL)",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Fasting triglycerides at or above 150 mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTR",
+      "LBXTLG"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-40-59:high-triglycerides"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Below 130 mg/dL",
+      "130 mg/dL or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 451
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 814
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 392
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 403
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "elevated_ldl_friedewald",
+    "endpoint": "age-40-59:elevated-ldl-friedewald",
+    "fhir_branch": "CodeableConcept",
+    "label": "Elevated Friedewald LDL (>=130 mg/dL)",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Friedewald LDL cholesterol at or above 130 mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDLDL"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-40-59:elevated-ldl-friedewald"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Below 130 mg/dL",
+      "130 mg/dL or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 453
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 828
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 398
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 407
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "elevated_ldl_nih2",
+    "endpoint": "age-40-59:elevated-ldl-nih2",
+    "fhir_branch": "CodeableConcept",
+    "label": "Elevated NIH equation 2 LDL (>=130 mg/dL)",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "NIH equation 2 LDL cholesterol at or above 130 mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDLDLN"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-40-59:elevated-ldl-nih2"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "No dyslipidemia criterion",
+      "One or more criteria"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 450
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 814
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 391
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 403
+      }
+    },
+    "component": "FAST_LIPID",
+    "derived": "composite_dyslipidemia",
+    "endpoint": "age-40-59:composite-dyslipidemia",
+    "fhir_branch": "CodeableConcept",
+    "label": "Composite dyslipidemia criterion",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Composite dyslipidemia criterion across total cholesterol, HDL, triglycerides and Friedewald LDL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC",
+      "LBDHDD",
+      "LBXTR",
+      "LBXTLG",
+      "LBDLDL"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-40-59:composite-dyslipidemia"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 984
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2517
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1001
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 916
+      }
+    },
+    "component": "TCHOL",
+    "derived": "total_cholesterol_mg_dl",
+    "endpoint": "age-60-plus:total-cholesterol",
+    "fhir_branch": "Quantity",
+    "label": "Total cholesterol",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Total serum cholesterol in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-60-plus:total-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 983
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2516
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1000
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 916
+      }
+    },
+    "component": "HDL",
+    "derived": "hdl_cholesterol_mg_dl",
+    "endpoint": "age-60-plus:hdl-cholesterol",
+    "fhir_branch": "Quantity",
+    "label": "Direct HDL cholesterol",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Direct HDL cholesterol in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDHDD"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-60-plus:hdl-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 983
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2516
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1000
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 916
+      }
+    },
+    "component": "LIPID",
+    "derived": "non_hdl_cholesterol_mg_dl",
+    "endpoint": "age-60-plus:non-hdl-cholesterol",
+    "fhir_branch": "Quantity",
+    "label": "Non-HDL cholesterol",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived non-HDL cholesterol (total minus HDL) in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC",
+      "LBDHDD"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-60-plus:non-hdl-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 983
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2516
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1000
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 916
+      }
+    },
+    "component": "LIPID",
+    "derived": "tc_hdl_ratio",
+    "endpoint": "age-60-plus:tc-hdl-ratio",
+    "fhir_branch": "Quantity",
+    "label": "Total cholesterol to HDL ratio",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived total-cholesterol to HDL-cholesterol ratio",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC",
+      "LBDHDD"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "ratio",
+    "variable_id": "study:nhanes:lipids-panel:age-60-plus:tc-hdl-ratio"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 462
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1330
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 479
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 415
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "log_triglycerides_ln_mg_dl",
+    "endpoint": "age-60-plus:log-triglycerides",
+    "fhir_branch": "Quantity",
+    "label": "Log triglycerides",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Log fasting serum triglycerides in ln(mg/dL)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTR",
+      "LBXTLG"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "ln(mg/dL)",
+    "variable_id": "study:nhanes:lipids-panel:age-60-plus:log-triglycerides"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 461
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1320
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 474
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 415
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "friedewald_ldl_mg_dl",
+    "endpoint": "age-60-plus:friedewald-ldl",
+    "fhir_branch": "Quantity",
+    "label": "Friedewald LDL cholesterol",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Friedewald calculated LDL cholesterol in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDLDL"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-60-plus:friedewald-ldl"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 461
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1321
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 475
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 415
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "martin_hopkins_ldl_mg_dl",
+    "endpoint": "age-60-plus:martin-hopkins-ldl",
+    "fhir_branch": "Quantity",
+    "label": "Martin-Hopkins LDL cholesterol",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Martin-Hopkins calculated LDL cholesterol in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDLDLM"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-60-plus:martin-hopkins-ldl"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 461
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1330
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 479
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 415
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "nih_ldl2_mg_dl",
+    "endpoint": "age-60-plus:nih-ldl2",
+    "fhir_branch": "Quantity",
+    "label": "NIH equation 2 LDL cholesterol",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "NIH equation 2 calculated LDL cholesterol in mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDLDLN"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_lipids",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "mg/dL",
+    "variable_id": "study:nhanes:lipids-panel:age-60-plus:nih-ldl2"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Below 240 mg/dL",
+      "240 mg/dL or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 984
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2517
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1001
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 916
+      }
+    },
+    "component": "TCHOL",
+    "derived": "high_total_cholesterol",
+    "endpoint": "age-60-plus:high-total-cholesterol",
+    "fhir_branch": "CodeableConcept",
+    "label": "High total cholesterol (>=240 mg/dL)",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Total cholesterol at or above 240 mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-60-plus:high-total-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Not low",
+      "Low HDL cholesterol"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 983
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2516
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1000
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 916
+      }
+    },
+    "component": "HDL",
+    "derived": "low_hdl_cholesterol",
+    "endpoint": "age-60-plus:low-hdl-cholesterol",
+    "fhir_branch": "CodeableConcept",
+    "label": "Low HDL cholesterol (sex-specific)",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Sex-specific low HDL cholesterol (below 40 mg/dL men, 50 mg/dL women)",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDHDD"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-60-plus:low-hdl-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Below 130 mg/dL",
+      "130 mg/dL or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 983
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2516
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1000
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 916
+      }
+    },
+    "component": "LIPID",
+    "derived": "high_non_hdl_cholesterol",
+    "endpoint": "age-60-plus:high-non-hdl-cholesterol",
+    "fhir_branch": "CodeableConcept",
+    "label": "High non-HDL cholesterol (>=130 mg/dL)",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Non-HDL cholesterol at or above 130 mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC",
+      "LBDHDD"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-60-plus:high-non-hdl-cholesterol"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Below 150 mg/dL",
+      "150 mg/dL or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 462
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1330
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 479
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 415
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "high_triglycerides",
+    "endpoint": "age-60-plus:high-triglycerides",
+    "fhir_branch": "CodeableConcept",
+    "label": "High triglycerides (>=150 mg/dL)",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Fasting triglycerides at or above 150 mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTR",
+      "LBXTLG"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-60-plus:high-triglycerides"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Below 130 mg/dL",
+      "130 mg/dL or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 461
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1320
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 474
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 415
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "elevated_ldl_friedewald",
+    "endpoint": "age-60-plus:elevated-ldl-friedewald",
+    "fhir_branch": "CodeableConcept",
+    "label": "Elevated Friedewald LDL (>=130 mg/dL)",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Friedewald LDL cholesterol at or above 130 mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDLDL"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-60-plus:elevated-ldl-friedewald"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Below 130 mg/dL",
+      "130 mg/dL or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 461
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1330
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 479
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 415
+      }
+    },
+    "component": "TRIGLY",
+    "derived": "elevated_ldl_nih2",
+    "endpoint": "age-60-plus:elevated-ldl-nih2",
+    "fhir_branch": "CodeableConcept",
+    "label": "Elevated NIH equation 2 LDL (>=130 mg/dL)",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "NIH equation 2 LDL cholesterol at or above 130 mg/dL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBDLDLN"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-60-plus:elevated-ldl-nih2"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "No dyslipidemia criterion",
+      "One or more criteria"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 460
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1319
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 474
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 415
+      }
+    },
+    "component": "FAST_LIPID",
+    "derived": "composite_dyslipidemia",
+    "endpoint": "age-60-plus:composite-dyslipidemia",
+    "fhir_branch": "CodeableConcept",
+    "label": "Composite dyslipidemia criterion",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Composite dyslipidemia criterion across total cholesterol, HDL, triglycerides and Friedewald LDL",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "LBXTC",
+      "LBDHDD",
+      "LBXTR",
+      "LBXTLG",
+      "LBDLDL"
+    ],
+    "status": "evaluated",
+    "study_role": "lipid_threshold",
+    "study_title": "NHANES Serum Lipids and Lipoprotein Panel",
+    "unit": "category",
+    "variable_id": "study:nhanes:lipids-panel:age-60-plus:composite-dyslipidemia"
+  }
+]

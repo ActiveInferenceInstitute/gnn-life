@@ -1,0 +1,279 @@
+{
+  "browser_offline": {
+    "public_sha256": "8d1bc0ba5381973de19169c381a03889e12bae356f31d6780a07efc5d26b41c3",
+    "status": "not_rerun_post23"
+  },
+  "exact_artifacts": {
+    "gnn-life-coverage-post23.html": "8d1bc0ba5381973de19169c381a03889e12bae356f31d6780a07efc5d26b41c3",
+    "gnn-life-qualification-post23.json": "bcf7f3e9c925b233735688e77c98848c07b5491fd73288534b0db338f0832c45",
+    "gnn-life-rxinfer-2026.12.17.post23.SHA256": "7ae9c12b3fff6bdd978ab961b83df430dc3a6e39b15941e6d85e86a74b0d12b8",
+    "gnn-life-rxinfer-2026.12.17.post23.zip": "e822b89dc2e9a17a73acdbd544d1a008ab1efd63bfa9dcf8b50c85634c3767e0"
+  },
+  "extracted_qualification_reproduced": true,
+  "extracted_sha256sums_verified": true,
+  "fresh_runtime_replays": {
+    "cooperation_native_routing_replay": {
+      "all_programs_reproduced": true,
+      "max_central_error": 1.6653345369377348e-16,
+      "max_enumeration_error": 1.6653345369377348e-16,
+      "message_checks": 24,
+      "neutral_controls": 4,
+      "programs": 72,
+      "queries": 72
+    },
+    "cooperation_source_audit_summary_identical": true,
+    "weight_phenotype_fresh_build_byte_identical": true,
+    "weight_phenotype_native_proof_equal": true
+  },
+  "native_conjugate_replay": {
+    "all_outputs_reproduced": true,
+    "programs": 267,
+    "studies": {
+      "conjugate-austraits-adult-morphology": {
+        "models": 4358,
+        "native_calls": 8716
+      },
+      "conjugate-combine-mammal-genus": {
+        "models": 2930,
+        "native_calls": 5860
+      },
+      "conjugate-dgrpool-sleep-rhythm-line": {
+        "models": 744,
+        "native_calls": 1488
+      },
+      "conjugate-dgrpool-wing-line": {
+        "models": 1938,
+        "native_calls": 3876
+      },
+      "conjugate-fishmorph-genus": {
+        "models": 2526,
+        "native_calls": 5052
+      },
+      "conjugate-leptraits-wing-morphology": {
+        "models": 462,
+        "native_calls": 924
+      },
+      "conjugate-mimic-fhir-lab-observations": {
+        "models": 53,
+        "native_calls": 106
+      },
+      "conjugate-nhanes-adiposity-report": {
+        "models": 2,
+        "native_calls": 4
+      },
+      "conjugate-nhanes-assays": {
+        "models": 811,
+        "native_calls": 1622
+      },
+      "conjugate-nhanes-audiometry-coupling": {
+        "models": 12,
+        "native_calls": 24
+      },
+      "conjugate-nhanes-balance-function": {
+        "models": 244,
+        "native_calls": 488
+      },
+      "conjugate-nhanes-bilateral-hearing": {
+        "models": 2,
+        "native_calls": 4
+      },
+      "conjugate-nhanes-biomarkers": {
+        "models": 949,
+        "native_calls": 1898
+      },
+      "conjugate-nhanes-bp-cooperation": {
+        "models": 3,
+        "native_calls": 6
+      },
+      "conjugate-nhanes-cognition-performance": {
+        "models": 353,
+        "native_calls": 706
+      },
+      "conjugate-nhanes-cotinine-smoking": {
+        "models": 2,
+        "native_calls": 4
+      },
+      "conjugate-nhanes-cvfitness-exam": {
+        "models": 510,
+        "native_calls": 1020
+      },
+      "conjugate-nhanes-dental-evidence-exchange": {
+        "models": 3,
+        "native_calls": 6
+      },
+      "conjugate-nhanes-dietary-recall": {
+        "models": 5961,
+        "native_calls": 11922
+      },
+      "conjugate-nhanes-dxa-scan": {
+        "models": 2039,
+        "native_calls": 4078
+      },
+      "conjugate-nhanes-endocrine-metabolism": {
+        "models": 687,
+        "native_calls": 1374
+      },
+      "conjugate-nhanes-functioning": {
+        "models": 1427,
+        "native_calls": 2854
+      },
+      "conjugate-nhanes-functioning-pair": {
+        "models": 24,
+        "native_calls": 48
+      },
+      "conjugate-nhanes-glycemia-exchange": {
+        "models": 3,
+        "native_calls": 6
+      },
+      "conjugate-nhanes-hematology-chemistry": {
+        "models": 1101,
+        "native_calls": 2202
+      },
+      "conjugate-nhanes-lipids-report": {
+        "models": 2,
+        "native_calls": 4
+      },
+      "conjugate-nhanes-oral-health": {
+        "models": 3300,
+        "native_calls": 6600
+      },
+      "conjugate-nhanes-ordered-systolic": {
+        "models": 2,
+        "native_calls": 4
+      },
+      "conjugate-nhanes-renal-report": {
+        "models": 2,
+        "native_calls": 4
+      },
+      "conjugate-nhanes-smoking-interview": {
+        "models": 117,
+        "native_calls": 234
+      },
+      "conjugate-nhanes-spirometry-report": {
+        "models": 2,
+        "native_calls": 4
+      },
+      "conjugate-nhanes-thyroid-elastography": {
+        "models": 615,
+        "native_calls": 1230
+      },
+      "conjugate-nhanes-trace-metals": {
+        "models": 724,
+        "native_calls": 1448
+      },
+      "conjugate-nhanes-weight-report": {
+        "models": 120,
+        "native_calls": 240
+      },
+      "conjugate-saproxylic-beetles-genus": {
+        "models": 1258,
+        "native_calls": 2516
+      }
+    }
+  },
+  "new_study_summary": {
+    "cooperation": {
+      "fit": {
+        "max_abs_error": 5.551115123125783e-17,
+        "models": 2,
+        "native_calls": 4,
+        "programs": 1
+      },
+      "heldout_loss": {
+        "measure_absent": {
+          "estimate": 0.6484335918264473,
+          "high95": 0.6611646312848332,
+          "low95": 0.6359005375619617
+        },
+        "measure_both": {
+          "estimate": 0.238808660768453,
+          "high95": 0.2641594714245029,
+          "low95": 0.2175192701447521
+        },
+        "report_absent": {
+          "estimate": 1.090425359771288,
+          "high95": 1.1032775435526592,
+          "low95": 1.075673299815676
+        },
+        "report_report": {
+          "estimate": 0.6808004287132938,
+          "high95": 0.7028396884206324,
+          "low95": 0.6624974777130048
+        }
+      },
+      "heldout_subjects": 5647,
+      "independent_psus": 30,
+      "phenopackets_roundtrip": 13415,
+      "programs": 72,
+      "synthetic_admission": {
+        "R4": {
+          "observations": 8,
+          "receipt_sha256": "1edf3ce42fb2d3d023f105e60cd704584509ff4f4dd9f36636fb7709cb588adf",
+          "status": "conformant",
+          "subjects": 4,
+          "validator": "7.0.10"
+        },
+        "R5": {
+          "observations": 8,
+          "receipt_sha256": "89944e92084f20fb09e844baf75847c4df1ca0d4d939ca826423dbc03930b8e8",
+          "status": "conformant",
+          "subjects": 4,
+          "validator": "7.0.10"
+        }
+      },
+      "typed_r4_r5_values": 53660
+    },
+    "phenotype": {
+      "direct_variables": 28,
+      "evaluated_by_study_role": {
+        "reported_anthropometry": 24,
+        "reported_weight_control": 4
+      },
+      "heldout_endpoint_rows": 87464,
+      "hierarchical_heldout_endpoint_rows": 36106,
+      "hierarchical_variables": 24,
+      "source_columns_inventoried": 39,
+      "source_outcome_channels_inventoried": 28,
+      "variables_evaluated": 28
+    },
+    "phenotype_native": {
+      "calls": 240,
+      "maximum_oracle_error": 4.547473508864641e-13,
+      "models": 120,
+      "models_sha256": "78ae2aa3a1000b7be4fbc53e06a2073d21a7411c1d50fef90652e5ee33cb0810",
+      "programs": 1
+    }
+  },
+  "post22_replay_verification": {
+    "fhir_exact_qualified": 924,
+    "fhir_exact_total": 933,
+    "fhir_remaining_open": 9,
+    "post22_archive_unchanged": "316f053b4eabd0dd80a85ef1830574e60bd243a705886914c2267de805f9ddc6",
+    "post22_qualification_unchanged": "b1b67c0b3942c70c658cea03a5d6787933c28c99d0a6a2ec9717e808d70be19f",
+    "post22_verify_chain_reproduced": true
+  },
+  "registry": {
+    "held_out_outcome_context": 7673,
+    "new_outcome_variables": 28,
+    "rows": 140477
+  },
+  "release": "2026.12.17.post23",
+  "runtime": {
+    "julia": "1.13.4",
+    "rxinfer": "6.1.0"
+  },
+  "standalone_installed_wheels_executed_in_rxinfer": [
+    "FHIR R4",
+    "human HPO",
+    "Drosophila phenotype"
+  ],
+  "strict_gnn_core_validation": {
+    "cooperation_documents": {
+      "fit": 1,
+      "initial": 48,
+      "receivers": 24
+    },
+    "phenotype_documents": 1
+  },
+  "verified_archive_members": 6790
+}

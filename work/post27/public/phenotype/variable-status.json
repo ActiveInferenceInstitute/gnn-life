@@ -1,0 +1,1618 @@
+[
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 3018
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 6053
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2811
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2701
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "kidney_disease_report",
+    "endpoint": "age-20-plus:kiq022-kidney-disease",
+    "label": "Ever told weak or failing kidneys",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported ever being told of weak or failing kidneys",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ022"
+    ],
+    "status": "evaluated",
+    "study_role": "kidney_condition_report",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-20-plus:kiq022-kidney-disease"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 117
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 231
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 118
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 119
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "dialysis_report",
+    "endpoint": "age-20-plus:kiq025-dialysis",
+    "label": "Dialysis in past 12 months",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported dialysis in the past 12 months",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ025"
+    ],
+    "status": "evaluated",
+    "study_role": "dialysis_report",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-20-plus:kiq025-dialysis"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "Never",
+      "Any leakage"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2846
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5203
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2594
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2516
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "any_urinary_leakage",
+    "endpoint": "age-20-plus:kiq005-any-leakage",
+    "label": "Any urinary leakage",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported any urinary leakage frequency",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ005"
+    ],
+    "status": "evaluated",
+    "study_role": "urinary_leakage",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-20-plus:kiq005-any-leakage"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "Every day and/or night"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2846
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5203
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2594
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2516
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "urinary_leakage_frequency",
+    "endpoint": "age-20-plus:kiq005-frequency",
+    "label": "Urinary leakage frequency",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported five-level urinary leakage frequency",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ005"
+    ],
+    "status": "evaluated",
+    "study_role": "leakage_frequency",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-20-plus:kiq005-frequency"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "Drops",
+      "Small splashes",
+      "More"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1027
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2321
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 947
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 872
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "urinary_leakage_amount",
+    "endpoint": "age-20-plus:kiq010-amount",
+    "label": "Amount of urine lost per episode",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported three-level amount of urine lost per episode",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ010"
+    ],
+    "status": "evaluated",
+    "study_role": "leakage_amount",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-20-plus:kiq010-amount"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2845
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5198
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2595
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2515
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "stress_urinary_leakage",
+    "endpoint": "age-20-plus:kiq042-stress-leakage",
+    "label": "Leakage with physical activity",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported leakage with physical activity, coughing or exercise",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ042"
+    ],
+    "status": "evaluated",
+    "study_role": "stress_leakage",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-20-plus:kiq042-stress-leakage"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2845
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5189
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2594
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2514
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "urge_urinary_leakage",
+    "endpoint": "age-20-plus:kiq044-urge-leakage",
+    "label": "Leakage with urge before reaching toilet",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported leakage with urge or pressure before reaching the toilet",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ044"
+    ],
+    "status": "evaluated",
+    "study_role": "urge_leakage",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-20-plus:kiq044-urge-leakage"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "Not at all",
+      "Any activity impact"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1212
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2539
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1064
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 1061
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "urinary_activity_impact",
+    "endpoint": "age-20-plus:kiq052-activity-impact",
+    "label": "Leakage effect on daily activities",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported any effect of urinary leakage on day-to-day activities",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ052"
+    ],
+    "status": "evaluated",
+    "study_role": "activity_impact",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-20-plus:kiq052-activity-impact"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 944
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1558
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 832
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 818
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "kidney_disease_report",
+    "endpoint": "age-20-39:kiq022-kidney-disease",
+    "label": "Ever told weak or failing kidneys",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported ever being told of weak or failing kidneys",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ022"
+    ],
+    "status": "evaluated",
+    "study_role": "kidney_condition_report",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-20-39:kiq022-kidney-disease"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 6,
+        "rows": 9
+      },
+      "heldout": {
+        "L": {
+          "psus": 15,
+          "rows": 18
+        }
+      },
+      "prior_donor": {
+        "psus": 11,
+        "rows": 17
+      },
+      "tune": {
+        "psus": 7,
+        "rows": 7
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "dialysis_report",
+    "endpoint": "age-20-39:kiq025-dialysis",
+    "label": "Dialysis in past 12 months",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported dialysis in the past 12 months",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ025"
+    ],
+    "status": "insufficient_training_or_tuning_support",
+    "study_role": "dialysis_report",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-20-39:kiq025-dialysis"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "Never",
+      "Any leakage"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 880
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1333
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 765
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 765
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "any_urinary_leakage",
+    "endpoint": "age-20-39:kiq005-any-leakage",
+    "label": "Any urinary leakage",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported any urinary leakage frequency",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ005"
+    ],
+    "status": "evaluated",
+    "study_role": "urinary_leakage",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-20-39:kiq005-any-leakage"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "Every day and/or night"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 880
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1333
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 765
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 765
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "urinary_leakage_frequency",
+    "endpoint": "age-20-39:kiq005-frequency",
+    "label": "Urinary leakage frequency",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported five-level urinary leakage frequency",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ005"
+    ],
+    "status": "evaluated",
+    "study_role": "leakage_frequency",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-20-39:kiq005-frequency"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "Drops",
+      "Small splashes",
+      "More"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 172
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 316
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 159
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 149
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "urinary_leakage_amount",
+    "endpoint": "age-20-39:kiq010-amount",
+    "label": "Amount of urine lost per episode",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported three-level amount of urine lost per episode",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ010"
+    ],
+    "status": "insufficient_training_or_tuning_support",
+    "study_role": "leakage_amount",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-20-39:kiq010-amount"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 880
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1333
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 765
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 765
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "stress_urinary_leakage",
+    "endpoint": "age-20-39:kiq042-stress-leakage",
+    "label": "Leakage with physical activity",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported leakage with physical activity, coughing or exercise",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ042"
+    ],
+    "status": "evaluated",
+    "study_role": "stress_leakage",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-20-39:kiq042-stress-leakage"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 880
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1332
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 765
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 764
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "urge_urinary_leakage",
+    "endpoint": "age-20-39:kiq044-urge-leakage",
+    "label": "Leakage with urge before reaching toilet",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported leakage with urge or pressure before reaching the toilet",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ044"
+    ],
+    "status": "evaluated",
+    "study_role": "urge_leakage",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-20-39:kiq044-urge-leakage"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "Not at all",
+      "Any activity impact"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 225
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 408
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 191
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 211
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "urinary_activity_impact",
+    "endpoint": "age-20-39:kiq052-activity-impact",
+    "label": "Leakage effect on daily activities",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported any effect of urinary leakage on day-to-day activities",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ052"
+    ],
+    "status": "evaluated",
+    "study_role": "activity_impact",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-20-39:kiq052-activity-impact"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1003
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1732
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 910
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 893
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "kidney_disease_report",
+    "endpoint": "age-40-59:kiq022-kidney-disease",
+    "label": "Ever told weak or failing kidneys",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported ever being told of weak or failing kidneys",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ022"
+    ],
+    "status": "evaluated",
+    "study_role": "kidney_condition_report",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-40-59:kiq022-kidney-disease"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 16,
+        "rows": 37
+      },
+      "heldout": {
+        "L": {
+          "psus": 24,
+          "rows": 48
+        }
+      },
+      "prior_donor": {
+        "psus": 15,
+        "rows": 28
+      },
+      "tune": {
+        "psus": 12,
+        "rows": 26
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "dialysis_report",
+    "endpoint": "age-40-59:kiq025-dialysis",
+    "label": "Dialysis in past 12 months",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported dialysis in the past 12 months",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ025"
+    ],
+    "status": "insufficient_training_or_tuning_support",
+    "study_role": "dialysis_report",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-40-59:kiq025-dialysis"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Never",
+      "Any leakage"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 939
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1470
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 844
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 848
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "any_urinary_leakage",
+    "endpoint": "age-40-59:kiq005-any-leakage",
+    "label": "Any urinary leakage",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported any urinary leakage frequency",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ005"
+    ],
+    "status": "evaluated",
+    "study_role": "urinary_leakage",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-40-59:kiq005-any-leakage"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "Every day and/or night"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 939
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1470
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 844
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 848
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "urinary_leakage_frequency",
+    "endpoint": "age-40-59:kiq005-frequency",
+    "label": "Urinary leakage frequency",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported five-level urinary leakage frequency",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ005"
+    ],
+    "status": "evaluated",
+    "study_role": "leakage_frequency",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-40-59:kiq005-frequency"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Drops",
+      "Small splashes",
+      "More"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 350
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 634
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 278
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 274
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "urinary_leakage_amount",
+    "endpoint": "age-40-59:kiq010-amount",
+    "label": "Amount of urine lost per episode",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported three-level amount of urine lost per episode",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ010"
+    ],
+    "status": "evaluated",
+    "study_role": "leakage_amount",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-40-59:kiq010-amount"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 938
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1466
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 845
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 848
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "stress_urinary_leakage",
+    "endpoint": "age-40-59:kiq042-stress-leakage",
+    "label": "Leakage with physical activity",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported leakage with physical activity, coughing or exercise",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ042"
+    ],
+    "status": "evaluated",
+    "study_role": "stress_leakage",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-40-59:kiq042-stress-leakage"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 939
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1465
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 844
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 848
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "urge_urinary_leakage",
+    "endpoint": "age-40-59:kiq044-urge-leakage",
+    "label": "Leakage with urge before reaching toilet",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported leakage with urge or pressure before reaching the toilet",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ044"
+    ],
+    "status": "evaluated",
+    "study_role": "urge_leakage",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-40-59:kiq044-urge-leakage"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Not at all",
+      "Any activity impact"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 435
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 679
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 320
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 354
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "urinary_activity_impact",
+    "endpoint": "age-40-59:kiq052-activity-impact",
+    "label": "Leakage effect on daily activities",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported any effect of urinary leakage on day-to-day activities",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ052"
+    ],
+    "status": "evaluated",
+    "study_role": "activity_impact",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-40-59:kiq052-activity-impact"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1071
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2763
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 1069
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 990
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "kidney_disease_report",
+    "endpoint": "age-60-plus:kiq022-kidney-disease",
+    "label": "Ever told weak or failing kidneys",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported ever being told of weak or failing kidneys",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ022"
+    ],
+    "status": "evaluated",
+    "study_role": "kidney_condition_report",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-60-plus:kiq022-kidney-disease"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 71
+      },
+      "heldout": {
+        "L": {
+          "psus": 29,
+          "rows": 165
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 73
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 86
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "dialysis_report",
+    "endpoint": "age-60-plus:kiq025-dialysis",
+    "label": "Dialysis in past 12 months",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported dialysis in the past 12 months",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ025"
+    ],
+    "status": "evaluated",
+    "study_role": "dialysis_report",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-60-plus:kiq025-dialysis"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Never",
+      "Any leakage"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1027
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2400
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 985
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 903
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "any_urinary_leakage",
+    "endpoint": "age-60-plus:kiq005-any-leakage",
+    "label": "Any urinary leakage",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported any urinary leakage frequency",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ005"
+    ],
+    "status": "evaluated",
+    "study_role": "urinary_leakage",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-60-plus:kiq005-any-leakage"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "Every day and/or night"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1027
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2400
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 985
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 903
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "urinary_leakage_frequency",
+    "endpoint": "age-60-plus:kiq005-frequency",
+    "label": "Urinary leakage frequency",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported five-level urinary leakage frequency",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ005"
+    ],
+    "status": "evaluated",
+    "study_role": "leakage_frequency",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-60-plus:kiq005-frequency"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Drops",
+      "Small splashes",
+      "More"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 505
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1371
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 510
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 449
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "urinary_leakage_amount",
+    "endpoint": "age-60-plus:kiq010-amount",
+    "label": "Amount of urine lost per episode",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported three-level amount of urine lost per episode",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ010"
+    ],
+    "status": "evaluated",
+    "study_role": "leakage_amount",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-60-plus:kiq010-amount"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1027
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2399
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 985
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 902
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "stress_urinary_leakage",
+    "endpoint": "age-60-plus:kiq042-stress-leakage",
+    "label": "Leakage with physical activity",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported leakage with physical activity, coughing or exercise",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ042"
+    ],
+    "status": "evaluated",
+    "study_role": "stress_leakage",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-60-plus:kiq042-stress-leakage"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 1026
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2392
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 985
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 902
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "urge_urinary_leakage",
+    "endpoint": "age-60-plus:kiq044-urge-leakage",
+    "label": "Leakage with urge before reaching toilet",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported leakage with urge or pressure before reaching the toilet",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ044"
+    ],
+    "status": "evaluated",
+    "study_role": "urge_leakage",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-60-plus:kiq044-urge-leakage"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Not at all",
+      "Any activity impact"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 552
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1452
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 553
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 496
+      }
+    },
+    "component": "KIQ_U",
+    "derived": "urinary_activity_impact",
+    "endpoint": "age-60-plus:kiq052-activity-impact",
+    "label": "Leakage effect on daily activities",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Reported any effect of urinary leakage on day-to-day activities",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "KIQ052"
+    ],
+    "status": "evaluated",
+    "study_role": "activity_impact",
+    "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+    "unit": "category",
+    "variable_id": "phenotype:nhanes:urinary:v1:age-60-plus:kiq052-activity-impact"
+  }
+]

@@ -1,0 +1,325 @@
+{
+  "browser_offline": {
+    "no_page_errors_or_external_requests": true,
+    "public_sha256": "0ba08fe4df085c25268e45bd5852e0d1657a2f7b9e60fcfdb4f81336153ccd10",
+    "viewports": [
+      [
+        1440,
+        1040
+      ],
+      [
+        390,
+        844
+      ]
+    ]
+  },
+  "exact_artifacts": {
+    "gnn-life-coverage-post21.html": "0ba08fe4df085c25268e45bd5852e0d1657a2f7b9e60fcfdb4f81336153ccd10",
+    "gnn-life-qualification-post21.json": "a6193cb4a46adcad24aaafda9f9f2779649da22208dee65ba2f8f16160628cf9",
+    "gnn-life-rxinfer-2026.12.17.post21.SHA256": "07a026c7da195c738a7918b831c04565fa2f5037a29e9810951fe272ccba408f",
+    "gnn-life-rxinfer-2026.12.17.post21.zip": "398d32839db1f14e569c35ceea382c4ce0327af5b02bbcf6e3e3027135c4c066"
+  },
+  "extracted_qualification_reproduced": true,
+  "independent_pinned_source_replays": [
+    "NHANES spot urine heavy metals and serum copper/selenium/zinc",
+    "NHANES cardiovascular fitness treadmill exam",
+    "NHANES serum total cholesterol/HDL and reported high cholesterol"
+  ],
+  "molar_lipid_diagnostic": {
+    "attempted_pairs": 12,
+    "profile_scopes": 2,
+    "repair_replay_sha256": "4b255c47c49883e78cdaca69a5cd49a4187e26722acea6c970128d61bd6b644d",
+    "verified_pairs": 12
+  },
+  "native_conjugate_replay": {
+    "all_outputs_reproduced": true,
+    "programs": 263,
+    "studies": {
+      "conjugate-austraits-adult-morphology": {
+        "models": 4358,
+        "native_calls": 8716
+      },
+      "conjugate-combine-mammal-genus": {
+        "models": 2930,
+        "native_calls": 5860
+      },
+      "conjugate-dgrpool-sleep-rhythm-line": {
+        "models": 744,
+        "native_calls": 1488
+      },
+      "conjugate-dgrpool-wing-line": {
+        "models": 1938,
+        "native_calls": 3876
+      },
+      "conjugate-fishmorph-genus": {
+        "models": 2526,
+        "native_calls": 5052
+      },
+      "conjugate-leptraits-wing-morphology": {
+        "models": 462,
+        "native_calls": 924
+      },
+      "conjugate-mimic-fhir-lab-observations": {
+        "models": 53,
+        "native_calls": 106
+      },
+      "conjugate-nhanes-assays": {
+        "models": 811,
+        "native_calls": 1622
+      },
+      "conjugate-nhanes-audiometry-coupling": {
+        "models": 12,
+        "native_calls": 24
+      },
+      "conjugate-nhanes-balance-function": {
+        "models": 244,
+        "native_calls": 488
+      },
+      "conjugate-nhanes-bilateral-hearing": {
+        "models": 2,
+        "native_calls": 4
+      },
+      "conjugate-nhanes-biomarkers": {
+        "models": 949,
+        "native_calls": 1898
+      },
+      "conjugate-nhanes-bp-cooperation": {
+        "models": 3,
+        "native_calls": 6
+      },
+      "conjugate-nhanes-cognition-performance": {
+        "models": 353,
+        "native_calls": 706
+      },
+      "conjugate-nhanes-cvfitness-exam": {
+        "models": 510,
+        "native_calls": 1020
+      },
+      "conjugate-nhanes-dental-evidence-exchange": {
+        "models": 3,
+        "native_calls": 6
+      },
+      "conjugate-nhanes-dietary-recall": {
+        "models": 5961,
+        "native_calls": 11922
+      },
+      "conjugate-nhanes-dxa-scan": {
+        "models": 2039,
+        "native_calls": 4078
+      },
+      "conjugate-nhanes-endocrine-metabolism": {
+        "models": 687,
+        "native_calls": 1374
+      },
+      "conjugate-nhanes-functioning": {
+        "models": 1427,
+        "native_calls": 2854
+      },
+      "conjugate-nhanes-functioning-pair": {
+        "models": 24,
+        "native_calls": 48
+      },
+      "conjugate-nhanes-glycemia-exchange": {
+        "models": 3,
+        "native_calls": 6
+      },
+      "conjugate-nhanes-hematology-chemistry": {
+        "models": 1101,
+        "native_calls": 2202
+      },
+      "conjugate-nhanes-lipids-report": {
+        "models": 2,
+        "native_calls": 4
+      },
+      "conjugate-nhanes-oral-health": {
+        "models": 3300,
+        "native_calls": 6600
+      },
+      "conjugate-nhanes-ordered-systolic": {
+        "models": 2,
+        "native_calls": 4
+      },
+      "conjugate-nhanes-renal-report": {
+        "models": 2,
+        "native_calls": 4
+      },
+      "conjugate-nhanes-spirometry-report": {
+        "models": 2,
+        "native_calls": 4
+      },
+      "conjugate-nhanes-thyroid-elastography": {
+        "models": 615,
+        "native_calls": 1230
+      },
+      "conjugate-nhanes-trace-metals": {
+        "models": 724,
+        "native_calls": 1448
+      },
+      "conjugate-saproxylic-beetles-genus": {
+        "models": 1258,
+        "native_calls": 2516
+      }
+    }
+  },
+  "native_fhir_admission_gate": {
+    "matrix_sha256": "024a668ee9b794d438b95cece7c27b3e4f207e6b2eecc8919da56fb0915aef53",
+    "native_cases": 62,
+    "programs": 5,
+    "suites": {
+      "diagnostic-R4": {
+        "cases": 14,
+        "dispositions": {
+          "conformant": 6,
+          "invalid": 6,
+          "mismatch": 2
+        },
+        "proof_sha256": "e7a865d3922f968a12df513546ce3fe073a5b0099a7dfe870de2a85f530bfafe"
+      },
+      "diagnostic-R5": {
+        "cases": 14,
+        "dispositions": {
+          "conformant": 6,
+          "invalid": 6,
+          "mismatch": 2
+        },
+        "proof_sha256": "3d32309274ff0ebf27d658831b86e250f796f0a2eea53df9984af1f02f9a3f37"
+      },
+      "exact-R4": {
+        "cases": 10,
+        "dispositions": {
+          "invalid": 7,
+          "manual_review": 1,
+          "mismatch": 2
+        },
+        "proof_sha256": "493e6d62e5f97aebb3681818b802168e1df5de92f420ad97d1249cc207c47d66"
+      },
+      "exact-R5": {
+        "cases": 12,
+        "dispositions": {
+          "invalid": 9,
+          "mismatch": 2,
+          "unresolved": 1
+        },
+        "proof_sha256": "38b5e7d85daae79565074a9c6bb32fbfc6e7062136ee9132cb5801404bea0bac"
+      },
+      "official-successor-R5": {
+        "cases": 12,
+        "dispositions": {
+          "conformant": 5,
+          "invalid": 5,
+          "mismatch": 2
+        },
+        "proof_sha256": "220f75b375c54d3b1ef511ebfde1aaf8e4a51bce81f0b1423fdc50154e4200e9"
+      }
+    }
+  },
+  "native_replay_proofs": {
+    "dental": {
+      "native_reproduced": true,
+      "sha256": "556684d64f79230dfea245494b196a087919a9e3e5875509a89102cd3c387d9a"
+    },
+    "field_suite": {
+      "native_reproduced": true,
+      "sha256": "bd0d9ec557a1a86fe5395c4270844915a4a83f11f518343273d3a11289feb395"
+    },
+    "glycemia": {
+      "native_reproduced": true,
+      "sha256": "58f20876d897bbee5da39f51edcb2567bb41e607f97d3dd9bfd41e1c226a2e1d"
+    },
+    "hearing": {
+      "native_reproduced": true,
+      "sha256": "a705976d88ab4ec5e5a69ec0d2b54bf80976b0166805ff7600925a2a48346f11"
+    },
+    "lipids": {
+      "native_reproduced": true,
+      "sha256": "6dd87a187c10bd9c80ce940718cd930a3820eb7437b77dc3a011b7f8faa4d5bc"
+    },
+    "ordered_bp": {
+      "native_reproduced": true,
+      "sha256": "c61d650934af5c1f0b5b3b4c9a3dbe35a215c42f49f334942aa5285af4d6ee2a"
+    },
+    "renal": {
+      "native_reproduced": true,
+      "sha256": "83550fca9f78e0a6e525d6aeb4e0e8c558d62853a5449e1982b0e4db17a66c2c"
+    },
+    "spirometry": {
+      "native_reproduced": true,
+      "sha256": "0696600807358cd2762cb9f0ed9795423eac5615f888d31a4772af607dc68630"
+    },
+    "temporal_matrices": {
+      "native_reproduced": true,
+      "sha256": "a9292d6cc1dfcb7c62bfa1a3ce1b97104a791fb10de940dc36819c73f7e7e72e"
+    },
+    "temporal_receipts": {
+      "native_reproduced": true,
+      "sha256": "316f3c7946040715886c4256a297f6ca9af6cb577e31162e36e01de315568552"
+    }
+  },
+  "native_sender_and_receiver_graphs": {
+    "max_central_error": 2.220446049250313e-16,
+    "max_enumeration_error": 1.6653345369377348e-16,
+    "max_neutral_error": 2.220446049250313e-16,
+    "message_checks": 24,
+    "neutral_controls": 4,
+    "programs": 72,
+    "queries": 72
+  },
+  "official_fhir_r5_successors": {
+    "host_context_controls": 1,
+    "official_successors_sha256": "d759edc6d0cbe866506d9ec5a12d14c10700958249e5d86f79af7fbe8cb33847",
+    "package": "hl7.fhir.uv.extensions.r5#5.4.1",
+    "package_tree_sha256": "e324dbb1092763e1e70d5a8366108afbf646d69f01ca6b8d0330694439b432fc",
+    "qualified_editions": [
+      "http://hl7.org/fhir/StructureDefinition/allergyintolerance-substanceExposureRisk|5.4.1",
+      "http://hl7.org/fhir/StructureDefinition/iso21090-EN-use|5.4.1"
+    ],
+    "qualifying_pairs": 4,
+    "verified_host_context_controls": 1,
+    "verified_qualifying_pairs": 4,
+    "wrappers_used": 0
+  },
+  "official_fhir_successors": {
+    "host_context_controls": 1,
+    "official_successors_sha256": "42e9d854a5bc943cec1d65b25608ecd7e8a9f18b64d61065620a565d4f548c8e",
+    "package": "hl7.fhir.uv.extensions.r4#5.4.1",
+    "package_tree_sha256": "b7bc215156f2eb9a74f6479809d503b72b41cccc8af257ee071916ca62df3403",
+    "qualified_editions": [
+      "http://hl7.org/fhir/StructureDefinition/allergyintolerance-substanceExposureRisk|5.4.1",
+      "http://hl7.org/fhir/StructureDefinition/iso21090-EN-use|5.4.1"
+    ],
+    "qualifying_pairs": 4,
+    "verified_host_context_controls": 1,
+    "verified_qualifying_pairs": 4,
+    "wrappers_used": 0
+  },
+  "release": "2026.12.17.post21",
+  "scratch_retirement": {
+    "digest": "dd39d57987f460be5c350cc29fa01640296184ec7f03171eebe003839b102c68",
+    "estimated_allocated_bytes": 1369186304,
+    "plan_id": "e348599f1f2145e8a542c2b6fcb4db77",
+    "retired_directories": 5,
+    "state": "SUCCEEDED"
+  },
+  "standalone_installed_wheels_executed_in_rxinfer": [
+    "FHIR R4",
+    "human HPO",
+    "Drosophila phenotype"
+  ],
+  "synthetic_fhir_lipids_admission": {
+    "R4": {
+      "observations": 12,
+      "receipt_sha256": "fedc0df970a799d901426eff9c8ac8ddd250492e18b8686ba197106b56c6f30e",
+      "status": "conformant",
+      "subjects": 6,
+      "validator": "7.0.10"
+    },
+    "R5": {
+      "observations": 12,
+      "receipt_sha256": "e217ababea33bad13a1c4ed2c5a96267ea92cedbfec74d8487ca4c4caac75799",
+      "status": "conformant",
+      "subjects": 6,
+      "validator": "7.0.10"
+    }
+  },
+  "verified_archive_members": 6396
+}

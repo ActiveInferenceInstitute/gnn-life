@@ -1,0 +1,1954 @@
+[
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2807
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5623
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2601
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2500
+      }
+    },
+    "component": "BMX",
+    "derived": "body_weight_kg",
+    "endpoint": "age-20-plus:bmxwt",
+    "fhir_branch": "Quantity",
+    "label": "Body weight",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured body weight in kilograms",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXWT"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "kg",
+    "variable_id": "study:nhanes:body-measures:age-20-plus:bmxwt"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2807
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5623
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2601
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2500
+      }
+    },
+    "component": "BMX",
+    "derived": "standing_height_cm",
+    "endpoint": "age-20-plus:bmxht",
+    "fhir_branch": "Quantity",
+    "label": "Standing height",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured standing height in centimeters",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXHT"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "cm",
+    "variable_id": "study:nhanes:body-measures:age-20-plus:bmxht"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2807
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5623
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2601
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2500
+      }
+    },
+    "component": "BMX",
+    "derived": "body_mass_index_kg_m2",
+    "endpoint": "age-20-plus:bmxbmi",
+    "fhir_branch": "Quantity",
+    "label": "Body mass index",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured body mass index in kg/m2",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXBMI"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "kg/m2",
+    "variable_id": "study:nhanes:body-measures:age-20-plus:bmxbmi"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2807
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5623
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2601
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2500
+      }
+    },
+    "component": "BMX",
+    "derived": "arm_circumference_cm",
+    "endpoint": "age-20-plus:bmxarmc",
+    "fhir_branch": "Quantity",
+    "label": "Arm circumference",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured upper arm circumference in centimeters",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXARMC"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "cm",
+    "variable_id": "study:nhanes:body-measures:age-20-plus:bmxarmc"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2807
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5623
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2601
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2500
+      }
+    },
+    "component": "BMX",
+    "derived": "waist_circumference_cm",
+    "endpoint": "age-20-plus:bmxwaist",
+    "fhir_branch": "Quantity",
+    "label": "Waist circumference",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured waist circumference in centimeters",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXWAIST"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "cm",
+    "variable_id": "study:nhanes:body-measures:age-20-plus:bmxwaist"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2807
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5623
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2601
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2500
+      }
+    },
+    "component": "BMX",
+    "derived": "hip_circumference_cm",
+    "endpoint": "age-20-plus:bmxhip",
+    "fhir_branch": "Quantity",
+    "label": "Hip circumference",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured hip circumference in centimeters",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXHIP"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "cm",
+    "variable_id": "study:nhanes:body-measures:age-20-plus:bmxhip"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2807
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5623
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2601
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2500
+      }
+    },
+    "component": "BMX",
+    "derived": "waist_hip_ratio",
+    "endpoint": "age-20-plus:waist-hip-ratio",
+    "fhir_branch": "Quantity",
+    "label": "Waist-to-hip ratio",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived waist-to-hip circumference ratio",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXWAIST",
+      "BMXHIP"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_adiposity",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "ratio",
+    "variable_id": "study:nhanes:body-measures:age-20-plus:waist-hip-ratio"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2807
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5623
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2601
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2500
+      }
+    },
+    "component": "BMX",
+    "derived": "waist_height_ratio",
+    "endpoint": "age-20-plus:waist-height-ratio",
+    "fhir_branch": "Quantity",
+    "label": "Waist-to-height ratio",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived waist-to-height ratio",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXWAIST",
+      "BMXHT"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_adiposity",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "ratio",
+    "variable_id": "study:nhanes:body-measures:age-20-plus:waist-height-ratio"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "BMI below 30 kg/m2",
+      "BMI 30 kg/m2 or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2807
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5623
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2601
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2500
+      }
+    },
+    "component": "BMX",
+    "derived": "measured_obesity",
+    "endpoint": "age-20-plus:bmi-obesity",
+    "fhir_branch": "CodeableConcept",
+    "label": "Measured obesity (BMI)",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured obesity category from body mass index at 30 kg/m2",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXBMI"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_adiposity",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "category",
+    "variable_id": "study:nhanes:body-measures:age-20-plus:bmi-obesity"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "Below sex-specific waist threshold",
+      "At or above sex-specific waist threshold"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2807
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5623
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2601
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2500
+      }
+    },
+    "component": "BMX",
+    "derived": "central_obesity",
+    "endpoint": "age-20-plus:central-obesity",
+    "fhir_branch": "CodeableConcept",
+    "label": "Sex-specific central obesity",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Sex-specific central obesity category from measured waist circumference",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXWAIST"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_adiposity",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "category",
+    "variable_id": "study:nhanes:body-measures:age-20-plus:central-obesity"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 901
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1471
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 773
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 773
+      }
+    },
+    "component": "BMX",
+    "derived": "body_weight_kg",
+    "endpoint": "age-20-39:bmxwt",
+    "fhir_branch": "Quantity",
+    "label": "Body weight",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured body weight in kilograms",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXWT"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "kg",
+    "variable_id": "study:nhanes:body-measures:age-20-39:bmxwt"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 901
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1471
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 773
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 773
+      }
+    },
+    "component": "BMX",
+    "derived": "standing_height_cm",
+    "endpoint": "age-20-39:bmxht",
+    "fhir_branch": "Quantity",
+    "label": "Standing height",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured standing height in centimeters",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXHT"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "cm",
+    "variable_id": "study:nhanes:body-measures:age-20-39:bmxht"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 901
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1471
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 773
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 773
+      }
+    },
+    "component": "BMX",
+    "derived": "body_mass_index_kg_m2",
+    "endpoint": "age-20-39:bmxbmi",
+    "fhir_branch": "Quantity",
+    "label": "Body mass index",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured body mass index in kg/m2",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXBMI"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "kg/m2",
+    "variable_id": "study:nhanes:body-measures:age-20-39:bmxbmi"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 901
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1471
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 773
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 773
+      }
+    },
+    "component": "BMX",
+    "derived": "arm_circumference_cm",
+    "endpoint": "age-20-39:bmxarmc",
+    "fhir_branch": "Quantity",
+    "label": "Arm circumference",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured upper arm circumference in centimeters",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXARMC"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "cm",
+    "variable_id": "study:nhanes:body-measures:age-20-39:bmxarmc"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 901
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1471
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 773
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 773
+      }
+    },
+    "component": "BMX",
+    "derived": "waist_circumference_cm",
+    "endpoint": "age-20-39:bmxwaist",
+    "fhir_branch": "Quantity",
+    "label": "Waist circumference",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured waist circumference in centimeters",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXWAIST"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "cm",
+    "variable_id": "study:nhanes:body-measures:age-20-39:bmxwaist"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 901
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1471
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 773
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 773
+      }
+    },
+    "component": "BMX",
+    "derived": "hip_circumference_cm",
+    "endpoint": "age-20-39:bmxhip",
+    "fhir_branch": "Quantity",
+    "label": "Hip circumference",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured hip circumference in centimeters",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXHIP"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "cm",
+    "variable_id": "study:nhanes:body-measures:age-20-39:bmxhip"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 901
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1471
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 773
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 773
+      }
+    },
+    "component": "BMX",
+    "derived": "waist_hip_ratio",
+    "endpoint": "age-20-39:waist-hip-ratio",
+    "fhir_branch": "Quantity",
+    "label": "Waist-to-hip ratio",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived waist-to-hip circumference ratio",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXWAIST",
+      "BMXHIP"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_adiposity",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "ratio",
+    "variable_id": "study:nhanes:body-measures:age-20-39:waist-hip-ratio"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 901
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1471
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 773
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 773
+      }
+    },
+    "component": "BMX",
+    "derived": "waist_height_ratio",
+    "endpoint": "age-20-39:waist-height-ratio",
+    "fhir_branch": "Quantity",
+    "label": "Waist-to-height ratio",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived waist-to-height ratio",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXWAIST",
+      "BMXHT"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_adiposity",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "ratio",
+    "variable_id": "study:nhanes:body-measures:age-20-39:waist-height-ratio"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "BMI below 30 kg/m2",
+      "BMI 30 kg/m2 or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 901
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1471
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 773
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 773
+      }
+    },
+    "component": "BMX",
+    "derived": "measured_obesity",
+    "endpoint": "age-20-39:bmi-obesity",
+    "fhir_branch": "CodeableConcept",
+    "label": "Measured obesity (BMI)",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured obesity category from body mass index at 30 kg/m2",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXBMI"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_adiposity",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "category",
+    "variable_id": "study:nhanes:body-measures:age-20-39:bmi-obesity"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "Below sex-specific waist threshold",
+      "At or above sex-specific waist threshold"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 901
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1471
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 773
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 773
+      }
+    },
+    "component": "BMX",
+    "derived": "central_obesity",
+    "endpoint": "age-20-39:central-obesity",
+    "fhir_branch": "CodeableConcept",
+    "label": "Sex-specific central obesity",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Sex-specific central obesity category from measured waist circumference",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXWAIST"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_adiposity",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "category",
+    "variable_id": "study:nhanes:body-measures:age-20-39:central-obesity"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 941
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1620
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 856
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 845
+      }
+    },
+    "component": "BMX",
+    "derived": "body_weight_kg",
+    "endpoint": "age-40-59:bmxwt",
+    "fhir_branch": "Quantity",
+    "label": "Body weight",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured body weight in kilograms",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXWT"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "kg",
+    "variable_id": "study:nhanes:body-measures:age-40-59:bmxwt"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 941
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1620
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 856
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 845
+      }
+    },
+    "component": "BMX",
+    "derived": "standing_height_cm",
+    "endpoint": "age-40-59:bmxht",
+    "fhir_branch": "Quantity",
+    "label": "Standing height",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured standing height in centimeters",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXHT"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "cm",
+    "variable_id": "study:nhanes:body-measures:age-40-59:bmxht"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 941
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1620
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 856
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 845
+      }
+    },
+    "component": "BMX",
+    "derived": "body_mass_index_kg_m2",
+    "endpoint": "age-40-59:bmxbmi",
+    "fhir_branch": "Quantity",
+    "label": "Body mass index",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured body mass index in kg/m2",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXBMI"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "kg/m2",
+    "variable_id": "study:nhanes:body-measures:age-40-59:bmxbmi"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 941
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1620
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 856
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 845
+      }
+    },
+    "component": "BMX",
+    "derived": "arm_circumference_cm",
+    "endpoint": "age-40-59:bmxarmc",
+    "fhir_branch": "Quantity",
+    "label": "Arm circumference",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured upper arm circumference in centimeters",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXARMC"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "cm",
+    "variable_id": "study:nhanes:body-measures:age-40-59:bmxarmc"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 941
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1620
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 856
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 845
+      }
+    },
+    "component": "BMX",
+    "derived": "waist_circumference_cm",
+    "endpoint": "age-40-59:bmxwaist",
+    "fhir_branch": "Quantity",
+    "label": "Waist circumference",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured waist circumference in centimeters",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXWAIST"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "cm",
+    "variable_id": "study:nhanes:body-measures:age-40-59:bmxwaist"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 941
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1620
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 856
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 845
+      }
+    },
+    "component": "BMX",
+    "derived": "hip_circumference_cm",
+    "endpoint": "age-40-59:bmxhip",
+    "fhir_branch": "Quantity",
+    "label": "Hip circumference",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured hip circumference in centimeters",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXHIP"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "cm",
+    "variable_id": "study:nhanes:body-measures:age-40-59:bmxhip"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 941
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1620
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 856
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 845
+      }
+    },
+    "component": "BMX",
+    "derived": "waist_hip_ratio",
+    "endpoint": "age-40-59:waist-hip-ratio",
+    "fhir_branch": "Quantity",
+    "label": "Waist-to-hip ratio",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived waist-to-hip circumference ratio",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXWAIST",
+      "BMXHIP"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_adiposity",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "ratio",
+    "variable_id": "study:nhanes:body-measures:age-40-59:waist-hip-ratio"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 941
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1620
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 856
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 845
+      }
+    },
+    "component": "BMX",
+    "derived": "waist_height_ratio",
+    "endpoint": "age-40-59:waist-height-ratio",
+    "fhir_branch": "Quantity",
+    "label": "Waist-to-height ratio",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived waist-to-height ratio",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXWAIST",
+      "BMXHT"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_adiposity",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "ratio",
+    "variable_id": "study:nhanes:body-measures:age-40-59:waist-height-ratio"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "BMI below 30 kg/m2",
+      "BMI 30 kg/m2 or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 941
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1620
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 856
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 845
+      }
+    },
+    "component": "BMX",
+    "derived": "measured_obesity",
+    "endpoint": "age-40-59:bmi-obesity",
+    "fhir_branch": "CodeableConcept",
+    "label": "Measured obesity (BMI)",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured obesity category from body mass index at 30 kg/m2",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXBMI"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_adiposity",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "category",
+    "variable_id": "study:nhanes:body-measures:age-40-59:bmi-obesity"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Below sex-specific waist threshold",
+      "At or above sex-specific waist threshold"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 941
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1620
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 856
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 845
+      }
+    },
+    "component": "BMX",
+    "derived": "central_obesity",
+    "endpoint": "age-40-59:central-obesity",
+    "fhir_branch": "CodeableConcept",
+    "label": "Sex-specific central obesity",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Sex-specific central obesity category from measured waist circumference",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXWAIST"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_adiposity",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "category",
+    "variable_id": "study:nhanes:body-measures:age-40-59:central-obesity"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 965
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2532
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 972
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 882
+      }
+    },
+    "component": "BMX",
+    "derived": "body_weight_kg",
+    "endpoint": "age-60-plus:bmxwt",
+    "fhir_branch": "Quantity",
+    "label": "Body weight",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured body weight in kilograms",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXWT"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "kg",
+    "variable_id": "study:nhanes:body-measures:age-60-plus:bmxwt"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 965
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2532
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 972
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 882
+      }
+    },
+    "component": "BMX",
+    "derived": "standing_height_cm",
+    "endpoint": "age-60-plus:bmxht",
+    "fhir_branch": "Quantity",
+    "label": "Standing height",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured standing height in centimeters",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXHT"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "cm",
+    "variable_id": "study:nhanes:body-measures:age-60-plus:bmxht"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 965
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2532
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 972
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 882
+      }
+    },
+    "component": "BMX",
+    "derived": "body_mass_index_kg_m2",
+    "endpoint": "age-60-plus:bmxbmi",
+    "fhir_branch": "Quantity",
+    "label": "Body mass index",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured body mass index in kg/m2",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXBMI"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "kg/m2",
+    "variable_id": "study:nhanes:body-measures:age-60-plus:bmxbmi"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 965
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2532
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 972
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 882
+      }
+    },
+    "component": "BMX",
+    "derived": "arm_circumference_cm",
+    "endpoint": "age-60-plus:bmxarmc",
+    "fhir_branch": "Quantity",
+    "label": "Arm circumference",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured upper arm circumference in centimeters",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXARMC"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "cm",
+    "variable_id": "study:nhanes:body-measures:age-60-plus:bmxarmc"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 965
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2532
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 972
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 882
+      }
+    },
+    "component": "BMX",
+    "derived": "waist_circumference_cm",
+    "endpoint": "age-60-plus:bmxwaist",
+    "fhir_branch": "Quantity",
+    "label": "Waist circumference",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured waist circumference in centimeters",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXWAIST"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "cm",
+    "variable_id": "study:nhanes:body-measures:age-60-plus:bmxwaist"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 965
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2532
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 972
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 882
+      }
+    },
+    "component": "BMX",
+    "derived": "hip_circumference_cm",
+    "endpoint": "age-60-plus:bmxhip",
+    "fhir_branch": "Quantity",
+    "label": "Hip circumference",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured hip circumference in centimeters",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXHIP"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_anthropometry",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "cm",
+    "variable_id": "study:nhanes:body-measures:age-60-plus:bmxhip"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 965
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2532
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 972
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 882
+      }
+    },
+    "component": "BMX",
+    "derived": "waist_hip_ratio",
+    "endpoint": "age-60-plus:waist-hip-ratio",
+    "fhir_branch": "Quantity",
+    "label": "Waist-to-hip ratio",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived waist-to-hip circumference ratio",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXWAIST",
+      "BMXHIP"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_adiposity",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "ratio",
+    "variable_id": "study:nhanes:body-measures:age-60-plus:waist-hip-ratio"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 965
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2532
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 972
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 882
+      }
+    },
+    "component": "BMX",
+    "derived": "waist_height_ratio",
+    "endpoint": "age-60-plus:waist-height-ratio",
+    "fhir_branch": "Quantity",
+    "label": "Waist-to-height ratio",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived waist-to-height ratio",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXWAIST",
+      "BMXHT"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_adiposity",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "ratio",
+    "variable_id": "study:nhanes:body-measures:age-60-plus:waist-height-ratio"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "BMI below 30 kg/m2",
+      "BMI 30 kg/m2 or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 965
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2532
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 972
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 882
+      }
+    },
+    "component": "BMX",
+    "derived": "measured_obesity",
+    "endpoint": "age-60-plus:bmi-obesity",
+    "fhir_branch": "CodeableConcept",
+    "label": "Measured obesity (BMI)",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Measured obesity category from body mass index at 30 kg/m2",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXBMI"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_adiposity",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "category",
+    "variable_id": "study:nhanes:body-measures:age-60-plus:bmi-obesity"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Below sex-specific waist threshold",
+      "At or above sex-specific waist threshold"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 965
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2532
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 972
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 882
+      }
+    },
+    "component": "BMX",
+    "derived": "central_obesity",
+    "endpoint": "age-60-plus:central-obesity",
+    "fhir_branch": "CodeableConcept",
+    "label": "Sex-specific central obesity",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Sex-specific central obesity category from measured waist circumference",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BMXWAIST"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_adiposity",
+    "study_title": "NHANES Measured Body Measures and Anthropometry",
+    "unit": "category",
+    "variable_id": "study:nhanes:body-measures:age-60-plus:central-obesity"
+  }
+]

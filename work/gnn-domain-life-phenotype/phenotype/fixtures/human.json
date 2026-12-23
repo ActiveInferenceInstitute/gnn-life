@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "subject_id": "synthetic-human",
+  "taxon_id": "NCBITaxon:9606",
+  "findings": [
+    {
+      "id": "human-exam-1",
+      "term_id": "HP:0001363",
+      "status": "present",
+      "evidence_ids": [
+        "human-source-1"
+      ]
+    }
+  ]
+}

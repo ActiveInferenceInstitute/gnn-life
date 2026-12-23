@@ -1,0 +1,4756 @@
+{
+  "cycles": {
+    "L": "August 2021\u2013August 2023",
+    "P": "2017\u2013March 2020 pre-pandemic"
+  },
+  "endpoints": {
+    "age-20-39:acr-elevated": {
+      "age_scope_years": [
+        20,
+        39
+      ],
+      "bands": {
+        "age0-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.23312738857301155,
+                  "high95": 0.3244544571733497,
+                  "low95": 0.14653948495317476
+                },
+                "multicategory_brier": 0.1143561304118088,
+                "observed_weighted_category_frequencies": [
+                  0.9402780067379012,
+                  0.059721993262098226
+                ],
+                "participant_roster_sha256": "cf392e95561ea9d2a50eb544116759c9a0411bd762d91bbffb9f1e7f3bce4fc5",
+                "predicted_category_probabilities": [
+                  0.908296943231441,
+                  0.09170305676855894
+                ],
+                "psus": 30,
+                "rows": 358
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.2310098527496179,
+                  "high95": 0.32524514557850365,
+                  "low95": 0.1416646391332417
+                },
+                "multicategory_brier": 0.11367064407533584,
+                "observed_weighted_category_frequencies": [
+                  0.9402780067379012,
+                  0.059721993262098226
+                ],
+                "participant_roster_sha256": "cf392e95561ea9d2a50eb544116759c9a0411bd762d91bbffb9f1e7f3bce4fc5",
+                "predicted_category_probabilities": [
+                  0.9142003294109656,
+                  0.08579967058903434
+                ],
+                "psus": 30,
+                "rows": 358
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0021175358233936513,
+                "high95": 0.0007906884051539162,
+                "low95": -0.0048748458199330364
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-39.acr-elevated.age0-sex2.direct",
+            "age-20-39.acr-elevated.age0-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.2389426736090501,
+            "16": 0.23833218409893828,
+            "4": 0.23877957711068645,
+            "64": 0.23701032004428935
+          }
+        }
+      },
+      "categories": [
+        "Below 30 mg/g",
+        "30 mg/g or higher"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 922
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1524
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 814
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 795
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "acr_elevated",
+      "endpoint": "age-20-39:acr-elevated",
+      "fhir_branch": "CodeableConcept",
+      "label": "Albumin/creatinine ratio at or above 30 mg/g",
+      "models": [
+        "age-20-39.acr-elevated.pooled",
+        "age-20-39.acr-elevated.age0-sex2.direct",
+        "age-20-39.acr-elevated.age0-sex2.borrowed"
+      ],
+      "population": "age-20-39",
+      "predicate": "source-scoped-observation",
+      "scope": "Urine albumin/creatinine ratio at or above 30 mg/g",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.19795917017407524,
+            "high95": 0.2344945663088789,
+            "low95": 0.16121149750437946
+          },
+          "multicategory_brier": 0.09354296579879234,
+          "observed_weighted_category_frequencies": [
+            0.9511791537014127,
+            0.04882084629858612
+          ],
+          "participant_roster_sha256": "765a2f37839c42bd76734ca894b0754247aa3c844781748162aa86fed783acd9",
+          "predicted_category_probabilities": [
+            0.9329004329004329,
+            0.0670995670995671
+          ],
+          "psus": 30,
+          "rows": 1524
+        }
+      },
+      "source_codes": [
+        0,
+        1
+      ],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URDACT"
+      ],
+      "status": "evaluated",
+      "study_role": "albuminuria_ratio",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "category",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-20-39:acr-elevated"
+    },
+    "age-20-39:acr-stage": {
+      "age_scope_years": [
+        20,
+        39
+      ],
+      "bands": {
+        "age0-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.2426982511946762,
+                  "high95": 0.32993049631896304,
+                  "low95": 0.1535274120485195
+                },
+                "multicategory_brier": 0.11457519175075609,
+                "observed_weighted_category_frequencies": [
+                  0.9402780067379012,
+                  0.058723241292443426,
+                  0.0009987519696548104
+                ],
+                "participant_roster_sha256": "cf392e95561ea9d2a50eb544116759c9a0411bd762d91bbffb9f1e7f3bce4fc5",
+                "predicted_category_probabilities": [
+                  0.9043478260869565,
+                  0.08695652173913043,
+                  0.008695652173913044
+                ],
+                "psus": 30,
+                "rows": 358
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.24072130231553868,
+                  "high95": 0.33107452906382234,
+                  "low95": 0.14823754257210978
+                },
+                "multicategory_brier": 0.1138277438355451,
+                "observed_weighted_category_frequencies": [
+                  0.9402780067379012,
+                  0.058723241292443426,
+                  0.0009987519696548104
+                ],
+                "participant_roster_sha256": "cf392e95561ea9d2a50eb544116759c9a0411bd762d91bbffb9f1e7f3bce4fc5",
+                "predicted_category_probabilities": [
+                  0.9107537054556922,
+                  0.08028111907014461,
+                  0.008965175474163175
+                ],
+                "psus": 30,
+                "rows": 358
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0019769488791375215,
+                "high95": 0.0012176089573086794,
+                "low95": -0.005316140280589877
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-39.acr-stage.age0-sex2.direct",
+            "age-20-39.acr-stage.age0-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.2772145159949219,
+            "16": 0.2762418352962185,
+            "4": 0.27695582040838645,
+            "64": 0.27408788803113426
+          }
+        }
+      },
+      "categories": [
+        "A1: below 30 mg/g",
+        "A2: 30 to 299 mg/g",
+        "A3: 300 mg/g or higher"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 922
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1524
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 814
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 795
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "acr_stage",
+      "endpoint": "age-20-39:acr-stage",
+      "fhir_branch": "CodeableConcept",
+      "label": "Albuminuria stage (ACR)",
+      "models": [
+        "age-20-39.acr-stage.pooled",
+        "age-20-39.acr-stage.age0-sex2.direct",
+        "age-20-39.acr-stage.age0-sex2.borrowed"
+      ],
+      "population": "age-20-39",
+      "predicate": "source-scoped-observation",
+      "scope": "Three-level albuminuria stage from urine albumin/creatinine ratio",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.21120327365392905,
+            "high95": 0.2545590945149839,
+            "low95": 0.1668296891301658
+          },
+          "multicategory_brier": 0.09376752029690234,
+          "observed_weighted_category_frequencies": [
+            0.9511791537014127,
+            0.045545951847028594,
+            0.0032748944515575357
+          ],
+          "participant_roster_sha256": "765a2f37839c42bd76734ca894b0754247aa3c844781748162aa86fed783acd9",
+          "predicted_category_probabilities": [
+            0.9318918918918919,
+            0.05945945945945946,
+            0.008648648648648649
+          ],
+          "psus": 30,
+          "rows": 1524
+        }
+      },
+      "source_codes": [
+        0,
+        1,
+        2
+      ],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URDACT"
+      ],
+      "status": "evaluated",
+      "study_role": "albuminuria_ratio",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "category",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-20-39:acr-stage"
+    },
+    "age-20-39:urdact-log": {
+      "age_scope_years": [
+        20,
+        39
+      ],
+      "bands": {
+        "age0-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.8502730084011862,
+                "log_loss": {
+                  "estimate": 2.650579842263235,
+                  "high95": 3.310426353835066,
+                  "low95": 1.8756931443374152
+                },
+                "mae": 0.8880675358178037,
+                "participant_roster_sha256": "b03b507d52fa2dbac73b541c1835ee75ea31df29d75ab5275719157d3171e282",
+                "predictive_pit_weighted_deciles": [
+                  0.08116233972959136,
+                  0.017526058920182185,
+                  0.0701548216699071,
+                  0.2392250858298774,
+                  0.13883062122596654,
+                  0.10143048964010079,
+                  0.0856197682988393,
+                  0.07425069219919413,
+                  0.10017405557837022,
+                  0.0916260669079708
+                ],
+                "psus": 30,
+                "rows": 279
+              },
+              "hierarchical": {
+                "coverage90": 0.8502730084011862,
+                "log_loss": {
+                  "estimate": 2.6529993569115495,
+                  "high95": 3.3155522251327705,
+                  "low95": 1.8756507229537054
+                },
+                "mae": 0.8887634046764196,
+                "participant_roster_sha256": "b03b507d52fa2dbac73b541c1835ee75ea31df29d75ab5275719157d3171e282",
+                "predictive_pit_weighted_deciles": [
+                  0.08116233972959136,
+                  0.022854070636718696,
+                  0.06947434233541705,
+                  0.23724521407543803,
+                  0.1390858057977613,
+                  0.09946631437533235,
+                  0.09280023109929553,
+                  0.0713483011363184,
+                  0.09493731390615626,
+                  0.0916260669079708
+                ],
+                "psus": 30,
+                "rows": 279
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.0024195146483143026,
+                "high95": 0.004653546994703147,
+                "low95": -3.3418836545842334e-05
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-39.urdact-log.age0-sex1.direct",
+            "age-20-39.urdact-log.age0-sex1.borrowed"
+          ],
+          "selected_prior_mass": 4,
+          "tuning_losses": {
+            "0": 1.006870606506492,
+            "16": 1.0070209721841241,
+            "4": 1.0068006404699907,
+            "64": 1.011598957944278
+          }
+        }
+      },
+      "categories": [],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 922
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1524
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 814
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 795
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "acr_log_mg_g",
+      "endpoint": "age-20-39:urdact-log",
+      "fhir_branch": "Quantity",
+      "label": "Log albumin/creatinine ratio",
+      "models": [
+        "age-20-39.urdact-log.pooled",
+        "age-20-39.urdact-log.age0-sex1.direct",
+        "age-20-39.urdact-log.age0-sex1.borrowed"
+      ],
+      "population": "age-20-39",
+      "predicate": "source-scoped-observation",
+      "scope": "Logged positive urine albumin/creatinine ratio (mg/g)",
+      "scores": {
+        "L": {
+          "coverage90": 0.8546869226107904,
+          "log_loss": {
+            "estimate": 2.807190770376863,
+            "high95": 3.2591573905740874,
+            "low95": 2.33321456786043
+          },
+          "mae": 1.0093378764866878,
+          "participant_roster_sha256": "765a2f37839c42bd76734ca894b0754247aa3c844781748162aa86fed783acd9",
+          "predictive_pit_weighted_deciles": [
+            0.09916998161620312,
+            0.023061287665973696,
+            0.1597074491988515,
+            0.17378235402087,
+            0.14661183116431004,
+            0.10966257970155106,
+            0.0874329819940565,
+            0.05965051327178052,
+            0.06303026738605635,
+            0.07789075398034669
+          ],
+          "psus": 30,
+          "rows": 1524
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URDACT"
+      ],
+      "status": "evaluated",
+      "study_role": "albuminuria_ratio",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "ln(mg/g)",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-20-39:urdact-log"
+    },
+    "age-20-39:urducrlc": {
+      "age_scope_years": [
+        20,
+        39
+      ],
+      "categories": [
+        "At or above detection limit",
+        "Below lower detection limit"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 922
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1524
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 814
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 795
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "creatinine_detection_flag",
+      "endpoint": "age-20-39:urducrlc",
+      "fhir_branch": "CodeableConcept",
+      "label": "Urine creatinine detection state",
+      "population": "age-20-39",
+      "predicate": "source-scoped-observation",
+      "scope": "Recorded urine creatinine detection comment code",
+      "source_codes": [
+        0,
+        1
+      ],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URDUCRLC"
+      ],
+      "status": "insufficient_training_or_tuning_support",
+      "study_role": "assay_detection_flag",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "category",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-20-39:urducrlc"
+    },
+    "age-20-39:urdumalc": {
+      "age_scope_years": [
+        20,
+        39
+      ],
+      "categories": [
+        "At or above detection limit",
+        "Below lower detection limit"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 922
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1524
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 814
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 795
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "albumin_detection_flag",
+      "endpoint": "age-20-39:urdumalc",
+      "fhir_branch": "CodeableConcept",
+      "label": "Urine albumin detection state",
+      "population": "age-20-39",
+      "predicate": "source-scoped-observation",
+      "scope": "Recorded urine albumin detection comment code",
+      "source_codes": [
+        0,
+        1
+      ],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URDUMALC"
+      ],
+      "status": "insufficient_training_or_tuning_support",
+      "study_role": "assay_detection_flag",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "category",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-20-39:urdumalc"
+    },
+    "age-20-39:urxucr-log": {
+      "age_scope_years": [
+        20,
+        39
+      ],
+      "bands": {
+        "age0-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.8944994404232474,
+                "log_loss": {
+                  "estimate": 1.1403979011309995,
+                  "high95": 1.2533409480509636,
+                  "low95": 1.0074373310798779
+                },
+                "mae": 0.5739699189189124,
+                "participant_roster_sha256": "b03b507d52fa2dbac73b541c1835ee75ea31df29d75ab5275719157d3171e282",
+                "predictive_pit_weighted_deciles": [
+                  0.1273037901765924,
+                  0.04984005745623884,
+                  0.07341169468177226,
+                  0.07847339111919706,
+                  0.08642703980193858,
+                  0.10840569017648634,
+                  0.17290725422372105,
+                  0.0861519491858836,
+                  0.1385566589293076,
+                  0.078522474248863
+                ],
+                "psus": 30,
+                "rows": 279
+              },
+              "hierarchical": {
+                "coverage90": 0.8881026279043217,
+                "log_loss": {
+                  "estimate": 1.1432749430874465,
+                  "high95": 1.2478875998654906,
+                  "low95": 1.0188165061243077
+                },
+                "mae": 0.5883483092705779,
+                "participant_roster_sha256": "b03b507d52fa2dbac73b541c1835ee75ea31df29d75ab5275719157d3171e282",
+                "predictive_pit_weighted_deciles": [
+                  0.11838869546895464,
+                  0.0435430945684789,
+                  0.06387926753788566,
+                  0.058859100886346265,
+                  0.0941515354913935,
+                  0.09853444031908576,
+                  0.17793878484242434,
+                  0.11155728071206042,
+                  0.1304715141729163,
+                  0.10267628600045496
+                ],
+                "psus": 30,
+                "rows": 279
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.0028770419564468817,
+                "high95": 0.017369251272777053,
+                "low95": -0.008056912574983649
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-39.urxucr-log.age0-sex1.direct",
+            "age-20-39.urxucr-log.age0-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.025030390098861,
+            "16": 1.0223325759675777,
+            "4": 1.0242191884153007,
+            "64": 1.0199476894175632
+          }
+        },
+        "age0-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.8494948492711675,
+                "log_loss": {
+                  "estimate": 1.2750492005219372,
+                  "high95": 1.4629482690509257,
+                  "low95": 1.0894570643353716
+                },
+                "mae": 0.6511180295141364,
+                "participant_roster_sha256": "cf392e95561ea9d2a50eb544116759c9a0411bd762d91bbffb9f1e7f3bce4fc5",
+                "predictive_pit_weighted_deciles": [
+                  0.2050246404656189,
+                  0.06734807718265462,
+                  0.06416177607506875,
+                  0.08181280621570504,
+                  0.06951832351946272,
+                  0.06962755600242516,
+                  0.1455784012952384,
+                  0.16463123968624918,
+                  0.10090402110996814,
+                  0.031393158447609065
+                ],
+                "psus": 30,
+                "rows": 358
+              },
+              "hierarchical": {
+                "coverage90": 0.8478625944072092,
+                "log_loss": {
+                  "estimate": 1.266517688752527,
+                  "high95": 1.4483431510907072,
+                  "low95": 1.0856491245702666
+                },
+                "mae": 0.6520314106931813,
+                "participant_roster_sha256": "cf392e95561ea9d2a50eb544116759c9a0411bd762d91bbffb9f1e7f3bce4fc5",
+                "predictive_pit_weighted_deciles": [
+                  0.2019487346893255,
+                  0.06885325660428657,
+                  0.05861012152578804,
+                  0.06869451944512422,
+                  0.08133245828846848,
+                  0.070692588323089,
+                  0.12730321986232837,
+                  0.18174627521843403,
+                  0.10125749461077324,
+                  0.039561331432382565
+                ],
+                "psus": 30,
+                "rows": 358
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.008531511769410409,
+                "high95": -0.001010875010341652,
+                "low95": -0.015613692317834705
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-39.urxucr-log.age0-sex2.direct",
+            "age-20-39.urxucr-log.age0-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.1572122726243612,
+            "16": 1.1542817410726858,
+            "4": 1.1564302167968559,
+            "64": 1.1478824043945344
+          }
+        },
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.8576738335307549,
+                "log_loss": {
+                  "estimate": 1.1880261360994724,
+                  "high95": 1.3099219356697613,
+                  "low95": 1.0679964495771475
+                },
+                "mae": 0.6032174748923377,
+                "participant_roster_sha256": "36fe15bb43f7ba52296eebb1d6161f484b5b006ae6a1773648d3de05e5082db4",
+                "predictive_pit_weighted_deciles": [
+                  0.15912530918997822,
+                  0.08749465838438912,
+                  0.060425208473932734,
+                  0.06591868934541262,
+                  0.08398700952849072,
+                  0.10944812819254852,
+                  0.11928396119454178,
+                  0.11459260613236331,
+                  0.1454174501463552,
+                  0.05430697941198795
+                ],
+                "psus": 30,
+                "rows": 379
+              },
+              "hierarchical": {
+                "coverage90": 0.8576738335307549,
+                "log_loss": {
+                  "estimate": 1.1850948271244555,
+                  "high95": 1.3049975713172717,
+                  "low95": 1.0659642770943638
+                },
+                "mae": 0.6045299466541626,
+                "participant_roster_sha256": "36fe15bb43f7ba52296eebb1d6161f484b5b006ae6a1773648d3de05e5082db4",
+                "predictive_pit_weighted_deciles": [
+                  0.15912530918997822,
+                  0.07862961120701441,
+                  0.059394853539469855,
+                  0.07104270445956636,
+                  0.08511838481435867,
+                  0.09119782653419614,
+                  0.12332160131887263,
+                  0.12214704318473653,
+                  0.1535357233112854,
+                  0.056486942440521944
+                ],
+                "psus": 30,
+                "rows": 379
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.002931308975016935,
+                "high95": 0.0002576607465600761,
+                "low95": -0.00591850292890831
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-39.urxucr-log.age1-sex1.direct",
+            "age-20-39.urxucr-log.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 16,
+          "tuning_losses": {
+            "0": 0.9512235800437858,
+            "16": 0.950658449175999,
+            "4": 0.951030992368628,
+            "64": 0.9510946028793689
+          }
+        }
+      },
+      "categories": [],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 922
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1524
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 814
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 795
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "urine_creatinine_log_mg_dl",
+      "endpoint": "age-20-39:urxucr-log",
+      "fhir_branch": "Quantity",
+      "label": "Log urine creatinine",
+      "models": [
+        "age-20-39.urxucr-log.pooled",
+        "age-20-39.urxucr-log.age0-sex1.direct",
+        "age-20-39.urxucr-log.age0-sex1.borrowed",
+        "age-20-39.urxucr-log.age0-sex2.direct",
+        "age-20-39.urxucr-log.age0-sex2.borrowed",
+        "age-20-39.urxucr-log.age1-sex1.direct",
+        "age-20-39.urxucr-log.age1-sex1.borrowed"
+      ],
+      "population": "age-20-39",
+      "predicate": "source-scoped-observation",
+      "scope": "Logged positive urine creatinine concentration (mg/dL)",
+      "scores": {
+        "L": {
+          "coverage90": 0.8753199756760406,
+          "log_loss": {
+            "estimate": 1.2125331661287526,
+            "high95": 1.3025666068238215,
+            "low95": 1.1103665196820625
+          },
+          "mae": 0.6268144007907579,
+          "participant_roster_sha256": "765a2f37839c42bd76734ca894b0754247aa3c844781748162aa86fed783acd9",
+          "predictive_pit_weighted_deciles": [
+            0.16469985938193066,
+            0.06662816293770439,
+            0.05765936482834538,
+            0.07604129624249775,
+            0.07516190575084633,
+            0.10453395974749449,
+            0.12966618134907237,
+            0.15129821003233962,
+            0.1195841039451921,
+            0.05472695578457655
+          ],
+          "psus": 30,
+          "rows": 1524
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URXUCR"
+      ],
+      "status": "evaluated",
+      "study_role": "urine_creatinine",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "ln(mg/dL)",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-20-39:urxucr-log"
+    },
+    "age-20-39:urxuma-log": {
+      "age_scope_years": [
+        20,
+        39
+      ],
+      "bands": {
+        "age0-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.8565243055782433,
+                "log_loss": {
+                  "estimate": 3.28334232611028,
+                  "high95": 4.0833258285531135,
+                  "low95": 2.3039230378524556
+                },
+                "mae": 1.3241358869594109,
+                "participant_roster_sha256": "cf392e95561ea9d2a50eb544116759c9a0411bd762d91bbffb9f1e7f3bce4fc5",
+                "predictive_pit_weighted_deciles": [
+                  0.10756349251453483,
+                  0.09921982568862318,
+                  0.09683792368409745,
+                  0.17536174084023132,
+                  0.14906433202394045,
+                  0.11880599934852536,
+                  0.08638581200546974,
+                  0.06854525072629086,
+                  0.04291212334969961,
+                  0.055303499818586475
+                ],
+                "psus": 30,
+                "rows": 358
+              },
+              "hierarchical": {
+                "coverage90": 0.8532298668559264,
+                "log_loss": {
+                  "estimate": 3.2492763303602565,
+                  "high95": 4.0251819737730195,
+                  "low95": 2.2914869594353777
+                },
+                "mae": 1.3102030797212778,
+                "participant_roster_sha256": "cf392e95561ea9d2a50eb544116759c9a0411bd762d91bbffb9f1e7f3bce4fc5",
+                "predictive_pit_weighted_deciles": [
+                  0.10756349251453483,
+                  0.06959869239745115,
+                  0.09989835981439135,
+                  0.1350862596445197,
+                  0.16072716658256048,
+                  0.16928796751061884,
+                  0.07538103255023182,
+                  0.07177045919276631,
+                  0.05538306997433831,
+                  0.055303499818586475
+                ],
+                "psus": 30,
+                "rows": 358
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.03406599575002284,
+                "high95": -0.009875278351007568,
+                "low95": -0.05464125122606046
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-39.urxuma-log.age0-sex2.direct",
+            "age-20-39.urxuma-log.age0-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.5771496730567574,
+            "16": 1.5743956859218167,
+            "4": 1.5763946647970735,
+            "64": 1.5691918264460811
+          }
+        },
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.8622873572616054,
+                "log_loss": {
+                  "estimate": 2.9484385917005,
+                  "high95": 3.5966215644890287,
+                  "low95": 2.3888448760055456
+                },
+                "mae": 1.251795774651709,
+                "participant_roster_sha256": "9e036a574ee19549fabe5927655499a49fd2e46c8d8fd89ff275bd1a1b244dfe",
+                "predictive_pit_weighted_deciles": [
+                  0.09763176961327417,
+                  0.03367455743115524,
+                  0.13054068223896514,
+                  0.11295666032651787,
+                  0.1576906070953441,
+                  0.1479973059625855,
+                  0.11636826360308805,
+                  0.07931049174853134,
+                  0.06341501390382322,
+                  0.060414648076714504
+                ],
+                "psus": 30,
+                "rows": 508
+              },
+              "hierarchical": {
+                "coverage90": 0.8622873572616054,
+                "log_loss": {
+                  "estimate": 2.9463766264661744,
+                  "high95": 3.5940389830848805,
+                  "low95": 2.387586062058437
+                },
+                "mae": 1.251308451057081,
+                "participant_roster_sha256": "9e036a574ee19549fabe5927655499a49fd2e46c8d8fd89ff275bd1a1b244dfe",
+                "predictive_pit_weighted_deciles": [
+                  0.09763176961327417,
+                  0.03367455743115524,
+                  0.12843619738548032,
+                  0.10503824401272382,
+                  0.15974747641418127,
+                  0.1485467356469907,
+                  0.12378486576712455,
+                  0.07527809517928509,
+                  0.06744741047306947,
+                  0.060414648076714504
+                ],
+                "psus": 30,
+                "rows": 508
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0020619652343255306,
+                "high95": -0.0008476367708861207,
+                "low95": -0.0032402635894196695
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-39.urxuma-log.age1-sex2.direct",
+            "age-20-39.urxuma-log.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.745961144108681,
+            "16": 1.7456871542359964,
+            "4": 1.745889223643362,
+            "64": 1.7450408996585167
+          }
+        }
+      },
+      "categories": [],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 922
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1524
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 814
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 795
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "urine_albumin_log_ug_ml",
+      "endpoint": "age-20-39:urxuma-log",
+      "fhir_branch": "Quantity",
+      "label": "Log urine albumin",
+      "models": [
+        "age-20-39.urxuma-log.pooled",
+        "age-20-39.urxuma-log.age0-sex2.direct",
+        "age-20-39.urxuma-log.age0-sex2.borrowed",
+        "age-20-39.urxuma-log.age1-sex2.direct",
+        "age-20-39.urxuma-log.age1-sex2.borrowed"
+      ],
+      "population": "age-20-39",
+      "predicate": "source-scoped-observation",
+      "scope": "Logged positive urine albumin concentration (ug/mL)",
+      "scores": {
+        "L": {
+          "coverage90": 0.8633567167294814,
+          "log_loss": {
+            "estimate": 3.08369215886411,
+            "high95": 3.5834902654255965,
+            "low95": 2.525788450218413
+          },
+          "mae": 1.2417904102775787,
+          "participant_roster_sha256": "765a2f37839c42bd76734ca894b0754247aa3c844781748162aa86fed783acd9",
+          "predictive_pit_weighted_deciles": [
+            0.0988063183665655,
+            0.030055006934734205,
+            0.1210923843666451,
+            0.11897692111076075,
+            0.15710274805829402,
+            0.14194763106098945,
+            0.10635318821319197,
+            0.08772320842914924,
+            0.06734985811439234,
+            0.0705927353452769
+          ],
+          "psus": 30,
+          "rows": 1524
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URXUMA"
+      ],
+      "status": "evaluated",
+      "study_role": "urine_albumin",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "ln(ug/mL)",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-20-39:urxuma-log"
+    },
+    "age-20-plus:acr-elevated": {
+      "age_scope_years": [
+        20,
+        80
+      ],
+      "bands": {
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.4705051084365103,
+                  "high95": 0.5049605042442004,
+                  "low95": 0.44047531977986354
+                },
+                "multicategory_brier": 0.2936979004786923,
+                "observed_weighted_category_frequencies": [
+                  0.8230084670098383,
+                  0.17699153299016207
+                ],
+                "participant_roster_sha256": "f519c14e3cbdd2d329481c48e1c41df81790ec106ffa787399520ca97adeda77",
+                "predicted_category_probabilities": [
+                  0.7886075949367088,
+                  0.21139240506329116
+                ],
+                "psus": 30,
+                "rows": 1653
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.4691892651179982,
+                  "high95": 0.504759916563375,
+                  "low95": 0.4381874693108664
+                },
+                "multicategory_brier": 0.29283084762734723,
+                "observed_weighted_category_frequencies": [
+                  0.8230084670098383,
+                  0.17699153299016207
+                ],
+                "participant_roster_sha256": "f519c14e3cbdd2d329481c48e1c41df81790ec106ffa787399520ca97adeda77",
+                "predicted_category_probabilities": [
+                  0.7956242822726709,
+                  0.2043757177273291
+                ],
+                "psus": 30,
+                "rows": 1653
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0013158433185121528,
+                "high95": -0.00020058768082542542,
+                "low95": -0.002287850468997172
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.acr-elevated.age1-sex1.direct",
+            "age-20-plus.acr-elevated.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.4094016171664187,
+            "16": 0.4085081073680561,
+            "4": 0.4091734444448965,
+            "64": 0.4061079700373898
+          }
+        },
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.408030555418606,
+                  "high95": 0.4398259773669485,
+                  "low95": 0.37653799119202463
+                },
+                "multicategory_brier": 0.24196342656093206,
+                "observed_weighted_category_frequencies": [
+                  0.8611477413344089,
+                  0.13885225866558934
+                ],
+                "participant_roster_sha256": "54363f2e63f5438bb0ecce63df88df7040bca9084f0f8a8cabd132cf0cea9a1e",
+                "predicted_category_probabilities": [
+                  0.8236057068741893,
+                  0.17639429312581062
+                ],
+                "psus": 30,
+                "rows": 1950
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.40713269760881227,
+                  "high95": 0.43944666759010703,
+                  "low95": 0.37512652462249013
+                },
+                "multicategory_brier": 0.24144583038459305,
+                "observed_weighted_category_frequencies": [
+                  0.8611477413344089,
+                  0.13885225866558934
+                ],
+                "participant_roster_sha256": "54363f2e63f5438bb0ecce63df88df7040bca9084f0f8a8cabd132cf0cea9a1e",
+                "predicted_category_probabilities": [
+                  0.8272271537327355,
+                  0.17277284626726447
+                ],
+                "psus": 30,
+                "rows": 1950
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0008978578097937796,
+                "high95": -0.00037930977684141296,
+                "low95": -0.001411466569534462
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.acr-elevated.age1-sex2.direct",
+            "age-20-plus.acr-elevated.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.4308817391984086,
+            "16": 0.4307344243831801,
+            "4": 0.43084379770792774,
+            "64": 0.43035655882686047
+          }
+        }
+      },
+      "categories": [
+        "Below 30 mg/g",
+        "30 mg/g or higher"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 2936
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 5910
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 2751
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 2632
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "acr_elevated",
+      "endpoint": "age-20-plus:acr-elevated",
+      "fhir_branch": "CodeableConcept",
+      "label": "Albumin/creatinine ratio at or above 30 mg/g",
+      "models": [
+        "age-20-plus.acr-elevated.pooled",
+        "age-20-plus.acr-elevated.age1-sex1.direct",
+        "age-20-plus.acr-elevated.age1-sex1.borrowed",
+        "age-20-plus.acr-elevated.age1-sex2.direct",
+        "age-20-plus.acr-elevated.age1-sex2.borrowed"
+      ],
+      "population": "age-20-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Urine albumin/creatinine ratio at or above 30 mg/g",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.33895099801848994,
+            "high95": 0.3572074933585615,
+            "low95": 0.3246883051528143
+          },
+          "multicategory_brier": 0.18838066757629,
+          "observed_weighted_category_frequencies": [
+            0.8964606818105766,
+            0.10353931818942433
+          ],
+          "participant_roster_sha256": "5f20ba01a95679d5b6ac4d68a4cacf5313444dc3df5b816d1c0466a4df14bd9d",
+          "predicted_category_probabilities": [
+            0.8594281824370319,
+            0.140571817562968
+          ],
+          "psus": 30,
+          "rows": 5910
+        }
+      },
+      "source_codes": [
+        0,
+        1
+      ],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URDACT"
+      ],
+      "status": "evaluated",
+      "study_role": "albuminuria_ratio",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "category",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-20-plus:acr-elevated"
+    },
+    "age-20-plus:acr-stage": {
+      "age_scope_years": [
+        20,
+        80
+      ],
+      "bands": {
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.5467646806527727,
+                  "high95": 0.5934302998666408,
+                  "low95": 0.5043319121654982
+                },
+                "multicategory_brier": 0.3014746502256199,
+                "observed_weighted_category_frequencies": [
+                  0.8230084670098383,
+                  0.14986437682624398,
+                  0.027127156163917986
+                ],
+                "participant_roster_sha256": "f519c14e3cbdd2d329481c48e1c41df81790ec106ffa787399520ca97adeda77",
+                "predicted_category_probabilities": [
+                  0.7876106194690267,
+                  0.17572692793931732,
+                  0.03666245259165613
+                ],
+                "psus": 30,
+                "rows": 1653
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.5454172616671581,
+                  "high95": 0.5931945364981294,
+                  "low95": 0.5019584186751967
+                },
+                "multicategory_brier": 0.30073342561797484,
+                "observed_weighted_category_frequencies": [
+                  0.8230084670098383,
+                  0.14986437682624398,
+                  0.027127156163917986
+                ],
+                "participant_roster_sha256": "f519c14e3cbdd2d329481c48e1c41df81790ec106ffa787399520ca97adeda77",
+                "predicted_category_probabilities": [
+                  0.7946610674394526,
+                  0.16979193780693078,
+                  0.03554699475361665
+                ],
+                "psus": 30,
+                "rows": 1653
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.001347418985614592,
+                "high95": -0.0002689313815219173,
+                "low95": -0.0022928765108391823
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.acr-stage.age1-sex1.direct",
+            "age-20-plus.acr-stage.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.4911871751892776,
+            "16": 0.49026928920579593,
+            "4": 0.4909528332882719,
+            "64": 0.4878005479621249
+          }
+        },
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.45672362875062666,
+                  "high95": 0.4998590881409306,
+                  "low95": 0.4159460714521418
+                },
+                "multicategory_brier": 0.2454939950731063,
+                "observed_weighted_category_frequencies": [
+                  0.8611477413344089,
+                  0.1234922609348169,
+                  0.015359997730772377
+                ],
+                "participant_roster_sha256": "54363f2e63f5438bb0ecce63df88df7040bca9084f0f8a8cabd132cf0cea9a1e",
+                "predicted_category_probabilities": [
+                  0.822538860103627,
+                  0.15544041450777202,
+                  0.022020725388601038
+                ],
+                "psus": 30,
+                "rows": 1950
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.45585140663516954,
+                  "high95": 0.49946230298156336,
+                  "low95": 0.41466869328585615
+                },
+                "multicategory_brier": 0.24500006579724257,
+                "observed_weighted_category_frequencies": [
+                  0.8611477413344089,
+                  0.1234922609348169,
+                  0.015359997730772377
+                ],
+                "participant_roster_sha256": "54363f2e63f5438bb0ecce63df88df7040bca9084f0f8a8cabd132cf0cea9a1e",
+                "predicted_category_probabilities": [
+                  0.8262041627515205,
+                  0.15169218420692157,
+                  0.022103653041557824
+                ],
+                "psus": 30,
+                "rows": 1950
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.000872222115457104,
+                "high95": -0.00035424554906335164,
+                "low95": -0.0013868085034727518
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.acr-stage.age1-sex2.direct",
+            "age-20-plus.acr-stage.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.5141944886519693,
+            "16": 0.5139426847622538,
+            "4": 0.5141299758906234,
+            "64": 0.5132779269251909
+          }
+        }
+      },
+      "categories": [
+        "A1: below 30 mg/g",
+        "A2: 30 to 299 mg/g",
+        "A3: 300 mg/g or higher"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 2936
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 5910
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 2751
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 2632
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "acr_stage",
+      "endpoint": "age-20-plus:acr-stage",
+      "fhir_branch": "CodeableConcept",
+      "label": "Albuminuria stage (ACR)",
+      "models": [
+        "age-20-plus.acr-stage.pooled",
+        "age-20-plus.acr-stage.age1-sex1.direct",
+        "age-20-plus.acr-stage.age1-sex1.borrowed",
+        "age-20-plus.acr-stage.age1-sex2.direct",
+        "age-20-plus.acr-stage.age1-sex2.borrowed"
+      ],
+      "population": "age-20-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Three-level albuminuria stage from urine albumin/creatinine ratio",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.3786786020621462,
+            "high95": 0.4007063701222197,
+            "low95": 0.3616140821446769
+          },
+          "multicategory_brier": 0.19027591987042725,
+          "observed_weighted_category_frequencies": [
+            0.8964606818105766,
+            0.09047690807078823,
+            0.013062410118636104
+          ],
+          "participant_roster_sha256": "5f20ba01a95679d5b6ac4d68a4cacf5313444dc3df5b816d1c0466a4df14bd9d",
+          "predicted_category_probabilities": [
+            0.8591357604627424,
+            0.11874787342633548,
+            0.022116366110922082
+          ],
+          "psus": 30,
+          "rows": 5910
+        }
+      },
+      "source_codes": [
+        0,
+        1,
+        2
+      ],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URDACT"
+      ],
+      "status": "evaluated",
+      "study_role": "albuminuria_ratio",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "category",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-20-plus:acr-stage"
+    },
+    "age-20-plus:urdact-log": {
+      "age_scope_years": [
+        20,
+        80
+      ],
+      "bands": {
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.8999425778065117,
+                "log_loss": {
+                  "estimate": 2.0355231862470116,
+                  "high95": 2.205694359806141,
+                  "low95": 1.8848940947786343
+                },
+                "mae": 1.1113248071541013,
+                "participant_roster_sha256": "f519c14e3cbdd2d329481c48e1c41df81790ec106ffa787399520ca97adeda77",
+                "predictive_pit_weighted_deciles": [
+                  0.04526471896291857,
+                  0.09055946594396912,
+                  0.22855147825642017,
+                  0.17274435267152793,
+                  0.12896761574402416,
+                  0.07985227323440663,
+                  0.062270045001459585,
+                  0.04919206000178512,
+                  0.05404611620642925,
+                  0.08855187397705988
+                ],
+                "psus": 30,
+                "rows": 1653
+              },
+              "hierarchical": {
+                "coverage90": 0.898922617674575,
+                "log_loss": {
+                  "estimate": 2.032396597264569,
+                  "high95": 2.202060206522442,
+                  "low95": 1.8824726757977395
+                },
+                "mae": 1.1047268893896562,
+                "participant_roster_sha256": "f519c14e3cbdd2d329481c48e1c41df81790ec106ffa787399520ca97adeda77",
+                "predictive_pit_weighted_deciles": [
+                  0.04526471896291857,
+                  0.08033021973344881,
+                  0.22671722167703662,
+                  0.17991579909799113,
+                  0.12494575149832887,
+                  0.08404049405721332,
+                  0.0632842168508995,
+                  0.05115081990174436,
+                  0.05579888424335935,
+                  0.08855187397705988
+                ],
+                "psus": 30,
+                "rows": 1653
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0031265889824426737,
+                "high95": -0.0018559780960085406,
+                "low95": -0.004372486690118453
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.urdact-log.age1-sex1.direct",
+            "age-20-plus.urdact-log.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.66048759513028,
+            "16": 1.6597141584853434,
+            "4": 1.6602897262424519,
+            "64": 1.6576555334841299
+          }
+        },
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.8708182005104201,
+                "log_loss": {
+                  "estimate": 2.3429798852443247,
+                  "high95": 2.629999151772442,
+                  "low95": 2.031258453117429
+                },
+                "mae": 1.0413905366937772,
+                "participant_roster_sha256": "54363f2e63f5438bb0ecce63df88df7040bca9084f0f8a8cabd132cf0cea9a1e",
+                "predictive_pit_weighted_deciles": [
+                  0.07617981760495193,
+                  0.06383568294029161,
+                  0.16703569547706243,
+                  0.17330419770388913,
+                  0.14442670737888605,
+                  0.10448013882552426,
+                  0.08834139020400919,
+                  0.04975612006975369,
+                  0.05334819591583379,
+                  0.07929205387979742
+                ],
+                "psus": 30,
+                "rows": 1950
+              },
+              "hierarchical": {
+                "coverage90": 0.8708182005104201,
+                "log_loss": {
+                  "estimate": 2.336577854112949,
+                  "high95": 2.6219311747619622,
+                  "low95": 2.0265662976887597
+                },
+                "mae": 1.0362823413167113,
+                "participant_roster_sha256": "54363f2e63f5438bb0ecce63df88df7040bca9084f0f8a8cabd132cf0cea9a1e",
+                "predictive_pit_weighted_deciles": [
+                  0.07551477224004398,
+                  0.0540569642927058,
+                  0.16582335935117062,
+                  0.17377429707789072,
+                  0.14175231728872606,
+                  0.11388379808322874,
+                  0.08813174843943435,
+                  0.04977592400830159,
+                  0.055694704190365464,
+                  0.08159211502813216
+                ],
+                "psus": 30,
+                "rows": 1950
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.006402031131374701,
+                "high95": -0.00412237328661452,
+                "low95": -0.00854416066019904
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.urdact-log.age1-sex2.direct",
+            "age-20-plus.urdact-log.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.515613867381773,
+            "16": 1.5153115851985837,
+            "4": 1.5155345286407211,
+            "64": 1.514617444608738
+          }
+        }
+      },
+      "categories": [],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 2936
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 5910
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 2751
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 2632
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "acr_log_mg_g",
+      "endpoint": "age-20-plus:urdact-log",
+      "fhir_branch": "Quantity",
+      "label": "Log albumin/creatinine ratio",
+      "models": [
+        "age-20-plus.urdact-log.pooled",
+        "age-20-plus.urdact-log.age1-sex1.direct",
+        "age-20-plus.urdact-log.age1-sex1.borrowed",
+        "age-20-plus.urdact-log.age1-sex2.direct",
+        "age-20-plus.urdact-log.age1-sex2.borrowed"
+      ],
+      "population": "age-20-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Logged positive urine albumin/creatinine ratio (mg/g)",
+      "scores": {
+        "L": {
+          "coverage90": 0.870558399994489,
+          "log_loss": {
+            "estimate": 2.309750389683784,
+            "high95": 2.4669440156761895,
+            "low95": 2.1565623464154453
+          },
+          "mae": 1.0834931875031175,
+          "participant_roster_sha256": "5f20ba01a95679d5b6ac4d68a4cacf5313444dc3df5b816d1c0466a4df14bd9d",
+          "predictive_pit_weighted_deciles": [
+            0.07890907648308552,
+            0.05797835769963896,
+            0.18714970208035225,
+            0.18129459050914967,
+            0.13867973651212234,
+            0.1039313360297953,
+            0.07570215731741053,
+            0.05967112523343031,
+            0.043547577111825504,
+            0.07313634102318922
+          ],
+          "psus": 30,
+          "rows": 5910
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URDACT"
+      ],
+      "status": "evaluated",
+      "study_role": "albuminuria_ratio",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "ln(mg/g)",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-20-plus:urdact-log"
+    },
+    "age-20-plus:urducrlc": {
+      "age_scope_years": [
+        20,
+        80
+      ],
+      "categories": [
+        "At or above detection limit",
+        "Below lower detection limit"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 2936
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 5910
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 2751
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 2632
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "creatinine_detection_flag",
+      "endpoint": "age-20-plus:urducrlc",
+      "fhir_branch": "CodeableConcept",
+      "label": "Urine creatinine detection state",
+      "population": "age-20-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Recorded urine creatinine detection comment code",
+      "source_codes": [
+        0,
+        1
+      ],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URDUCRLC"
+      ],
+      "status": "insufficient_training_or_tuning_support",
+      "study_role": "assay_detection_flag",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "category",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-20-plus:urducrlc"
+    },
+    "age-20-plus:urdumalc": {
+      "age_scope_years": [
+        20,
+        80
+      ],
+      "categories": [
+        "At or above detection limit",
+        "Below lower detection limit"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 2937
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 5910
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 2751
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 2632
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "albumin_detection_flag",
+      "endpoint": "age-20-plus:urdumalc",
+      "fhir_branch": "CodeableConcept",
+      "label": "Urine albumin detection state",
+      "population": "age-20-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Recorded urine albumin detection comment code",
+      "source_codes": [
+        0,
+        1
+      ],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URDUMALC"
+      ],
+      "status": "insufficient_training_or_tuning_support",
+      "study_role": "assay_detection_flag",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "category",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-20-plus:urdumalc"
+    },
+    "age-20-plus:urxucr-log": {
+      "age_scope_years": [
+        20,
+        80
+      ],
+      "bands": {
+        "age0-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.874246632653295,
+                "log_loss": {
+                  "estimate": 1.155312308281585,
+                  "high95": 1.2288700164665,
+                  "low95": 1.0722545036162687
+                },
+                "mae": 0.581460626958487,
+                "participant_roster_sha256": "50d6f531387c8634f4ca4382a59197b914a48d7fc485cc81a0e49ab318647b3f",
+                "predictive_pit_weighted_deciles": [
+                  0.13649857220566336,
+                  0.06456154216730423,
+                  0.06885223014221965,
+                  0.06451460507153779,
+                  0.09160610195118832,
+                  0.10066113446529257,
+                  0.14365104303327625,
+                  0.1216530163331612,
+                  0.13667573024289412,
+                  0.07132602438746195
+                ],
+                "psus": 30,
+                "rows": 997
+              },
+              "hierarchical": {
+                "coverage90": 0.8685249866784984,
+                "log_loss": {
+                  "estimate": 1.1541200266453282,
+                  "high95": 1.2250111555504535,
+                  "low95": 1.0735332274124643
+                },
+                "mae": 0.5873947193639214,
+                "participant_roster_sha256": "50d6f531387c8634f4ca4382a59197b914a48d7fc485cc81a0e49ab318647b3f",
+                "predictive_pit_weighted_deciles": [
+                  0.13130185152389331,
+                  0.059775284407462694,
+                  0.0648938344069708,
+                  0.058985540067895754,
+                  0.08691683351981291,
+                  0.10522388678693514,
+                  0.12787583949599973,
+                  0.1429727815216426,
+                  0.1391115183821973,
+                  0.08294262988718915
+                ],
+                "psus": 30,
+                "rows": 997
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0011922816362570155,
+                "high95": 0.003718227708958639,
+                "low95": -0.005580479100885135
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.urxucr-log.age0-sex1.direct",
+            "age-20-plus.urxucr-log.age0-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.0132294492000482,
+            "16": 1.0127448503021685,
+            "4": 1.013087815326068,
+            "64": 1.0124005184999652
+          }
+        },
+        "age0-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.8855048856992437,
+                "log_loss": {
+                  "estimate": 1.2434239407381789,
+                  "high95": 1.3221072669030582,
+                  "low95": 1.1569230632054386
+                },
+                "mae": 0.6721604784782897,
+                "participant_roster_sha256": "ec46cf6b77f1e13ac3c2048391a5d685d457858bec7af996e98aae68f46105e3",
+                "predictive_pit_weighted_deciles": [
+                  0.1682907732091184,
+                  0.06935607864162213,
+                  0.08368382900480996,
+                  0.05486627304738346,
+                  0.08248084326256921,
+                  0.09300956651553521,
+                  0.10248618786900228,
+                  0.17452707196486697,
+                  0.12104514281926124,
+                  0.05025423366583221
+                ],
+                "psus": 30,
+                "rows": 1310
+              },
+              "hierarchical": {
+                "coverage90": 0.8855048856992437,
+                "log_loss": {
+                  "estimate": 1.242370499854393,
+                  "high95": 1.3203540617428062,
+                  "low95": 1.1565894712413063
+                },
+                "mae": 0.6727957458669981,
+                "participant_roster_sha256": "ec46cf6b77f1e13ac3c2048391a5d685d457858bec7af996e98aae68f46105e3",
+                "predictive_pit_weighted_deciles": [
+                  0.1682907732091184,
+                  0.06935607864162213,
+                  0.08368382900480996,
+                  0.046650728056111694,
+                  0.08737604720424112,
+                  0.09066794235570709,
+                  0.10487155663149876,
+                  0.17181980415111095,
+                  0.12587563568065852,
+                  0.05140760506512243
+                ],
+                "psus": 30,
+                "rows": 1310
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0010534408837859356,
+                "high95": -0.00026833809632391517,
+                "low95": -0.0017358080102506856
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.urxucr-log.age0-sex2.direct",
+            "age-20-plus.urxucr-log.age0-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.1791720443849227,
+            "16": 1.178680594682503,
+            "4": 1.179046545549288,
+            "64": 1.177359457911408
+          }
+        },
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.8749588647297796,
+                "log_loss": {
+                  "estimate": 1.0712857391772124,
+                  "high95": 1.1196221429003597,
+                  "low95": 1.0252375029727858
+                },
+                "mae": 0.5474439912967927,
+                "participant_roster_sha256": "f519c14e3cbdd2d329481c48e1c41df81790ec106ffa787399520ca97adeda77",
+                "predictive_pit_weighted_deciles": [
+                  0.14425969838718933,
+                  0.06729046142460898,
+                  0.07713029705277377,
+                  0.06663748243230957,
+                  0.08652635964302689,
+                  0.12602657657360325,
+                  0.10413077118877974,
+                  0.1274582895266683,
+                  0.11951222162841148,
+                  0.08102784214262937
+                ],
+                "psus": 30,
+                "rows": 1653
+              },
+              "hierarchical": {
+                "coverage90": 0.8764795162893628,
+                "log_loss": {
+                  "estimate": 1.0707117843894152,
+                  "high95": 1.1183765921990882,
+                  "low95": 1.0254678225244542
+                },
+                "mae": 0.549080190478186,
+                "participant_roster_sha256": "f519c14e3cbdd2d329481c48e1c41df81790ec106ffa787399520ca97adeda77",
+                "predictive_pit_weighted_deciles": [
+                  0.14353133183685915,
+                  0.06615926207521415,
+                  0.0729603690227843,
+                  0.06641729690586606,
+                  0.08377260239895509,
+                  0.12233154251915927,
+                  0.10796850309444143,
+                  0.12815769457139337,
+                  0.11785634600839652,
+                  0.09084505156693135
+                ],
+                "psus": 30,
+                "rows": 1653
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.000573954787796864,
+                "high95": 0.0007962802479156908,
+                "low95": -0.001975113205889112
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.urxucr-log.age1-sex1.direct",
+            "age-20-plus.urxucr-log.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.8970777801540353,
+            "16": 0.8967817571459347,
+            "4": 0.8969999607596035,
+            "64": 0.8961093062768499
+          }
+        }
+      },
+      "categories": [],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 2936
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 5910
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 2751
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 2632
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "urine_creatinine_log_mg_dl",
+      "endpoint": "age-20-plus:urxucr-log",
+      "fhir_branch": "Quantity",
+      "label": "Log urine creatinine",
+      "models": [
+        "age-20-plus.urxucr-log.pooled",
+        "age-20-plus.urxucr-log.age0-sex1.direct",
+        "age-20-plus.urxucr-log.age0-sex1.borrowed",
+        "age-20-plus.urxucr-log.age0-sex2.direct",
+        "age-20-plus.urxucr-log.age0-sex2.borrowed",
+        "age-20-plus.urxucr-log.age1-sex1.direct",
+        "age-20-plus.urxucr-log.age1-sex1.borrowed"
+      ],
+      "population": "age-20-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Logged positive urine creatinine concentration (mg/dL)",
+      "scores": {
+        "L": {
+          "coverage90": 0.8803778999481996,
+          "log_loss": {
+            "estimate": 1.1958790319878483,
+            "high95": 1.2378662416037756,
+            "low95": 1.15010195428903
+          },
+          "mae": 0.6349391631330481,
+          "participant_roster_sha256": "5f20ba01a95679d5b6ac4d68a4cacf5313444dc3df5b816d1c0466a4df14bd9d",
+          "predictive_pit_weighted_deciles": [
+            0.14738054936786982,
+            0.07258517918244325,
+            0.06942657440356163,
+            0.06668009843424828,
+            0.07993303855811382,
+            0.09650894136633192,
+            0.11337513988484955,
+            0.141995642287194,
+            0.13162106014804334,
+            0.08049377636734348
+          ],
+          "psus": 30,
+          "rows": 5910
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URXUCR"
+      ],
+      "status": "evaluated",
+      "study_role": "urine_creatinine",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "ln(mg/dL)",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-20-plus:urxucr-log"
+    },
+    "age-20-plus:urxuma-log": {
+      "age_scope_years": [
+        20,
+        80
+      ],
+      "bands": {
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.8979970823153168,
+                "log_loss": {
+                  "estimate": 2.1969615648431873,
+                  "high95": 2.388054883607957,
+                  "low95": 2.028916807728245
+                },
+                "mae": 1.1690449461410786,
+                "participant_roster_sha256": "f519c14e3cbdd2d329481c48e1c41df81790ec106ffa787399520ca97adeda77",
+                "predictive_pit_weighted_deciles": [
+                  0.043842923025235576,
+                  0.09356146997255609,
+                  0.1687858659690472,
+                  0.19192074634158524,
+                  0.13045913718203492,
+                  0.10634423621330068,
+                  0.06985341408992321,
+                  0.05858132781405527,
+                  0.046732943143285445,
+                  0.08991793624897718
+                ],
+                "psus": 30,
+                "rows": 1653
+              },
+              "hierarchical": {
+                "coverage90": 0.8945391099446925,
+                "log_loss": {
+                  "estimate": 2.1920532559632933,
+                  "high95": 2.3818108667109907,
+                  "low95": 2.024942126020321
+                },
+                "mae": 1.16093466732932,
+                "participant_roster_sha256": "f519c14e3cbdd2d329481c48e1c41df81790ec106ffa787399520ca97adeda77",
+                "predictive_pit_weighted_deciles": [
+                  0.043842923025235576,
+                  0.08461080478137885,
+                  0.16326533102139212,
+                  0.19200448147654367,
+                  0.1286885502623209,
+                  0.11360166648471044,
+                  0.0722969847309125,
+                  0.05979603398077294,
+                  0.05114414567283936,
+                  0.09074907856389444
+                ],
+                "psus": 30,
+                "rows": 1653
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.004908308879894611,
+                "high95": -0.003069510452913599,
+                "low95": -0.0069495033137765075
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.urxuma-log.age1-sex1.direct",
+            "age-20-plus.urxuma-log.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.7361255197381344,
+            "16": 1.7348254418428513,
+            "4": 1.7357917883085756,
+            "64": 1.731427696099438
+          }
+        }
+      },
+      "categories": [],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 2937
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 5910
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 2751
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 2632
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "urine_albumin_log_ug_ml",
+      "endpoint": "age-20-plus:urxuma-log",
+      "fhir_branch": "Quantity",
+      "label": "Log urine albumin",
+      "models": [
+        "age-20-plus.urxuma-log.pooled",
+        "age-20-plus.urxuma-log.age1-sex1.direct",
+        "age-20-plus.urxuma-log.age1-sex1.borrowed"
+      ],
+      "population": "age-20-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Logged positive urine albumin concentration (ug/mL)",
+      "scores": {
+        "L": {
+          "coverage90": 0.8759352971543118,
+          "log_loss": {
+            "estimate": 2.5905186569021397,
+            "high95": 2.7940565493007337,
+            "low95": 2.3842674525858976
+          },
+          "mae": 1.2093335034337866,
+          "participant_roster_sha256": "5f20ba01a95679d5b6ac4d68a4cacf5313444dc3df5b816d1c0466a4df14bd9d",
+          "predictive_pit_weighted_deciles": [
+            0.0781463175523443,
+            0.04425843603108169,
+            0.13395029583475465,
+            0.15501517088723268,
+            0.17108476204112866,
+            0.13018996117349338,
+            0.09806755685171929,
+            0.0682715691672548,
+            0.053542829114923945,
+            0.06747310134606618
+          ],
+          "psus": 30,
+          "rows": 5910
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URXUMA"
+      ],
+      "status": "evaluated",
+      "study_role": "urine_albumin",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "ln(ug/mL)",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-20-plus:urxuma-log"
+    },
+    "age-40-59:acr-elevated": {
+      "age_scope_years": [
+        40,
+        59
+      ],
+      "bands": {
+        "age0-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.3072943179390179,
+                  "high95": 0.36558422804384366,
+                  "low95": 0.2588506493287136
+                },
+                "multicategory_brier": 0.1647845472292461,
+                "observed_weighted_category_frequencies": [
+                  0.9113464465145011,
+                  0.08865355348549851
+                ],
+                "participant_roster_sha256": "4561e26d1161647a413f5915174e6da033f8224e614e0a8189684330fa4084b3",
+                "predicted_category_probabilities": [
+                  0.8713692946058091,
+                  0.12863070539419086
+                ],
+                "psus": 30,
+                "rows": 444
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.3064774967035876,
+                  "high95": 0.3654087733137238,
+                  "low95": 0.25750080022645117
+                },
+                "multicategory_brier": 0.1644211593787222,
+                "observed_weighted_category_frequencies": [
+                  0.9113464465145011,
+                  0.08865355348549851
+                ],
+                "participant_roster_sha256": "4561e26d1161647a413f5915174e6da033f8224e614e0a8189684330fa4084b3",
+                "predicted_category_probabilities": [
+                  0.8737103102958523,
+                  0.12628968970414772
+                ],
+                "psus": 30,
+                "rows": 444
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0008168212354303732,
+                "high95": -0.0001754547301199161,
+                "low95": -0.00134984910226245
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.acr-elevated.age0-sex2.direct",
+            "age-40-59.acr-elevated.age0-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.33663507403787823,
+            "16": 0.3364841885779765,
+            "4": 0.33659515542226426,
+            "64": 0.3361410904628328
+          }
+        },
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.3826995113284889,
+                  "high95": 0.4258423782769448,
+                  "low95": 0.34639986887217705
+                },
+                "multicategory_brier": 0.220297397088197,
+                "observed_weighted_category_frequencies": [
+                  0.8785778447740272,
+                  0.12142215522597329
+                ],
+                "participant_roster_sha256": "5f8d30b59500c88a574a867b80e08f0a11d0f0acc27100d06f14741078839a53",
+                "predicted_category_probabilities": [
+                  0.819672131147541,
+                  0.18032786885245902
+                ],
+                "psus": 30,
+                "rows": 411
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.37717784358632556,
+                  "high95": 0.423399415455009,
+                  "low95": 0.33828783345773406
+                },
+                "multicategory_brier": 0.21713912257005274,
+                "observed_weighted_category_frequencies": [
+                  0.8785778447740272,
+                  0.12142215522597329
+                ],
+                "participant_roster_sha256": "5f8d30b59500c88a574a867b80e08f0a11d0f0acc27100d06f14741078839a53",
+                "predicted_category_probabilities": [
+                  0.835095137420719,
+                  0.1649048625792812
+                ],
+                "psus": 30,
+                "rows": 411
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.005521667742163311,
+                "high95": -0.0024429628219359294,
+                "low95": -0.008112035414442942
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.acr-elevated.age1-sex1.direct",
+            "age-40-59.acr-elevated.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.3486530275795493,
+            "16": 0.3461841053483745,
+            "4": 0.34799696637247796,
+            "64": 0.34070177913382427
+          }
+        }
+      },
+      "categories": [
+        "Below 30 mg/g",
+        "30 mg/g or higher"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 984
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1700
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 900
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 884
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "acr_elevated",
+      "endpoint": "age-40-59:acr-elevated",
+      "fhir_branch": "CodeableConcept",
+      "label": "Albumin/creatinine ratio at or above 30 mg/g",
+      "models": [
+        "age-40-59.acr-elevated.pooled",
+        "age-40-59.acr-elevated.age0-sex2.direct",
+        "age-40-59.acr-elevated.age0-sex2.borrowed",
+        "age-40-59.acr-elevated.age1-sex1.direct",
+        "age-40-59.acr-elevated.age1-sex1.borrowed"
+      ],
+      "population": "age-40-59",
+      "predicate": "source-scoped-observation",
+      "scope": "Urine albumin/creatinine ratio at or above 30 mg/g",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.3255370508265054,
+            "high95": 0.3558681984373116,
+            "low95": 0.30051391982428366
+          },
+          "multicategory_brier": 0.17813403395995947,
+          "observed_weighted_category_frequencies": [
+            0.9031615839067233,
+            0.09683841609327853
+          ],
+          "participant_roster_sha256": "c180622788de19460742c4809e1dedc3a92e311f8ba40148c83d34dc15a6cde3",
+          "predicted_category_probabilities": [
+            0.8630831643002028,
+            0.13691683569979715
+          ],
+          "psus": 30,
+          "rows": 1700
+        }
+      },
+      "source_codes": [
+        0,
+        1
+      ],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URDACT"
+      ],
+      "status": "evaluated",
+      "study_role": "albuminuria_ratio",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "category",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-40-59:acr-elevated"
+    },
+    "age-40-59:acr-stage": {
+      "age_scope_years": [
+        40,
+        59
+      ],
+      "bands": {
+        "age0-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.3522001319564134,
+                  "high95": 0.42260359300153044,
+                  "low95": 0.2872738014211128
+                },
+                "multicategory_brier": 0.16667485302487725,
+                "observed_weighted_category_frequencies": [
+                  0.9113464465145011,
+                  0.07341000660187834,
+                  0.015243546883620198
+                ],
+                "participant_roster_sha256": "4561e26d1161647a413f5915174e6da033f8224e614e0a8189684330fa4084b3",
+                "predicted_category_probabilities": [
+                  0.8677685950413223,
+                  0.09504132231404959,
+                  0.0371900826446281
+                ],
+                "psus": 30,
+                "rows": 444
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.3504295789472567,
+                  "high95": 0.4215494149481668,
+                  "low95": 0.28458070366131866
+                },
+                "multicategory_brier": 0.16632198760042174,
+                "observed_weighted_category_frequencies": [
+                  0.9113464465145011,
+                  0.07341000660187834,
+                  0.015243546883620198
+                ],
+                "participant_roster_sha256": "4561e26d1161647a413f5915174e6da033f8224e614e0a8189684330fa4084b3",
+                "predicted_category_probabilities": [
+                  0.8705844018936998,
+                  0.09509708086558183,
+                  0.03431851724071838
+                ],
+                "psus": 30,
+                "rows": 444
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0017705530091567878,
+                "high95": -0.0006509949438931111,
+                "low95": -0.002808426248017002
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.acr-stage.age0-sex2.direct",
+            "age-40-59.acr-stage.age0-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.3744297888872866,
+            "16": 0.37361502334139346,
+            "4": 0.37421593687928123,
+            "64": 0.3716915305957886
+          }
+        },
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.4462604751101747,
+                  "high95": 0.5095706726421174,
+                  "low95": 0.39662805006919394
+                },
+                "multicategory_brier": 0.22451986557682707,
+                "observed_weighted_category_frequencies": [
+                  0.8785778447740272,
+                  0.09613042614604683,
+                  0.025291729079926478
+                ],
+                "participant_roster_sha256": "5f8d30b59500c88a574a867b80e08f0a11d0f0acc27100d06f14741078839a53",
+                "predicted_category_probabilities": [
+                  0.8163265306122449,
+                  0.14285714285714288,
+                  0.04081632653061225
+                ],
+                "psus": 30,
+                "rows": 411
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.44031771946462483,
+                  "high95": 0.5065610319029753,
+                  "low95": 0.3879875495439744
+                },
+                "multicategory_brier": 0.2217285117875585,
+                "observed_weighted_category_frequencies": [
+                  0.8785778447740272,
+                  0.09613042614604683,
+                  0.025291729079926478
+                ],
+                "participant_roster_sha256": "5f8d30b59500c88a574a867b80e08f0a11d0f0acc27100d06f14741078839a53",
+                "predicted_category_probabilities": [
+                  0.8321238509917757,
+                  0.1310045514112193,
+                  0.03687159759700518
+                ],
+                "psus": 30,
+                "rows": 411
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.005942755645549824,
+                "high95": -0.002861799801573724,
+                "low95": -0.0085891278570413
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.acr-stage.age1-sex1.direct",
+            "age-40-59.acr-stage.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.39497090895462583,
+            "16": 0.3923495405432524,
+            "4": 0.39427491284051724,
+            "64": 0.38650448503668977
+          }
+        },
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.4324566627479232,
+                  "high95": 0.4853506886419389,
+                  "low95": 0.3805326589680199
+                },
+                "multicategory_brier": 0.23451821031539852,
+                "observed_weighted_category_frequencies": [
+                  0.8663953495163457,
+                  0.12287607567655368,
+                  0.010728574807100417
+                ],
+                "participant_roster_sha256": "389c047406f14ca31f0d11d14c73ecfb6d426734db40953987de40e65b34007f",
+                "predicted_category_probabilities": [
+                  0.8506944444444444,
+                  0.13194444444444445,
+                  0.017361111111111112
+                ],
+                "psus": 30,
+                "rows": 506
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.43235213476463824,
+                  "high95": 0.4861359687792473,
+                  "low95": 0.3793216685386854
+                },
+                "multicategory_brier": 0.23430138866514438,
+                "observed_weighted_category_frequencies": [
+                  0.8663953495163457,
+                  0.12287607567655368,
+                  0.010728574807100417
+                ],
+                "participant_roster_sha256": "389c047406f14ca31f0d11d14c73ecfb6d426734db40953987de40e65b34007f",
+                "predicted_category_probabilities": [
+                  0.8565965995309698,
+                  0.12533625327631395,
+                  0.018067147192716234
+                ],
+                "psus": 30,
+                "rows": 506
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.00010452798328493825,
+                "high95": 0.0015411552019441554,
+                "low95": -0.0017035385547661591
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.acr-stage.age1-sex2.direct",
+            "age-40-59.acr-stage.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.5218719824862751,
+            "16": 0.521690023241274,
+            "4": 0.5218212618118354,
+            "64": 0.5213946469094447
+          }
+        }
+      },
+      "categories": [
+        "A1: below 30 mg/g",
+        "A2: 30 to 299 mg/g",
+        "A3: 300 mg/g or higher"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 984
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1700
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 900
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 884
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "acr_stage",
+      "endpoint": "age-40-59:acr-stage",
+      "fhir_branch": "CodeableConcept",
+      "label": "Albuminuria stage (ACR)",
+      "models": [
+        "age-40-59.acr-stage.pooled",
+        "age-40-59.acr-stage.age0-sex2.direct",
+        "age-40-59.acr-stage.age0-sex2.borrowed",
+        "age-40-59.acr-stage.age1-sex1.direct",
+        "age-40-59.acr-stage.age1-sex1.borrowed",
+        "age-40-59.acr-stage.age1-sex2.direct",
+        "age-40-59.acr-stage.age1-sex2.borrowed"
+      ],
+      "population": "age-40-59",
+      "predicate": "source-scoped-observation",
+      "scope": "Three-level albuminuria stage from urine albumin/creatinine ratio",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.36752823701195925,
+            "high95": 0.4021061934875572,
+            "low95": 0.33934174183753063
+          },
+          "multicategory_brier": 0.17994427407090005,
+          "observed_weighted_category_frequencies": [
+            0.9031615839067233,
+            0.08231960590089414,
+            0.014518810192384362
+          ],
+          "participant_roster_sha256": "c180622788de19460742c4809e1dedc3a92e311f8ba40148c83d34dc15a6cde3",
+          "predicted_category_probabilities": [
+            0.8622087132725431,
+            0.110435663627153,
+            0.02735562310030395
+          ],
+          "psus": 30,
+          "rows": 1700
+        }
+      },
+      "source_codes": [
+        0,
+        1,
+        2
+      ],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URDACT"
+      ],
+      "status": "evaluated",
+      "study_role": "albuminuria_ratio",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "category",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-40-59:acr-stage"
+    },
+    "age-40-59:urdact-log": {
+      "age_scope_years": [
+        40,
+        59
+      ],
+      "bands": {
+        "age0-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.8533149686769533,
+                "log_loss": {
+                  "estimate": 2.4827876230066686,
+                  "high95": 2.82661377328545,
+                  "low95": 2.0511107016445056
+                },
+                "mae": 1.1976283335954556,
+                "participant_roster_sha256": "4561e26d1161647a413f5915174e6da033f8224e614e0a8189684330fa4084b3",
+                "predictive_pit_weighted_deciles": [
+                  0.10452525941178362,
+                  0.023978188511837837,
+                  0.1791526201054894,
+                  0.2606828116972233,
+                  0.1592075959499862,
+                  0.0817206434418163,
+                  0.0539821857005097,
+                  0.04809714169585432,
+                  0.02810696541229186,
+                  0.060546588073206654
+                ],
+                "psus": 30,
+                "rows": 444
+              },
+              "hierarchical": {
+                "coverage90": 0.8497813989493276,
+                "log_loss": {
+                  "estimate": 2.4667432859681093,
+                  "high95": 2.80645408922943,
+                  "low95": 2.038294986294216
+                },
+                "mae": 1.1781436631019395,
+                "participant_roster_sha256": "4561e26d1161647a413f5915174e6da033f8224e614e0a8189684330fa4084b3",
+                "predictive_pit_weighted_deciles": [
+                  0.10452525941178362,
+                  0.016275356811554238,
+                  0.15772658724609903,
+                  0.265068252447869,
+                  0.1610860240129532,
+                  0.08935054057905303,
+                  0.06148569673791111,
+                  0.055828729267277465,
+                  0.019900641345625157,
+                  0.06875291213987336
+                ],
+                "psus": 30,
+                "rows": 444
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.01604433703856033,
+                "high95": -0.00985616747658281,
+                "low95": -0.02033147317262585
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.urdact-log.age0-sex2.direct",
+            "age-40-59.urdact-log.age0-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.4445348818733257,
+            "16": 1.444047524140347,
+            "4": 1.4443961720347687,
+            "64": 1.4433414040857164
+          }
+        },
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.8754617864880985,
+                "log_loss": {
+                  "estimate": 2.2008529136339816,
+                  "high95": 2.542580412242617,
+                  "low95": 1.8939074168567118
+                },
+                "mae": 1.1475990007846906,
+                "participant_roster_sha256": "5f8d30b59500c88a574a867b80e08f0a11d0f0acc27100d06f14741078839a53",
+                "predictive_pit_weighted_deciles": [
+                  0.0670612681799257,
+                  0.04028812392867902,
+                  0.21780938931798105,
+                  0.23962887127852894,
+                  0.13879963361540054,
+                  0.07958092476917461,
+                  0.05726994940846737,
+                  0.040700095968916446,
+                  0.03155802282985971,
+                  0.08730372070306625
+                ],
+                "psus": 30,
+                "rows": 411
+              },
+              "hierarchical": {
+                "coverage90": 0.8685308283423941,
+                "log_loss": {
+                  "estimate": 2.1943059457249263,
+                  "high95": 2.533712513402635,
+                  "low95": 1.8890259546422112
+                },
+                "mae": 1.1347628337027964,
+                "participant_roster_sha256": "5f8d30b59500c88a574a867b80e08f0a11d0f0acc27100d06f14741078839a53",
+                "predictive_pit_weighted_deciles": [
+                  0.0670612681799257,
+                  0.032901246661385976,
+                  0.2072404245941921,
+                  0.228650182593186,
+                  0.14281027373818264,
+                  0.09341514549132862,
+                  0.06576559296987622,
+                  0.04256387739133047,
+                  0.028097505727851513,
+                  0.09149448265274039
+                ],
+                "psus": 30,
+                "rows": 411
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.00654696790905513,
+                "high95": -0.003955531513099228,
+                "low95": -0.009485393589639266
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.urdact-log.age1-sex1.direct",
+            "age-40-59.urdact-log.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.547994092019125,
+            "16": 1.5463624789251105,
+            "4": 1.547561023589089,
+            "64": 1.5427094449517504
+          }
+        }
+      },
+      "categories": [],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 984
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1700
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 900
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 884
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "acr_log_mg_g",
+      "endpoint": "age-40-59:urdact-log",
+      "fhir_branch": "Quantity",
+      "label": "Log albumin/creatinine ratio",
+      "models": [
+        "age-40-59.urdact-log.pooled",
+        "age-40-59.urdact-log.age0-sex2.direct",
+        "age-40-59.urdact-log.age0-sex2.borrowed",
+        "age-40-59.urdact-log.age1-sex1.direct",
+        "age-40-59.urdact-log.age1-sex1.borrowed"
+      ],
+      "population": "age-40-59",
+      "predicate": "source-scoped-observation",
+      "scope": "Logged positive urine albumin/creatinine ratio (mg/g)",
+      "scores": {
+        "L": {
+          "coverage90": 0.8564244612408167,
+          "log_loss": {
+            "estimate": 2.40373078737618,
+            "high95": 2.5289611934773815,
+            "low95": 2.2714410998617893
+          },
+          "mae": 1.128995553332506,
+          "participant_roster_sha256": "c180622788de19460742c4809e1dedc3a92e311f8ba40148c83d34dc15a6cde3",
+          "predictive_pit_weighted_deciles": [
+            0.08850113640423506,
+            0.0466445385221379,
+            0.18424877383851115,
+            0.19091326616452306,
+            0.149146053412445,
+            0.10585892115392656,
+            0.0690277691288886,
+            0.059235709249384254,
+            0.03161069742084099,
+            0.07481313470510596
+          ],
+          "psus": 30,
+          "rows": 1700
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URDACT"
+      ],
+      "status": "evaluated",
+      "study_role": "albuminuria_ratio",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "ln(mg/g)",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-40-59:urdact-log"
+    },
+    "age-40-59:urducrlc": {
+      "age_scope_years": [
+        40,
+        59
+      ],
+      "categories": [
+        "At or above detection limit",
+        "Below lower detection limit"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 984
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1700
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 900
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 884
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "creatinine_detection_flag",
+      "endpoint": "age-40-59:urducrlc",
+      "fhir_branch": "CodeableConcept",
+      "label": "Urine creatinine detection state",
+      "population": "age-40-59",
+      "predicate": "source-scoped-observation",
+      "scope": "Recorded urine creatinine detection comment code",
+      "source_codes": [
+        0,
+        1
+      ],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URDUCRLC"
+      ],
+      "status": "insufficient_training_or_tuning_support",
+      "study_role": "assay_detection_flag",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "category",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-40-59:urducrlc"
+    },
+    "age-40-59:urdumalc": {
+      "age_scope_years": [
+        40,
+        59
+      ],
+      "categories": [
+        "At or above detection limit",
+        "Below lower detection limit"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 984
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1700
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 900
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 884
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "albumin_detection_flag",
+      "endpoint": "age-40-59:urdumalc",
+      "fhir_branch": "CodeableConcept",
+      "label": "Urine albumin detection state",
+      "population": "age-40-59",
+      "predicate": "source-scoped-observation",
+      "scope": "Recorded urine albumin detection comment code",
+      "source_codes": [
+        0,
+        1
+      ],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URDUMALC"
+      ],
+      "status": "insufficient_training_or_tuning_support",
+      "study_role": "assay_detection_flag",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "category",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-40-59:urdumalc"
+    },
+    "age-40-59:urxucr-log": {
+      "age_scope_years": [
+        40,
+        59
+      ],
+      "bands": {},
+      "categories": [],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 984
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1700
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 900
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 884
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "urine_creatinine_log_mg_dl",
+      "endpoint": "age-40-59:urxucr-log",
+      "fhir_branch": "Quantity",
+      "label": "Log urine creatinine",
+      "models": [
+        "age-40-59.urxucr-log.pooled"
+      ],
+      "population": "age-40-59",
+      "predicate": "source-scoped-observation",
+      "scope": "Logged positive urine creatinine concentration (mg/dL)",
+      "scores": {
+        "L": {
+          "coverage90": 0.8817336072850845,
+          "log_loss": {
+            "estimate": 1.2425675759759234,
+            "high95": 1.2924719135073857,
+            "low95": 1.1886276815509569
+          },
+          "mae": 0.6733884107755964,
+          "participant_roster_sha256": "c180622788de19460742c4809e1dedc3a92e311f8ba40148c83d34dc15a6cde3",
+          "predictive_pit_weighted_deciles": [
+            0.1561862556180009,
+            0.0729789158132571,
+            0.06933078886510212,
+            0.06241452616539658,
+            0.07474835609531287,
+            0.08344861408187766,
+            0.11034331449670455,
+            0.1360486920179932,
+            0.1418471580940499,
+            0.09265337875230603
+          ],
+          "psus": 30,
+          "rows": 1700
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URXUCR"
+      ],
+      "status": "evaluated",
+      "study_role": "urine_creatinine",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "ln(mg/dL)",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-40-59:urxucr-log"
+    },
+    "age-40-59:urxuma-log": {
+      "age_scope_years": [
+        40,
+        59
+      ],
+      "bands": {
+        "age0-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.9071698433586572,
+                "log_loss": {
+                  "estimate": 2.420023807225095,
+                  "high95": 2.799687387044869,
+                  "low95": 2.074718824118813
+                },
+                "mae": 1.0162130683811277,
+                "participant_roster_sha256": "261abd7df58cbf90e91a7ea117939e8928e543bb3db2c27f40d4225dd7f16998",
+                "predictive_pit_weighted_deciles": [
+                  0.07026148469915236,
+                  0.015475745251789973,
+                  0.10544688707791933,
+                  0.11891109595471053,
+                  0.21873983406438727,
+                  0.18112291578976245,
+                  0.11168852957197384,
+                  0.07375675074864856,
+                  0.05340879233511655,
+                  0.051187964506538945
+                ],
+                "psus": 30,
+                "rows": 339
+              },
+              "hierarchical": {
+                "coverage90": 0.9071698433586572,
+                "log_loss": {
+                  "estimate": 2.4199106907656813,
+                  "high95": 2.7994567722636274,
+                  "low95": 2.0747128443336904
+                },
+                "mae": 1.0160449696590668,
+                "participant_roster_sha256": "261abd7df58cbf90e91a7ea117939e8928e543bb3db2c27f40d4225dd7f16998",
+                "predictive_pit_weighted_deciles": [
+                  0.07026148469915236,
+                  0.015475745251789973,
+                  0.10544688707791933,
+                  0.11891109595471053,
+                  0.20864679795624233,
+                  0.19121595189790738,
+                  0.11168852957197384,
+                  0.07375675074864856,
+                  0.05340879233511655,
+                  0.051187964506538945
+                ],
+                "psus": 30,
+                "rows": 339
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.00011311645941303049,
+                "high95": 0.00029880527253898966,
+                "low95": -0.0005614746678272831
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.urxuma-log.age0-sex1.direct",
+            "age-40-59.urxuma-log.age0-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.597902831523409,
+            "16": 1.597731471567613,
+            "4": 1.5978575794701388,
+            "64": 1.5973378891324599
+          }
+        },
+        "age0-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.8569506548930067,
+                "log_loss": {
+                  "estimate": 2.7613223053363782,
+                  "high95": 3.10149294565582,
+                  "low95": 2.357624370692006
+                },
+                "mae": 1.4098532745177352,
+                "participant_roster_sha256": "4561e26d1161647a413f5915174e6da033f8224e614e0a8189684330fa4084b3",
+                "predictive_pit_weighted_deciles": [
+                  0.1045252594117836,
+                  0.010829609454668977,
+                  0.17797663152171264,
+                  0.16126338070591717,
+                  0.16842546946529757,
+                  0.1356643561468455,
+                  0.08393464819783118,
+                  0.057251760784808134,
+                  0.05129186333656055,
+                  0.04883702097457413
+                ],
+                "psus": 30,
+                "rows": 444
+              },
+              "hierarchical": {
+                "coverage90": 0.8569506548930067,
+                "log_loss": {
+                  "estimate": 2.750443516744341,
+                  "high95": 3.0866832348116606,
+                  "low95": 2.351892772378939
+                },
+                "mae": 1.4006288061755905,
+                "participant_roster_sha256": "4561e26d1161647a413f5915174e6da033f8224e614e0a8189684330fa4084b3",
+                "predictive_pit_weighted_deciles": [
+                  0.1045252594117836,
+                  0.0,
+                  0.1781787611665709,
+                  0.15566200123970997,
+                  0.17722807466950055,
+                  0.12974952255306121,
+                  0.09137294500689554,
+                  0.06127528273158741,
+                  0.05317113224631611,
+                  0.04883702097457413
+                ],
+                "psus": 30,
+                "rows": 444
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.010878788592037144,
+                "high95": -0.006212493164868677,
+                "low95": -0.014922709237741623
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.urxuma-log.age0-sex2.direct",
+            "age-40-59.urxuma-log.age0-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.6656187285664548,
+            "16": 1.664839119527139,
+            "4": 1.665408305712152,
+            "64": 1.6632371882488544
+          }
+        },
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.8780188774995572,
+                "log_loss": {
+                  "estimate": 2.3849288799970028,
+                  "high95": 2.748254636011372,
+                  "low95": 2.086831405940409
+                },
+                "mae": 1.231650508971325,
+                "participant_roster_sha256": "5f8d30b59500c88a574a867b80e08f0a11d0f0acc27100d06f14741078839a53",
+                "predictive_pit_weighted_deciles": [
+                  0.06706126817992572,
+                  0.041211448187822415,
+                  0.17702685444943617,
+                  0.1598968348779157,
+                  0.16838106269663913,
+                  0.14611633622790918,
+                  0.06472691751117983,
+                  0.07139092733617769,
+                  0.029450630249210446,
+                  0.07473772028378263
+                ],
+                "psus": 30,
+                "rows": 411
+              },
+              "hierarchical": {
+                "coverage90": 0.8780188774995572,
+                "log_loss": {
+                  "estimate": 2.371718351285554,
+                  "high95": 2.729184477877464,
+                  "low95": 2.079163728182881
+                },
+                "mae": 1.215635498344841,
+                "participant_roster_sha256": "5f8d30b59500c88a574a867b80e08f0a11d0f0acc27100d06f14741078839a53",
+                "predictive_pit_weighted_deciles": [
+                  0.06706126817992572,
+                  0.01577608648691904,
+                  0.14972419461146214,
+                  0.18828967590132875,
+                  0.17788513173613538,
+                  0.1405412268323955,
+                  0.08028589657245351,
+                  0.06944111177756164,
+                  0.0362576876180346,
+                  0.07473772028378263
+                ],
+                "psus": 30,
+                "rows": 411
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.013210528711448642,
+                "high95": -0.005355190346219021,
+                "low95": -0.021280580735827524
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.urxuma-log.age1-sex1.direct",
+            "age-40-59.urxuma-log.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.6095670543313667,
+            "16": 1.606700912385251,
+            "4": 1.6087922816810796,
+            "64": 1.6008647113404044
+          }
+        }
+      },
+      "categories": [],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 984
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1700
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 900
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 884
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "urine_albumin_log_ug_ml",
+      "endpoint": "age-40-59:urxuma-log",
+      "fhir_branch": "Quantity",
+      "label": "Log urine albumin",
+      "models": [
+        "age-40-59.urxuma-log.pooled",
+        "age-40-59.urxuma-log.age0-sex1.direct",
+        "age-40-59.urxuma-log.age0-sex1.borrowed",
+        "age-40-59.urxuma-log.age0-sex2.direct",
+        "age-40-59.urxuma-log.age0-sex2.borrowed",
+        "age-40-59.urxuma-log.age1-sex1.direct",
+        "age-40-59.urxuma-log.age1-sex1.borrowed"
+      ],
+      "population": "age-40-59",
+      "predicate": "source-scoped-observation",
+      "scope": "Logged positive urine albumin concentration (ug/mL)",
+      "scores": {
+        "L": {
+          "coverage90": 0.8677602720230153,
+          "log_loss": {
+            "estimate": 2.655572542643999,
+            "high95": 2.7891175319873676,
+            "low95": 2.5054170645399685
+          },
+          "mae": 1.2664292604527723,
+          "participant_roster_sha256": "c180622788de19460742c4809e1dedc3a92e311f8ba40148c83d34dc15a6cde3",
+          "predictive_pit_weighted_deciles": [
+            0.08850113640423506,
+            0.014427764734477627,
+            0.13888297697157698,
+            0.15306188479669733,
+            0.1864857887892892,
+            0.12996936977148324,
+            0.10335164568912521,
+            0.06903920488674622,
+            0.056546913989552985,
+            0.059733313966816706
+          ],
+          "psus": 30,
+          "rows": 1700
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URXUMA"
+      ],
+      "status": "evaluated",
+      "study_role": "urine_albumin",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "ln(ug/mL)",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-40-59:urxuma-log"
+    },
+    "age-60-plus:acr-elevated": {
+      "age_scope_years": [
+        60,
+        80
+      ],
+      "bands": {
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.5588130582732507,
+                  "high95": 0.6188638818918825,
+                  "low95": 0.5093229838930037
+                },
+                "multicategory_brier": 0.37176368876368177,
+                "observed_weighted_category_frequencies": [
+                  0.7533860467316851,
+                  0.24661395326831498
+                ],
+                "participant_roster_sha256": "460bb4f105334bddbb48e4c2b67b730380cc1ddeac297ff48521212c63cae21e",
+                "predicted_category_probabilities": [
+                  0.7440944881889764,
+                  0.2559055118110236
+                ],
+                "psus": 30,
+                "rows": 597
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.5585873502676538,
+                  "high95": 0.6211070117756121,
+                  "low95": 0.5070626165203432
+                },
+                "multicategory_brier": 0.3715931261305926,
+                "observed_weighted_category_frequencies": [
+                  0.7533860467316851,
+                  0.24661395326831498
+                ],
+                "participant_roster_sha256": "460bb4f105334bddbb48e4c2b67b730380cc1ddeac297ff48521212c63cae21e",
+                "predicted_category_probabilities": [
+                  0.7523605012144317,
+                  0.24763949878556837
+                ],
+                "psus": 30,
+                "rows": 597
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0002257080055967922,
+                "high95": 0.002243129883729735,
+                "low95": -0.002260367372660543
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.acr-elevated.age1-sex1.direct",
+            "age-60-plus.acr-elevated.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.5322310537910632,
+            "16": 0.5318082135519135,
+            "4": 0.5321176721805017,
+            "64": 0.5309124938329829
+          }
+        },
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.4889300426619411,
+                  "high95": 0.553688280536323,
+                  "low95": 0.4369841601481664
+                },
+                "multicategory_brier": 0.308311001222929,
+                "observed_weighted_category_frequencies": [
+                  0.8161036159855458,
+                  0.18389638401445532
+                ],
+                "participant_roster_sha256": "b8060c82160a8d4935fe39886de561d9ffa190ad08a8a4cc51aef174cb771b7c",
+                "predicted_category_probabilities": [
+                  0.7522522522522522,
+                  0.24774774774774774
+                ],
+                "psus": 30,
+                "rows": 644
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.487271812112866,
+                  "high95": 0.5536061623912011,
+                  "low95": 0.4340616495252099
+                },
+                "multicategory_brier": 0.3070831629018242,
+                "observed_weighted_category_frequencies": [
+                  0.8161036159855458,
+                  0.18389638401445532
+                ],
+                "participant_roster_sha256": "b8060c82160a8d4935fe39886de561d9ffa190ad08a8a4cc51aef174cb771b7c",
+                "predicted_category_probabilities": [
+                  0.7572556976702055,
+                  0.24274430232979455
+                ],
+                "psus": 30,
+                "rows": 644
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.001658230549075061,
+                "high95": -8.211814512195314e-05,
+                "low95": -0.002922510622956438
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.acr-elevated.age1-sex2.direct",
+            "age-60-plus.acr-elevated.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.4947133515042969,
+            "16": 0.4942454742933612,
+            "4": 0.4945891794222416,
+            "64": 0.4931958774844529
+          }
+        }
+      },
+      "categories": [
+        "Below 30 mg/g",
+        "30 mg/g or higher"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 1030
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 2686
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 1037
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 953
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "acr_elevated",
+      "endpoint": "age-60-plus:acr-elevated",
+      "fhir_branch": "CodeableConcept",
+      "label": "Albumin/creatinine ratio at or above 30 mg/g",
+      "models": [
+        "age-60-plus.acr-elevated.pooled",
+        "age-60-plus.acr-elevated.age1-sex1.direct",
+        "age-60-plus.acr-elevated.age1-sex1.borrowed",
+        "age-60-plus.acr-elevated.age1-sex2.direct",
+        "age-60-plus.acr-elevated.age1-sex2.borrowed"
+      ],
+      "population": "age-60-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Urine albumin/creatinine ratio at or above 30 mg/g",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.4660634437627319,
+            "high95": 0.49007946102971955,
+            "low95": 0.44421273750152396
+          },
+          "multicategory_brier": 0.2898104162374822,
+          "observed_weighted_category_frequencies": [
+            0.8263560617757671,
+            0.17364393822423072
+          ],
+          "participant_roster_sha256": "07b0c858485652dbd17c5d18f03ceb6ade7c771719d485d8aa038ef8dc61dd10",
+          "predicted_category_probabilities": [
+            0.7887596899224806,
+            0.21124031007751937
+          ],
+          "psus": 30,
+          "rows": 2686
+        }
+      },
+      "source_codes": [
+        0,
+        1
+      ],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URDACT"
+      ],
+      "status": "evaluated",
+      "study_role": "albuminuria_ratio",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "category",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-60-plus:acr-elevated"
+    },
+    "age-60-plus:acr-stage": {
+      "age_scope_years": [
+        60,
+        80
+      ],
+      "bands": {
+        "age0-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.3803184270800102,
+                  "high95": 0.4240662032782978,
+                  "low95": 0.33448663827937897
+                },
+                "multicategory_brier": 0.1907704703768296,
+                "observed_weighted_category_frequencies": [
+                  0.8981405601391205,
+                  0.08922114537467303,
+                  0.012638294486207312
+                ],
+                "participant_roster_sha256": "781d7422be4f19b79bf7d3d7741ae4aead5a8bccf692516e4ac8fb01f2f62b5c",
+                "predicted_category_probabilities": [
+                  0.8426966292134832,
+                  0.13857677902621723,
+                  0.018726591760299626
+                ],
+                "psus": 30,
+                "rows": 800
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.38247906456352215,
+                  "high95": 0.4253329400215712,
+                  "low95": 0.33758999026258285
+                },
+                "multicategory_brier": 0.1916995638667124,
+                "observed_weighted_category_frequencies": [
+                  0.8981405601391205,
+                  0.08922114537467303,
+                  0.012638294486207312
+                ],
+                "participant_roster_sha256": "781d7422be4f19b79bf7d3d7741ae4aead5a8bccf692516e4ac8fb01f2f62b5c",
+                "predicted_category_probabilities": [
+                  0.8376710731646071,
+                  0.1417194310415957,
+                  0.020609495793797426
+                ],
+                "psus": 30,
+                "rows": 800
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.002160637483512052,
+                "high95": 0.003111027054929703,
+                "low95": 0.0012007343684565276
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.acr-stage.age0-sex2.direct",
+            "age-60-plus.acr-stage.age0-sex2.borrowed"
+          ],
+          "selected_prior_mass": 16,
+          "tuning_losses": {
+            "0": 0.4642559100799472,
+            "16": 0.46403317007824324,
+            "4": 0.4641565656325632,
+            "64": 0.4650100989321341
+          }
+        },
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.6485143876131674,
+                  "high95": 0.7297914069145296,
+                  "low95": 0.5787302621977178
+                },
+                "multicategory_brier": 0.38411510219725964,
+                "observed_weighted_category_frequencies": [
+                  0.7533860467316851,
+                  0.21891845620859288,
+                  0.027695497059722053
+                ],
+                "participant_roster_sha256": "460bb4f105334bddbb48e4c2b67b730380cc1ddeac297ff48521212c63cae21e",
+                "predicted_category_probabilities": [
+                  0.7411764705882353,
+                  0.21568627450980393,
+                  0.043137254901960784
+                ],
+                "psus": 30,
+                "rows": 597
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.6488631417299557,
+                  "high95": 0.7312927521102719,
+                  "low95": 0.5772989978504036
+                },
+                "multicategory_brier": 0.38412632543883846,
+                "observed_weighted_category_frequencies": [
+                  0.7533860467316851,
+                  0.21891845620859288,
+                  0.027695497059722053
+                ],
+                "participant_roster_sha256": "460bb4f105334bddbb48e4c2b67b730380cc1ddeac297ff48521212c63cae21e",
+                "predicted_category_probabilities": [
+                  0.7498008223335214,
+                  0.2067484195902745,
+                  0.04345075807620397
+                ],
+                "psus": 30,
+                "rows": 597
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.00034875411678840615,
+                "high95": 0.00284718234149449,
+                "low95": -0.0020645908365630765
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.acr-stage.age1-sex1.direct",
+            "age-60-plus.acr-stage.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.6728070352015453,
+            "16": 0.6719752254604561,
+            "4": 0.6725862226342056,
+            "64": 0.6701188274965225
+          }
+        },
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.5610344500248263,
+                  "high95": 0.6446838691120839,
+                  "low95": 0.4822570390040848
+                },
+                "multicategory_brier": 0.31500697347971346,
+                "observed_weighted_category_frequencies": [
+                  0.8161036159855458,
+                  0.16048080036334483,
+                  0.02341558365111055
+                ],
+                "participant_roster_sha256": "b8060c82160a8d4935fe39886de561d9ffa190ad08a8a4cc51aef174cb771b7c",
+                "predicted_category_probabilities": [
+                  0.7488789237668161,
+                  0.21076233183856502,
+                  0.04035874439461883
+                ],
+                "psus": 30,
+                "rows": 644
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.5595982953547548,
+                  "high95": 0.6435924884690584,
+                  "low95": 0.4795500978730861
+                },
+                "multicategory_brier": 0.31369849541826744,
+                "observed_weighted_category_frequencies": [
+                  0.8161036159855458,
+                  0.16048080036334483,
+                  0.02341558365111055
+                ],
+                "participant_roster_sha256": "b8060c82160a8d4935fe39886de561d9ffa190ad08a8a4cc51aef174cb771b7c",
+                "predicted_category_probabilities": [
+                  0.7543937147004071,
+                  0.20386205155712617,
+                  0.041744233742466795
+                ],
+                "psus": 30,
+                "rows": 644
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0014361546700716306,
+                "high95": 0.0002070109561479089,
+                "low95": -0.0028745375935408436
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.acr-stage.age1-sex2.direct",
+            "age-60-plus.acr-stage.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.5715482902365394,
+            "16": 0.5711064009370835,
+            "4": 0.5714297884763168,
+            "64": 0.5701650030142765
+          }
+        }
+      },
+      "categories": [
+        "A1: below 30 mg/g",
+        "A2: 30 to 299 mg/g",
+        "A3: 300 mg/g or higher"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 1030
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 2686
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 1037
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 953
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "acr_stage",
+      "endpoint": "age-60-plus:acr-stage",
+      "fhir_branch": "CodeableConcept",
+      "label": "Albuminuria stage (ACR)",
+      "models": [
+        "age-60-plus.acr-stage.pooled",
+        "age-60-plus.acr-stage.age0-sex2.direct",
+        "age-60-plus.acr-stage.age0-sex2.borrowed",
+        "age-60-plus.acr-stage.age1-sex1.direct",
+        "age-60-plus.acr-stage.age1-sex1.borrowed",
+        "age-60-plus.acr-stage.age1-sex2.direct",
+        "age-60-plus.acr-stage.age1-sex2.borrowed"
+      ],
+      "population": "age-60-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Three-level albuminuria stage from urine albumin/creatinine ratio",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.5337244422839503,
+            "high95": 0.57598481289071,
+            "low95": 0.4949291936389372
+          },
+          "multicategory_brier": 0.2962785019801419,
+          "observed_weighted_category_frequencies": [
+            0.8263560617757671,
+            0.1509530647435851,
+            0.022690873480645607
+          ],
+          "participant_roster_sha256": "07b0c858485652dbd17c5d18f03ceb6ade7c771719d485d8aa038ef8dc61dd10",
+          "predicted_category_probabilities": [
+            0.7879961277831559,
+            0.18102613746369797,
+            0.030977734753146177
+          ],
+          "psus": 30,
+          "rows": 2686
+        }
+      },
+      "source_codes": [
+        0,
+        1,
+        2
+      ],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URDACT"
+      ],
+      "status": "evaluated",
+      "study_role": "albuminuria_ratio",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "category",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-60-plus:acr-stage"
+    },
+    "age-60-plus:urdact-log": {
+      "age_scope_years": [
+        60,
+        80
+      ],
+      "bands": {
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.9314804872657928,
+                "log_loss": {
+                  "estimate": 1.7464749180239432,
+                  "high95": 1.8806644036783606,
+                  "low95": 1.6349452440545515
+                },
+                "mae": 1.0055425204079924,
+                "participant_roster_sha256": "460bb4f105334bddbb48e4c2b67b730380cc1ddeac297ff48521212c63cae21e",
+                "predictive_pit_weighted_deciles": [
+                  0.02424315184889839,
+                  0.10445146527188093,
+                  0.23768299355096897,
+                  0.16649229340987082,
+                  0.10155340669227887,
+                  0.08131681997630409,
+                  0.06524111642987761,
+                  0.07313715542314517,
+                  0.06036820479614871,
+                  0.08551339260062622
+                ],
+                "psus": 30,
+                "rows": 597
+              },
+              "hierarchical": {
+                "coverage90": 0.9276698998830577,
+                "log_loss": {
+                  "estimate": 1.7446393582440176,
+                  "high95": 1.8797528666748695,
+                  "low95": 1.6331744100587506
+                },
+                "mae": 0.9985142982317572,
+                "participant_roster_sha256": "460bb4f105334bddbb48e4c2b67b730380cc1ddeac297ff48521212c63cae21e",
+                "predictive_pit_weighted_deciles": [
+                  0.02424315184889839,
+                  0.09714242915443522,
+                  0.223006367383209,
+                  0.17398898358837345,
+                  0.10539356226654631,
+                  0.08469990560483523,
+                  0.07125848461544228,
+                  0.06544922005354295,
+                  0.06493670602302055,
+                  0.08988118946169638
+                ],
+                "psus": 30,
+                "rows": 597
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0018355597799255973,
+                "high95": 0.00021673666599224747,
+                "low95": -0.0038289204203494098
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.urdact-log.age1-sex1.direct",
+            "age-60-plus.urdact-log.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.7696233904409373,
+            "16": 1.7691950710936168,
+            "4": 1.769507970896706,
+            "64": 1.768309927054339
+          }
+        },
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.9202467956291394,
+                "log_loss": {
+                  "estimate": 1.759671782020881,
+                  "high95": 1.9362774712445694,
+                  "low95": 1.5919111647256379
+                },
+                "mae": 0.858040974294964,
+                "participant_roster_sha256": "b8060c82160a8d4935fe39886de561d9ffa190ad08a8a4cc51aef174cb771b7c",
+                "predictive_pit_weighted_deciles": [
+                  0.03517934633938695,
+                  0.08697698135045447,
+                  0.18969835045886152,
+                  0.20129726784464308,
+                  0.13787709747949026,
+                  0.10778901956146078,
+                  0.06497679937658155,
+                  0.05320952793131375,
+                  0.052721962367509305,
+                  0.07027364729029893
+                ],
+                "psus": 30,
+                "rows": 644
+              },
+              "hierarchical": {
+                "coverage90": 0.9193228739817948,
+                "log_loss": {
+                  "estimate": 1.7557276044141776,
+                  "high95": 1.9339091431635629,
+                  "low95": 1.5866225237488556
+                },
+                "mae": 0.8495667963790272,
+                "participant_roster_sha256": "b8060c82160a8d4935fe39886de561d9ffa190ad08a8a4cc51aef174cb771b7c",
+                "predictive_pit_weighted_deciles": [
+                  0.03301279367349912,
+                  0.07940756838712089,
+                  0.18192118924495082,
+                  0.2049967579447378,
+                  0.13966455574677028,
+                  0.11758635582685677,
+                  0.06139940675802715,
+                  0.055040932719138735,
+                  0.056696792408600094,
+                  0.07027364729029893
+                ],
+                "psus": 30,
+                "rows": 644
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.003944177606703135,
+                "high95": -0.000864928693143924,
+                "low95": -0.006537016855532931
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.urdact-log.age1-sex2.direct",
+            "age-60-plus.urdact-log.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.549745962974991,
+            "16": 1.5483651677451649,
+            "4": 1.5493766715184694,
+            "64": 1.545379441910785
+          }
+        }
+      },
+      "categories": [],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 1030
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 2686
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 1037
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 953
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "acr_log_mg_g",
+      "endpoint": "age-60-plus:urdact-log",
+      "fhir_branch": "Quantity",
+      "label": "Log albumin/creatinine ratio",
+      "models": [
+        "age-60-plus.urdact-log.pooled",
+        "age-60-plus.urdact-log.age1-sex1.direct",
+        "age-60-plus.urdact-log.age1-sex1.borrowed",
+        "age-60-plus.urdact-log.age1-sex2.direct",
+        "age-60-plus.urdact-log.age1-sex2.borrowed"
+      ],
+      "population": "age-60-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Logged positive urine albumin/creatinine ratio (mg/g)",
+      "scores": {
+        "L": {
+          "coverage90": 0.9054682084227181,
+          "log_loss": {
+            "estimate": 1.9720015429277973,
+            "high95": 2.102895338568699,
+            "low95": 1.8636070922907138
+          },
+          "mae": 1.002732238060778,
+          "participant_roster_sha256": "07b0c858485652dbd17c5d18f03ceb6ade7c771719d485d8aa038ef8dc61dd10",
+          "predictive_pit_weighted_deciles": [
+            0.047009814115769884,
+            0.08560033792437909,
+            0.20042388791638388,
+            0.1714639741719481,
+            0.13955067543007207,
+            0.09545490971579675,
+            0.07375875486161185,
+            0.055933351992793194,
+            0.05358616291211905,
+            0.07721813095912189
+          ],
+          "psus": 30,
+          "rows": 2686
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URDACT"
+      ],
+      "status": "evaluated",
+      "study_role": "albuminuria_ratio",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "ln(mg/g)",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-60-plus:urdact-log"
+    },
+    "age-60-plus:urducrlc": {
+      "age_scope_years": [
+        60,
+        80
+      ],
+      "categories": [
+        "At or above detection limit",
+        "Below lower detection limit"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 1030
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 2686
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 1037
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 953
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "creatinine_detection_flag",
+      "endpoint": "age-60-plus:urducrlc",
+      "fhir_branch": "CodeableConcept",
+      "label": "Urine creatinine detection state",
+      "population": "age-60-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Recorded urine creatinine detection comment code",
+      "source_codes": [
+        0,
+        1
+      ],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URDUCRLC"
+      ],
+      "status": "insufficient_training_or_tuning_support",
+      "study_role": "assay_detection_flag",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "category",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-60-plus:urducrlc"
+    },
+    "age-60-plus:urdumalc": {
+      "age_scope_years": [
+        60,
+        80
+      ],
+      "categories": [
+        "At or above detection limit",
+        "Below lower detection limit"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 1031
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 2686
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 1037
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 953
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "albumin_detection_flag",
+      "endpoint": "age-60-plus:urdumalc",
+      "fhir_branch": "CodeableConcept",
+      "label": "Urine albumin detection state",
+      "population": "age-60-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Recorded urine albumin detection comment code",
+      "source_codes": [
+        0,
+        1
+      ],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URDUMALC"
+      ],
+      "status": "insufficient_training_or_tuning_support",
+      "study_role": "assay_detection_flag",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "category",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-60-plus:urdumalc"
+    },
+    "age-60-plus:urxucr-log": {
+      "age_scope_years": [
+        60,
+        80
+      ],
+      "bands": {
+        "age0-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.866786125890408,
+                "log_loss": {
+                  "estimate": 1.0161495004196137,
+                  "high95": 1.092033890669664,
+                  "low95": 0.9488306882851222
+                },
+                "mae": 0.5094622077282436,
+                "participant_roster_sha256": "993de65401402ce5094296204bb3db2edb375674e3c1a06ddf00f300beb034e9",
+                "predictive_pit_weighted_deciles": [
+                  0.14666514532556552,
+                  0.08934605046911451,
+                  0.0627184063496005,
+                  0.07651867972416199,
+                  0.07768679799976518,
+                  0.1304541926933913,
+                  0.11799390638230568,
+                  0.13911440132155595,
+                  0.10073547045855012,
+                  0.058766949275988446
+                ],
+                "psus": 30,
+                "rows": 645
+              },
+              "hierarchical": {
+                "coverage90": 0.8751542824141687,
+                "log_loss": {
+                  "estimate": 1.009870420047753,
+                  "high95": 1.0829609409685887,
+                  "low95": 0.9454744760191015
+                },
+                "mae": 0.517116914496087,
+                "participant_roster_sha256": "993de65401402ce5094296204bb3db2edb375674e3c1a06ddf00f300beb034e9",
+                "predictive_pit_weighted_deciles": [
+                  0.14167250676550103,
+                  0.07003981016832227,
+                  0.06753316909244549,
+                  0.06724044440405162,
+                  0.07091100748791734,
+                  0.1141483306587917,
+                  0.12912424618544813,
+                  0.13523998736202486,
+                  0.126721557104939,
+                  0.07736894077055778
+                ],
+                "psus": 30,
+                "rows": 645
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.006279080371861031,
+                "high95": 0.0015546051532292606,
+                "low95": -0.014120114863445624
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.urxucr-log.age0-sex1.direct",
+            "age-60-plus.urxucr-log.age0-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.9543134245090488,
+            "16": 0.9511585694264333,
+            "4": 0.9534133063657684,
+            "64": 0.9469198098459789
+          }
+        },
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.8960681102158166,
+                "log_loss": {
+                  "estimate": 0.9383661019561286,
+                  "high95": 1.0106797603644972,
+                  "low95": 0.869268271332648
+                },
+                "mae": 0.4874044454643417,
+                "participant_roster_sha256": "460bb4f105334bddbb48e4c2b67b730380cc1ddeac297ff48521212c63cae21e",
+                "predictive_pit_weighted_deciles": [
+                  0.10539855212172305,
+                  0.07673897739082164,
+                  0.07218588152851686,
+                  0.0688216596286934,
+                  0.0778591485398603,
+                  0.12156044643822779,
+                  0.12028206890813327,
+                  0.1255380413870469,
+                  0.14341600984221675,
+                  0.0881992142147593
+                ],
+                "psus": 30,
+                "rows": 597
+              },
+              "hierarchical": {
+                "coverage90": 0.8958169776843133,
+                "log_loss": {
+                  "estimate": 0.945274860666993,
+                  "high95": 1.01283732767489,
+                  "low95": 0.8816722768094906
+                },
+                "mae": 0.49633973814912785,
+                "participant_roster_sha256": "460bb4f105334bddbb48e4c2b67b730380cc1ddeac297ff48521212c63cae21e",
+                "predictive_pit_weighted_deciles": [
+                  0.09983969398075247,
+                  0.0653490093044062,
+                  0.07994474331515128,
+                  0.06340487460504789,
+                  0.06424596370615021,
+                  0.12361424276877615,
+                  0.12154402782776225,
+                  0.12677204840100603,
+                  0.15209446490907727,
+                  0.10319093118186953
+                ],
+                "psus": 30,
+                "rows": 597
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.0069087587108643345,
+                "high95": 0.015219324784452041,
+                "low95": -0.0025756264771210793
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.urxucr-log.age1-sex1.direct",
+            "age-60-plus.urxucr-log.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.8574247560603921,
+            "16": 0.8551040720410608,
+            "4": 0.8567782505684792,
+            "64": 0.8511972485435747
+          }
+        }
+      },
+      "categories": [],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 1030
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 2686
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 1037
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 953
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "urine_creatinine_log_mg_dl",
+      "endpoint": "age-60-plus:urxucr-log",
+      "fhir_branch": "Quantity",
+      "label": "Log urine creatinine",
+      "models": [
+        "age-60-plus.urxucr-log.pooled",
+        "age-60-plus.urxucr-log.age0-sex1.direct",
+        "age-60-plus.urxucr-log.age0-sex1.borrowed",
+        "age-60-plus.urxucr-log.age1-sex1.direct",
+        "age-60-plus.urxucr-log.age1-sex1.borrowed"
+      ],
+      "population": "age-60-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Logged positive urine creatinine concentration (mg/dL)",
+      "scores": {
+        "L": {
+          "coverage90": 0.8826167776763406,
+          "log_loss": {
+            "estimate": 1.1051370510464176,
+            "high95": 1.1593237771425022,
+            "low95": 1.0524843302800986
+          },
+          "mae": 0.5771483256054253,
+          "participant_roster_sha256": "07b0c858485652dbd17c5d18f03ceb6ade7c771719d485d8aa038ef8dc61dd10",
+          "predictive_pit_weighted_deciles": [
+            0.13146497546603775,
+            0.07462426865260186,
+            0.069577640531574,
+            0.07677129580755256,
+            0.0806826459756906,
+            0.10322496023774214,
+            0.12155768076556252,
+            0.13085345890387506,
+            0.13700989796229238,
+            0.07423317569707012
+          ],
+          "psus": 30,
+          "rows": 2686
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URXUCR"
+      ],
+      "status": "evaluated",
+      "study_role": "urine_creatinine",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "ln(mg/dL)",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-60-plus:urxucr-log"
+    },
+    "age-60-plus:urxuma-log": {
+      "age_scope_years": [
+        60,
+        80
+      ],
+      "bands": {
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "coverage90": 0.9416293900276395,
+                "log_loss": {
+                  "estimate": 1.8160715299303432,
+                  "high95": 1.9865151913645622,
+                  "low95": 1.6785842696133058
+                },
+                "mae": 1.0233525096565232,
+                "participant_roster_sha256": "460bb4f105334bddbb48e4c2b67b730380cc1ddeac297ff48521212c63cae21e",
+                "predictive_pit_weighted_deciles": [
+                  0.021236699466824674,
+                  0.12077489650718082,
+                  0.17821174152256797,
+                  0.16358216655798075,
+                  0.11306059502842822,
+                  0.10344580327645356,
+                  0.061495889587716956,
+                  0.07798235908887832,
+                  0.0644025686272551,
+                  0.09580728033671328
+                ],
+                "psus": 30,
+                "rows": 597
+              },
+              "hierarchical": {
+                "coverage90": 0.9363424939408918,
+                "log_loss": {
+                  "estimate": 1.8135462723583549,
+                  "high95": 1.9862451405066441,
+                  "low95": 1.6769630914381253
+                },
+                "mae": 1.0116753932795537,
+                "participant_roster_sha256": "460bb4f105334bddbb48e4c2b67b730380cc1ddeac297ff48521212c63cae21e",
+                "predictive_pit_weighted_deciles": [
+                  0.013929693155155569,
+                  0.11190798043679763,
+                  0.1628664250854328,
+                  0.17785456619103787,
+                  0.10667727682210495,
+                  0.11569671503613083,
+                  0.06431549000550288,
+                  0.08048502052101969,
+                  0.05772811924399954,
+                  0.10853871350281788
+                ],
+                "psus": 30,
+                "rows": 597
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.00252525757198829,
+                "high95": 0.0014395434053403003,
+                "low95": -0.0067730940237243145
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.urxuma-log.age1-sex1.direct",
+            "age-60-plus.urxuma-log.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.8459216985014704,
+            "16": 1.8440555431725032,
+            "4": 1.845412336951155,
+            "64": 1.8404730290605096
+          }
+        }
+      },
+      "categories": [],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 1031
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 2686
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 1037
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 953
+        }
+      },
+      "component": "ALB_CR",
+      "derived": "urine_albumin_log_ug_ml",
+      "endpoint": "age-60-plus:urxuma-log",
+      "fhir_branch": "Quantity",
+      "label": "Log urine albumin",
+      "models": [
+        "age-60-plus.urxuma-log.pooled",
+        "age-60-plus.urxuma-log.age1-sex1.direct",
+        "age-60-plus.urxuma-log.age1-sex1.borrowed"
+      ],
+      "population": "age-60-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Logged positive urine albumin concentration (ug/mL)",
+      "scores": {
+        "L": {
+          "coverage90": 0.9059664288553103,
+          "log_loss": {
+            "estimate": 2.154935407350135,
+            "high95": 2.3158377487489847,
+            "low95": 2.0103380558206903
+          },
+          "mae": 1.092274351545532,
+          "participant_roster_sha256": "07b0c858485652dbd17c5d18f03ceb6ade7c771719d485d8aa038ef8dc61dd10",
+          "predictive_pit_weighted_deciles": [
+            0.04309719008000529,
+            0.08646149375818957,
+            0.14712797054214363,
+            0.1821726388524654,
+            0.1489264561328595,
+            0.12416320602379946,
+            0.08049358253432627,
+            0.05104475249560376,
+            0.05711895970609182,
+            0.07939374987451223
+          ],
+          "psus": 30,
+          "rows": 2686
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "URXUMA"
+      ],
+      "status": "evaluated",
+      "study_role": "urine_albumin",
+      "study_title": "NHANES Urine Albumin, Creatinine and Albuminuria",
+      "unit": "ln(ug/mL)",
+      "variable_id": "study:nhanes:kidney-albuminuria:age-60-plus:urxuma-log"
+    }
+  },
+  "native": {
+    "calls": 192,
+    "maximum_oracle_error": 8.881784197001252e-16,
+    "models": 96,
+    "models_sha256": "3fc04ac90e3ad4a3ef6510e97234164d29f6f34d91235fb0cf57fefa05103864",
+    "programs": 1
+  },
+  "qualification": {
+    "direct_variables": 20,
+    "evaluated_by_population": {
+      "age-20-39": 5,
+      "age-20-plus": 5,
+      "age-40-59": 5,
+      "age-60-plus": 5
+    },
+    "evaluated_by_study_role": {
+      "albuminuria_ratio": 12,
+      "urine_albumin": 4,
+      "urine_creatinine": 4
+    },
+    "heldout_endpoint_rows": 59100,
+    "hierarchical_heldout_endpoint_rows": 29926,
+    "hierarchical_variables": 19,
+    "source_columns_inventoried": 8,
+    "source_outcome_channels_inventoried": 28,
+    "variables_evaluated": 20
+  },
+  "schema": "gnn-life-nhanes-kidney-albuminuria/v1",
+  "source_audit": {
+    "development_psu_disjoint": true,
+    "exact_uniform_predictions": [],
+    "heldout_score_mutations_detected": 20,
+    "independent_validation_wave": "L",
+    "mutated_heldout_values_fit_invariant": 82740,
+    "published_component_design": {
+      "L": {
+        "codebook_fields": 8,
+        "design_psus": 30,
+        "positive_weight_age_eligible": 6064,
+        "source_rows": 8493,
+        "survey_weight": "WTMEC2YR"
+      },
+      "P": {
+        "codebook_fields": 8,
+        "design_psus": 49,
+        "positive_weight_age_eligible": 8544,
+        "source_rows": 13027,
+        "survey_weight": "WTMECPRP"
+      }
+    }
+  },
+  "sources": [
+    {
+      "name": "ALB_CR_P.htm",
+      "sha256": "451c660669c2399fae6abef28f6d03132a07a2171443f856d472769996891a0a",
+      "size": 30827,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_ALB_CR.htm"
+    },
+    {
+      "name": "ALB_CR_P.xpt",
+      "sha256": "c493f6b74cc0608bb7083b92e074fc3070b9e614fd5e1e34d0ce943e0f6116bf",
+      "size": 835600,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_ALB_CR.xpt"
+    },
+    {
+      "name": "DEMO_P.htm",
+      "sha256": "6ac8f9b394615b8b53e1de3bc089c51bd8f1004c01efb746e303476c1f918b86",
+      "size": 89096,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_DEMO.htm"
+    },
+    {
+      "name": "DEMO_P.xpt",
+      "sha256": "2e46c6c26bf77cd8989f64011ace12cbf42c0f3e03414eb59acc5328c8f87913",
+      "size": 3614720,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_DEMO.xpt"
+    },
+    {
+      "name": "ALB_CR_L.htm",
+      "sha256": "c5a76e06b0b68d1aec9c8e481fe94a15409d64d3606126141d2c7bba784d65b9",
+      "size": 31194,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/ALB_CR_L.htm"
+    },
+    {
+      "name": "ALB_CR_L.xpt",
+      "sha256": "6f34b5fec046488bea4d4fd1af3b0ce79be47c69bfb5ad251f4206ec9146815f",
+      "size": 545440,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/ALB_CR_L.xpt"
+    },
+    {
+      "name": "DEMO_L.htm",
+      "sha256": "d85d99207a3f03345f1f16223537005bc85b9ea3a67e84c8f0543aaf89d43975",
+      "size": 88008,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.htm"
+    },
+    {
+      "name": "DEMO_L.xpt",
+      "sha256": "ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23",
+      "size": 2582160,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.xpt"
+    }
+  ]
+}

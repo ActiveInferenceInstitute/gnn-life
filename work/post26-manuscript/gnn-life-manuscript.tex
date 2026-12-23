@@ -1,0 +1,844 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=red,citecolor=red,urlcolor=red,filecolor=red,menucolor=red,pdfborder={0 0 0}]{hyperref}
+\hypersetup{pdftitle={GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes},pdfauthor={Daniel Ari Friedman},pdfsubject={Reversible record graphs, state-space matrices, exact Bayesian exchange and verified native RxInfer replay},pdfkeywords={Generalized Notation Notation, GNN, state-space matrices, FHIR, openEHR, OMOP, Phenopackets, HPO, OBO, conjugate Bayesian inference, RxInfer, reproducible research}}
+
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
+
+\definecolor{navy}{HTML}{1F3A5F}
+\definecolor{teal}{HTML}{2A8A73}
+\definecolor{amber}{HTML}{C7832B}
+\definecolor{ink}{HTML}{1C2E2B}
+
+\captionsetup{font=small,labelfont={bf,color=navy},labelsep=period}
+\setlist[itemize]{leftmargin=1.4em,itemsep=2pt,topsep=3pt}
+\setlist[enumerate]{leftmargin=1.6em,itemsep=2pt,topsep=3pt}
+
+\numberwithin{equation}{section}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[section]
+\newtheorem{assumption}[definition]{Assumption}
+\newtheorem{protocol}[definition]{Protocol}
+\theoremstyle{plain}
+\newtheorem{proposition}[definition]{Proposition}
+\newtheorem{lemma}[definition]{Lemma}
+\newtheorem{corollary}[definition]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[definition]{Remark}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize GNN Life: Generalized Notation Notation for records and phenotypes}
+\fancyhead[R]{\footnotesize Release 2026.12.17.post29}
+\fancyfoot[C]{\footnotesize \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\KL}{\operatorname{KL}}
+\newcommand{\I}{\operatorname{I}}
+\newcommand{\dd}{\,\mathrm{d}}
+
+\setlength{\emergencystretch}{3em}
+\begin{document}
+
+% ================================================================== COVER PAGE
+\begin{titlepage}
+\thispagestyle{empty}
+\centering
+\includegraphics[width=\textwidth,height=0.94\textheight,keepaspectratio]{figures/cover.pdf}
+\end{titlepage}
+\setcounter{page}{2}
+
+% ================================================================== PAGE 2: TITLE + ABSTRACT + GRAPHICAL ABSTRACT
+\thispagestyle{empty}
+\begin{center}
+{\large\bfseries GNN Life: Generalized Notation Notation\\ Models for Healthcare Records and Phenotypes\par}
+\vspace{0.15em}
+{\normalsize Reversible record graphs, state-space matrices,\\ exact Bayesian exchange and native RxInfer verification\par}
+\vspace{0.15em}
+{\small Daniel Ari Friedman $\cdot$ Active Inference Institute $\cdot$ ORCID 0000-0001-6232-9096 $\cdot$ \texttt{daniel@activeinference.institute} $\cdot$ 23 December 2026 $\cdot$ Release 2026.12.17.post29\par}
+\end{center}
+
+\vspace{-0.2em}
+\begin{abstract}\small
+Generalized Notation Notation (GNN) is a machine-parsable Markdown language for probabilistic state-space models. We report a GNN architecture for healthcare-record standards and phenotype ontologies across nine cumulative releases (Post21--Post29) on participant-disjoint NHANES waves. The registry holds \textbf{8{,}137} held-out outcome contexts across \textbf{141{,}189} variables, \textbf{2{,}229} strict GNN programs and \textbf{35{,}718} native Julia/RxInfer models replayed with identical receipts. Post21--Post26 establish trace-metal, fitness, smoking, weight, spirometry, medical-condition, kidney and sleep calibration. Post27--Post29 add six independent studies: measured body measures (40/40 contexts; 112{,}460 rows), urinary leakage (29/32; 63{,}492), oscillometric blood pressure (40/40; 116{,}840), depressive symptoms (47/48; 127{,}727), serum lipids (60/60; 122{,}090) and alcohol use (36/36; 65{,}628). Bidirectional benchmarks link measured lipids, cotinine and adiposity with reported cholesterol, smoking and obesity on 5{,}465--5{,}647 held-out adults. Exact FHIR qualification remains 924 of 933 targets (R4 4.0.1 / R5 5.0.0), plus four official 5.4.1 successors and twelve molar LDL diagnostic pairs; nine targets are upstream-blocked. Field-compiler replay covers 28{,}239 fields (158{,}614 cases; max error $2.0\times10^{-12}$); MIMIC-IV and temporal replays add a conformant \texttt{Bundle|4.0.1} timeline, 42 encounter queries and 492 temporal queries. Definitions, state-space matrix semantics, proofs, vector figures, hyperlinked sources and digests make the release inspectable.
+\end{abstract}
+
+\noindent\textbf{Keywords:} GNN notation; FHIR R4/R5; LOINC/UCUM; openEHR; OMOP; Phenopackets v2; HPO; OBO; conjugate inference; factor graphs; RxInfer.jl; reproducible research.
+
+\vspace{0.3em}
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.70\textwidth]{figures/fig_graphical_abstract.pdf}
+\caption{Graphical abstract. GNN Life links healthcare-record and phenotype standards to reversible field graphs, GNN state-space matrices, exact Bayesian exchange and native Julia/RxInfer replay (bottom row: Post27--28 numeric calibration, cumulative growth and headline counts).}
+\label{fig:graphical-abstract}
+\end{figure}
+\clearpage
+
+% ================================================================== PAGE 3: EHR FORMAT OVERVIEW + INTRODUCTION
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.84\textwidth]{figures/fig_ehr_overview.pdf}
+\caption{Overview of the healthcare-record (EHR) format pipeline. (A) FHIR R4/R5 JSON resources and catalogs expose typed elements through JSON pointers. (B) Occurrences compile to reversible GNN field graphs carrying lexical token bytes, parent links, RFC~6901 pointers and a source digest. (C) Base R4/R5 typed projection checks \texttt{Quantity} and \texttt{CodeableConcept} branches, with official HL7 validator admission tracked separately from deterministic base binding; secondary openEHR/OMOP adapters and the cohort evidence layer preserve their own bounded scope.}
+\label{fig:ehr-overview}
+\end{figure}
+
+\section{Introduction: Scope, Contributions and Evidence Model}\label{sec:intro}
+
+Healthcare records are organised around FHIR resources, profiles, value sets, LOINC codes and UCUM units \citep{hl7fhirr4,hl7fhirr5,loinc,ucum}, with openEHR and OMOP providing complementary clinical data models \citep{openehr,omop}. Phenotypes are organised around OBO ontologies, logical definitions and Phenopackets \citep{smith2007obo,robinson2010hpo,dpo,hao,pato,upheno,phenopackets}. A model representing only one side cannot answer cross-boundary questions: whether a measured laboratory value or body measurement informs a reported phenotype, or whether a report improves prediction of a measured record state.
+
+The GNN Life program addresses this gap with two independently installable domain projects, \texttt{gnn-domain-life-healthcare-record} and \texttt{gnn-domain-life-phenotype}, responding to the original request to scope standalone phenotype GNN models for insect and human systems alongside standalone GNN models for full electronic health records. Here GNN denotes \emph{Generalized Notation Notation}, a declarative Markdown model language \citep{gnnnotation}, not graph neural networks. The record package compiles FHIR R4/R5 catalogs into deterministic GNN field graphs with reversible indexing, reference auditing and bounded openEHR/OMOP adapters; the phenotype package provides human, fly, ant and bee trait models plus OBO, OBO Graphs JSON, OWL RDF/XML and Phenopackets v2 exchange.
+
+Contributions: (i) reversible GNN record encoding, typed base projection and receipt soundness; (ii) exact conjugate, donor-hierarchical and survey-weighted inference; (iii) factor-graph proofs for exchange, invariance and mutual-information equivalence; and (iv) a byte-verified Post21--Post29 evidence base with 8{,}137 held-out contexts, 2{,}229 strict programs, 35{,}718 native models and a 924-of-933 FHIR frontier. Claims are cross-checked against the release's hypertext evidence atlas.
+\clearpage
+
+% ================================================================== PAGE 4: STANDARDS LANDSCAPE + BACKGROUND
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.88\textwidth]{figures/fig_standards.pdf}
+\caption{Dual-domain standards and ontology landscape targeted by GNN Life. The healthcare-record stack (left) supplies FHIR R4/R5 catalogs, LOINC/UCUM semantics and bounded openEHR/OMOP adapters; the phenotype stack (right) pins HPO, DPO, HAO, PATO, uPheno and Phenopackets v2 with explicit relationship indexing; GNN notation and shared provenance receipts bridge the domains.}
+\label{fig:standards}
+\end{figure}
+
+\section{Related Scholarship and Standards Landscape}\label{sec:background}
+
+FHIR R4 and R5 define resource-oriented exchange with typed elements, cardinalities and terminology bindings \citep{hl7fhirr4,hl7fhirr5}. Profile conformance depends on canonical, version, snapshot and terminology context; structural readers verify base datatypes but cannot replace an official validator and package cache \citep{hl7validator,fhirprofiling}. LOINC and UCUM provide observation codes and units \citep{loinc,ucum}, while SNOMED CT and other terminologies supply broader clinical coding \citep{snomed}. FHIR also underpins large-scale EHR learning studies \citep{rajkomar2018scalable,topol2019high,esteva2019guide} and exchange resources such as MIMIC-IV on FHIR \citep{bennett2023mimicfhir,mimicfhir2025}; our contribution occupies representation, qualification and evidence exchange rather than a new deep predictive model. The record domain further indexes openEHR RM 1.1.0 typed JSON and projects a bounded OMOP CDM 5.4 \texttt{PERSON} table \citep{openehr,omop}.
+
+The OBO Foundry coordinates biomedical ontologies \citep{smith2007obo}. Our phenotype domain pins HPO \citep{robinson2010hpo}, DPO, HAO, PATO and uPheno \citep{dpo,hao,pato,upheno}. Imports preserve OBO, OBO Graphs JSON and OWL RDF/XML source bytes and explicit edges \citep{obographs,w3cowl2}; complete OWL entailment requires an external reasoner. GA4GH Phenopackets v2 supplies patient-level exchange objects \citep{phenopackets}, projected with findings, evidence, metadata and ontology resources against the v2 descriptor closure. The four standalone trait models (human, fly, ant, bee) are synthetic explicit-prior interfaces, not clinical or entomological predictors.
+
+Probabilistic graphical models, factor graphs and sum-product inference provide the formal substrate \citep{pearl1988probabilistic,koller2009pgm,kschischang2001factor}, while active inference motivates explicit generative assumptions and evidence traceability \citep{friston2010free,gnnresearch}. We use exact Normal--Normal and Dirichlet--Multinomial families \citep{diaconis1979conjugate,mosimann1962compound,gelman2013bda}, making moments analytically checkable and allowing RxInfer.jl to execute the same rendered GNN documents \citep{bezanson2017julia,rxinfer}. Because NHANES uses stratified multistage sampling \citep{nhanes,nhanesanalytic}, scores use design weights and uncertainty intervals resample PSUs within strata \citep{lumley2004survey,efron1993bootstrap}. Domain instruments add measurement semantics: PHQ-9 scoring \citep{kroenke2001phq9}, 2017 ACC/AHA blood pressure thresholds \citep{whelton2018acc}, three LDL equations \citep{friedewald1972ldl,martin2013ldl,sampson2020ldl}, and NHANES codebooks for body measures, blood pressure, kidney/urologic interview, depression, lipids and alcohol \citep{nhanesbmx,nhanesbpxo,nhaneskiq,nhanesdpq,nhaneslipids,nhanesalq}. Our verification discipline follows reproducible-science and FAIR principles: preserved archives, pinned sources, automated checks and explicit provenance \citep{peng2011reproducible,wilkinson2016fair,munafo2017manifesto,nosek2018preregistration}. Its self-contained hypertext evidence atlas is read as a source layer; Appendix~\ref{app:hypertext} lists key links.
+\clearpage
+
+% ================================================================== PAGE 5: STUDY DESIGN + DATA/DOMAIN ARCHITECTURE
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.88\textwidth]{figures/fig_study_design.pdf}
+\caption{Held-out NHANES design. The wave lattice (top) pairs development and participant-disjoint held-out cycles across studies; development primary sampling units (PSUs) are partitioned by hashed order into fit, prior-donor and tuning roles while held-out waves remain untouched (bottom left); support gates and leakage controls apply to every endpoint (bottom right).}
+\label{fig:study-design}
+\end{figure}
+
+\section{Domain Architecture and Study Design}\label{sec:architecture}
+
+\paragraph{Dual-domain packages.} The healthcare-record package bundles FHIR R4 (649 definitions; 12,927 elements) and R5 (295 definitions; 15,312 elements) catalogs compiled from official archives. It maps JSON occurrences to deterministic GNN token-byte graphs with parent edges, preserves numeric lexemes and JSON pointers, audits references offline, and exposes deterministic witnesses, profile-chain constraints and probabilistic field cases. The phenotype package imports ontology releases and Phenopackets v2, indexes explicit OBO/OBO Graphs/OWL edges, evaluates trait models and reconciles duplicate/conflicting evidence.
+
+\paragraph{Wave design and eligibility.} NHANES waves are paired development $\to$ independently held-out cycles: 2001--02 $\to$ 2003--04 for cardiovascular fitness; 2009--10 $\to$ 2011--12 for spirometry; 2013--14 $\to$ 2015--16 and 2015--16 $\to$ 2017--March 2020 for trace elements; and 2017--March 2020 $\to$ August 2021--August 2023 for assays, oral health, endocrine, thyroid, smoking, weight history, medical conditions, kidney albuminuria, sleep, body measures, urinary leakage, blood pressure, depressive symptoms, serum lipids and alcohol use. Development PSUs split disjointly into fit, donor and tuning roles by hashed ordering; held-out cycles contribute evaluation rows only. Eligibility follows published age, sex, weight, detection-limit, quality and complete-case rules. Survey weights enter scoring and PSU resampling, while conjugate sufficient statistics use observed fit rows under the declared unweighted conjugate model.
+
+\paragraph{Post26--Post29 target panels.} Post26 introduces the \texttt{ALB\_CR} kidney panel (8 fields; ages 20--80; MEC weights; KDIGO-style albuminuria stages) and the \texttt{SLQ} sleep interview (11 fields; ages 18--80; MEC weights; clock-time duration and circular midpoint). Post27 adds measured body measures (\texttt{BMX}, 22 fields; ages 20--80; complete-component filter; sex-specific waist thresholds) and urinary-leakage/kidney interview outcomes (\texttt{KIQ\_U}, 18 fields; ages 20--80; interview weights). Post28 adds oscillometric blood pressure (\texttt{BPXO}, 12 fields; three-reading means; 130/80 and 140/90 mmHg thresholds; ages 20--80) and depressive symptoms (\texttt{DPQ}, 11 fields; PHQ-9 items, total and 10-point threshold; ages 18--80). Post29 adds serum lipids (\texttt{TCHOL}/\texttt{HDL}/\texttt{TRIGLY}, 17 fields; MEC and fasting weights; three LDL equations) and alcohol use (\texttt{ALQ}, 11 fields; ages 18--80; interview weights).
+\clearpage
+
+% ================================================================== FORMAL FRAMEWORK
+\section{Formal Foundations of GNN Life}\label{sec:formal}
+
+Table~\ref{tab:notation} fixes notation. Section~\ref{sec:formal-record} formalises reversible record graphs and typed projection, Section~\ref{sec:formal-statespace} GNN state-space matrices, Section~\ref{sec:formal-inference} conjugate and hierarchical inference, Section~\ref{sec:formal-exchange} factor-graph exchange and invariance, Section~\ref{sec:formal-aggregation} evidence aggregation and measurement shift, and Section~\ref{sec:formal-qual} qualification profiles.
+
+\begin{table}[ht]
+\centering
+\caption{Notation used in the formal framework.}
+\label{tab:notation}
+\footnotesize
+\input{tables/tab_notation.tex}
+\end{table}
+
+\subsection{Reversible Record Graphs and Typed Projection}\label{sec:formal-record}
+
+\begin{definition}[Field graph]\label{def:field-graph}
+Let $J$ be a finite JSON document with root occurrence $r$. The occurrence set $V(J)$ contains every object, array, scalar and array element occurrence. For each $v\in V(J)$ let $b(v)\in\{0,\ldots,255\}^{m_v}$ be the ASCII bytes of its token (an opening delimiter, a scalar lexeme, or a closing delimiter depending on the declared node role), let $\pi(v)\in V(J)\cup\{\varnothing\}$ be its parent occurrence, and let $\kappa(v)$ be its object key or array index.
+\end{definition}
+
+The deterministic GNN record model encodes $V(J)$ as nodes with byte-vector states and parent edges:
+\begin{equation}\label{eq:graph-encoding}
+  x_v = b(v)\in\mathbb{Z}_{\geq0}^{m_v}, \qquad
+  e_{v\to\pi(v)} = 1 \quad\text{for all }v\neq r,
+\end{equation}
+and associates each node with an RFC~6901 pointer $\mathrm{ptr}(v)$ defined recursively by
+\begin{equation}\label{eq:pointer}
+  \mathrm{ptr}(r) = \text{``\,''}, \qquad
+  \mathrm{ptr}(v) = \mathrm{ptr}(\pi(v)) \;/\; \mathrm{esc}(\kappa(v)),
+\end{equation}
+where $\mathrm{esc}$ applies JSON Pointer escaping. The record digest is
+\begin{equation}\label{eq:digest}
+  h(J) = \operatorname{SHA256}\bigl(\mathrm{canonical}(\mathcal{R}(x,\pi))\bigr),
+\end{equation}
+with $\mathcal{R}$ the recursive token decoder and $\mathrm{canonical}$ the deterministic compact serialization.
+
+\begin{proposition}[Reversible record reconstruction]\label{prop:reversible}
+If \eqref{eq:graph-encoding} stores the exact lexical bytes of every JSON token and $\pi$ is the rooted ordered occurrence tree of $J$, then $\mathcal{R}$ reconstructs a JSON value equal to $J$ with identical numeric lexemes, and the digest check \eqref{eq:digest} succeeds. Deterministic reconstruction is independent of any statistical likelihood attached to fields.
+\end{proposition}
+\begin{proof}
+Induct on the height of the occurrence tree from leaves to root. A scalar leaf token is decoded by its declared JSON type; a container token opens an object or array whose ordered children are recovered by $\kappa$ and closed by its matching delimiter. Because tokens retain lexical bytes, numbers are not coerced to binary floating point. The root tree has no parent and unique pointer paths by \eqref{eq:pointer}, so the reconstructed serialization canonicalizes to the source document and the SHA-256 comparison passes.
+\end{proof}
+
+For a FHIR release $R\in\{R4,R5\}$ with base catalog $\mathcal{B}_R$, let $\Phi_R$ be the base binding map from an instance pointer to its catalog element and type. A typed projection of a held-out value $y$ is
+\begin{equation}\label{eq:typed}
+  \Phi_R\bigl(\mathrm{Observation}[\mathrm{value}[x]],\; y\bigr)
+  = \bigl(\mathrm{element},\,\mathrm{type},\,\mathrm{value},\,\mathrm{unit}\bigr),
+\end{equation}
+accepted when the element selects the matching choice branch (\texttt{Quantity} or \texttt{CodeableConcept}) and the reconstructed lexical value and unit agree exactly. This base projection is deliberately weaker than official profile admission.
+
+\begin{definition}[GNN model record and execution receipt]\label{def:gnn-record}
+A GNN model record is a tuple $M=(\mathrm{name},\mathrm{annotation},V_{\!M},P_{\!M},E_{\!M},F_{\!M},\mathrm{footer})$ specifying variable declarations, parameters, equations, factors and provenance metadata. Its rendering is a deterministic backend program $\mathcal{J}(M)$; a native execution receipt is the tuple
+\begin{equation}\label{eq:receipt}
+  \mathrm{Rec}(M)=\bigl(h(M),h(\mathcal{J}(M)),h(B),h(\mathrm{Manifest}),v_{\mathrm{Julia}},v_{\mathrm{RxInfer}},\mathbf{o}\bigr),
+\end{equation}
+where $B$ is the backend file, $\mathrm{Manifest}$ pins dependency versions and $\mathbf{o}$ is the native posterior/predictive output.
+\end{definition}
+
+\begin{proposition}[Receipt soundness]\label{prop:receipt}
+Let $\hat{\mathbf{o}}(M)$ be the independent analytical oracle for a conjugate record $M$. If a receipt satisfies
+\begin{equation}\label{eq:receipt-ok}
+\begin{aligned}
+  &\mathrm{Rec}(M)=\bigl(h(M),h(\mathcal{J}(M)),h(B),h(\mathrm{Manifest}),\text{expected versions},\mathbf{o}\bigr)\\
+  &\text{and}\qquad \|\mathbf{o}-\hat{\mathbf{o}}(M)\|_\infty\le 10^{-10},
+\end{aligned}
+\end{equation}
+and the stored program bytes match $\mathcal{J}(M)$, then the reported posterior and predictive moments are numerically certified for the exact declared model $M$ under the pinned backend and manifest.
+\end{proposition}
+\begin{proof}
+Hash equality binds the executed program bytes to the rendered bytes of $M$, the backend and the manifest; version equality rules out a different runtime; and the norm bound compares every returned scalar to the closed-form oracle. No other model or backend can satisfy the hashes simultaneously under collision resistance of SHA-256.
+\end{proof}
+
+\subsection{GNN State-Space Matrices and Record Semantics}\label{sec:formal-statespace}
+
+A GNN record expresses a probabilistic model through a section contract. Across the 2{,}249 GNN records inspected in the local release workspace, every record declares \texttt{GNNSection}, \texttt{GNNVersionAndFlags}, \texttt{ModelName}, \texttt{ModelAnnotation}, \texttt{StateSpaceBlock} and \texttt{Connections}; 2{,}248 also declare \texttt{InitialParameterization}, \texttt{Time} and \texttt{Footer}, 1{,}931 declare \texttt{Equations}, 1{,}915 carry structured \texttt{JointFactors}, and 316 carry \texttt{ProbabilisticFields} (Figure~\ref{fig:gnn-record-corpus}). When discrete latent dynamics are present, the state-space block is the semantic core.
+
+\begin{definition}[GNN state-space record]\label{def:statespace}
+A GNN state-space record over finite hidden states $\mathcal{S}=\{1,\ldots,S\}$, outcomes $\mathcal{O}=\{1,\ldots,O\}$ and optional controls $\mathcal{U}=\{1,\ldots,U\}$ is a tuple $\mathcal{M}=(\mathcal{S},\mathcal{O},\mathcal{U},A,B,C,D)$ with nonnegative observation matrix $A\in\R_{\ge0}^{O\times S}$, transition tensor $B\in\R_{\ge0}^{S\times S\times U}$ (or $S\times S$ when $\mathcal{U}=\varnothing$), initial-state prior $D\in\R_{\ge0}^{S}$ and finite preference vector $C\in\R^{O}$. In column-oriented GNN notation, columns index parent states:
+\begin{equation}\label{eq:statespace-normalization}
+  \sum_{o\in\mathcal{O}} A_{o,s}=1\ \ \forall s\in\mathcal{S},\qquad
+  \sum_{s'\in\mathcal{S}} B_{s',s,u}=1\ \ \forall(s,u),\qquad
+  \sum_{s\in\mathcal{S}} D_s=1,
+\end{equation}
+with $A,B,D\geq0$ and finite preference vector $C$ (its scale and sign convention is model-family specific).
+\end{definition}
+
+The declared matrices define the observation, transition and initial-state laws
+\begin{align}
+  P(o_t=o\mid s_t=s) &= A_{o,s}, \label{eq:statespace-A}\\
+  P(s_{t+1}=s'\mid s_t=s,u_t=u) &= B_{s',s,u}, \label{eq:statespace-B}\\
+  P(s_0=s) &= D_s. \label{eq:statespace-D}
+\end{align}
+They also specify exact prediction and filtering messages over the belief $q(s_t)$:
+\begin{align}
+  q^-(s_{t+1}\mid u_t) &= \sum_{s\in\mathcal{S}} B_{s_{t+1},s,u_t}\,q(s_t), \label{eq:statespace-predict}\\
+  q(s_t\mid o_t) &= \frac{A_{o_t,s_t}\,q^-(s_t)}{\sum_{s\in\mathcal{S}} A_{o_t,s}\,q^-(s)}. \label{eq:statespace-update}
+\end{align}
+The preference vector $C$ enters policy scoring only; it is never interpreted as an observation likelihood. Figure~\ref{fig:gnn-state-space} shows the record contract, actual matrices from two local models and the unrolled factor graph; Table~\ref{tab:statespace} in Supplement~\ref{app:statespace} lists the matrix calculus.
+
+\begin{proposition}[Column-stochastic coherence]\label{prop:statespace-coherence}
+If $A$, $B$ and $D$ satisfy \eqref{eq:statespace-normalization} with nonnegative entries, then for any $q\in\Delta(\mathcal{S})$ and any control $u$, the predictive vector \eqref{eq:statespace-predict} lies in $\Delta(\mathcal{S})$, and for any outcome $o$ with positive marginal likelihood the posterior \eqref{eq:statespace-update} also lies in $\Delta(\mathcal{S})$. Unrolling the model over $T$ windows yields a normalized factor graph whose exact sum-product messages coincide with \eqref{eq:statespace-predict}--\eqref{eq:statespace-update}.
+\end{proposition}
+\begin{proof}
+The entries of $q^-(s')=\sum_s B_{s',s,u}q(s)$ are nonnegative and sum to $\sum_s q(s)\sum_{s'}B_{s',s,u}=\sum_s q(s)=1$ by \eqref{eq:statespace-normalization}. For \eqref{eq:statespace-update}, positivity of the denominator follows from $A_{o,s}\geq0$, $q^-(s)\geq0$ and the assumption of positive marginal likelihood; normalization is immediate. Repeated substitution over windows gives exactly the sum-product elimination of the chain with factors $\phi_A(o_t,s_t)=A_{o_t,s_t}$, $\phi_B(s_{t+1},s_t)=B_{s_{t+1},s_t}$ and $\phi_D(s_0)=D_{s_0}$.
+\end{proof}
+
+\begin{proposition}[Matrix--factor correspondence]\label{prop:statespace-factor}
+For finite horizon $T$, the state-space model \eqref{eq:statespace-A}--\eqref{eq:statespace-D} defines the same joint distribution as the factor graph
+\begin{equation}\label{eq:statespace-joint}
+  p(o_{0:T},s_{0:T}) = D_{s_0}\prod_{t=0}^{T} A_{o_t,s_t}\prod_{t=0}^{T-1} B_{s_{t+1},s_t},
+\end{equation}
+and its matrix entries correspond one-to-one with the factors of the unrolled graph. Consequently exact enumeration, variable elimination and exact GNN routing operate on the same normalized object.
+\end{proposition}
+\begin{proof}
+Expand the product in \eqref{eq:statespace-joint} using \eqref{eq:statespace-A}--\eqref{eq:statespace-D}: each term is a product of conditional probabilities along a state trajectory, and summing latent states gives the marginal data likelihood. Relabel each matrix entry by its factor scope to obtain the bijection with the factor graph; exact inference is invariant to that relabeling and to elimination order.
+\end{proof}
+
+\begin{proposition}[Dirichlet conjugate update for GNN matrices]\label{prop:statespace-dirichlet}
+Suppose columns of $A$ are independent $A_{:,s}\sim\mathrm{Dirichlet}(\alpha^{A}_{:,s})$, columns of $B$ are independent $B_{:,s,u}\sim\mathrm{Dirichlet}(\alpha^{B}_{:,s,u})$, and $D\sim\mathrm{Dirichlet}(\alpha^{D})$. After observing counts $n^{A}_{o,s}$, $n^{B}_{s',s,u}$ and initial-state counts $n^{D}_{s}$, the posterior parameters are
+\begin{equation}\label{eq:statespace-dirichlet}
+  \tilde{\alpha}^{A}_{o,s}=\alpha^{A}_{o,s}+n^{A}_{o,s},\qquad
+  \tilde{\alpha}^{B}_{s',s,u}=\alpha^{B}_{s',s,u}+n^{B}_{s',s,u},\qquad
+  \tilde{\alpha}^{D}_{s}=\alpha^{D}_{s}+n^{D}_{s},
+\end{equation}
+with posterior predictive probabilities $\E[A_{o,s}\mid\mathcal{D}]=\tilde{\alpha}^{A}_{o,s}/\tilde{\alpha}^{A}_{0,s}$ and corresponding expressions for $B$ and $D$.
+\end{proposition}
+\begin{proof}
+The Dirichlet density is proportional to $\prod_k p_k^{\alpha_k-1}$; multiplying by multinomial likelihood factors $\prod_k p_k^{n_k}$ adds exponents, yielding the stated parameters. The posterior mean of a Dirichlet vector is its normalized parameter vector, giving the predictive formulas, and independence across columns and blocks preserves the product form used by the GNN field compiler.
+\end{proof}
+
+\begin{remark}[Deterministic fields versus stochastic matrix semantics]
+Record and phenotype field graphs encode deterministic JSON token occurrences and typed bindings; their nodes are not latent states and their edges are not transition probabilities. State-space matrices $A,B,C,D$ attach statistical semantics only when a GNN record declares probabilistic equations or a probabilistic field family. Keeping these categories separate prevents deterministic schema reconstruction from being reported as statistical evidence.
+\end{remark}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_gnn_statespace.pdf}
+\caption{GNN state-space model anatomy and matrices from local models. (A) Excerpt from \texttt{record.longitudinal.gnn.md} showing the state-space block, connections, equations and discrete time horizon. (B) Column-stochastic matrices $A$ and $B$ from the record longitudinal model and the synthetic longitudinal cooperation model (record A/B and coop.\ A/B); cell values are parent-conditioned probabilities. (C) Time-unrolled latent-state factor graph with observation likelihood $A$, transition $B$, initial prior $D$, outcome preference $C$ and the exact filtering recursion of \eqref{eq:statespace-predict}--\eqref{eq:statespace-update}.}
+\label{fig:gnn-state-space}
+\end{figure}
+
+\subsection{Conjugate, Hierarchical and Survey-Weighted Inference}\label{sec:formal-inference}
+
+\begin{assumption}[Conditional independence and eligibility]\label{ass:indep}
+Conditioned on latent parameters, fit observations within a model are independent and exchangeable within their declared cohort; eligibility and complete-case rules are fixed before held-out scoring; and survey design enters only through design weights and the PSU resampling plan, not through post-hoc model selection.
+\end{assumption}
+
+\begin{definition}[Normal--Normal model]\label{def:nn}
+For observations $y_1,\ldots,y_n$, let $y_i\sim\mathcal{N}(\theta,\sigma^2)$ independently and $\theta\sim\mathcal{N}(\mu_0,\tau_0^2)$. With sample mean $\bar y$ and sufficient statistics $(n,\sum_i y_i)$, the posterior and posterior predictive distributions are
+\begin{align}
+  \tau_n^{-2} &= \tau_0^{-2} + n\sigma^{-2}, &
+  \mu_n &= \tau_n^2\left(\frac{\mu_0}{\tau_0^2} + \frac{n\bar y}{\sigma^2}\right), \label{eq:nn-post}\\
+  y_{\mathrm{new}} \mid y_{1:n} &\sim \mathcal{N}\bigl(\mu_n,\;\sigma^2+\tau_n^2\bigr). \label{eq:nn-pred}
+\end{align}
+\end{definition}
+
+\begin{definition}[Dirichlet--Multinomial model]\label{def:dm}
+For category counts $\mathbf{n}=(n_1,\ldots,n_K)$ with $N=\sum_k n_k$ and probability vector $\mathbf{p}\sim\mathrm{Dirichlet}(\boldsymbol{\alpha})$, the posterior and predictive moments with $\alpha_k'=\alpha_k+n_k$ and $\alpha_0'=\sum_k\alpha_k'$ are
+\begin{align}
+  \mathbf{p}\mid\mathbf{n} &\sim \mathrm{Dirichlet}(\boldsymbol{\alpha}'), &
+  \E[p_k\mid\mathbf{n}] &= \frac{\alpha_k'}{\alpha_0'}, \label{eq:dm-post}\\
+  \E[N_{\mathrm{new},k}] &= N\frac{\alpha_k'}{\alpha_0'}, &
+  \Var(N_{\mathrm{new},k}) &= N p_k(1-p_k)\frac{\alpha_0'+N}{1+\alpha_0'}, \label{eq:dm-pred}
+\end{align}
+where $p_k=\alpha_k'/\alpha_0'$.
+\end{definition}
+
+For hierarchical donor borrowing, each age band $b$ has target fit rows $D_b$ and independent opposite-band donor rows $D_{-b}$. For Normal--Normal outcomes with observation variance $\hat\sigma_b^2$ and donor mean $\bar y_{-b}$, the prior is centred at the donor with base mass $m_0=10^{-3}$:
+\begin{equation}\label{eq:hier-normal}
+  \mu_0(m)=\frac{m\,\bar y_{-b}}{m+m_0}, \qquad
+  \tau_0^2(m)=\frac{\hat\sigma_b^2}{m+m_0}, \qquad m\in\mathcal{M}=\{0,4,16,64\}.
+\end{equation}
+\begin{proposition}[Donor-shrinkage representation]\label{prop:donor-shrinkage}
+Under the Normal--Normal hierarchy \eqref{eq:hier-normal} with $n_b$ target observations of sample mean $\bar y_b$, observation variance $\hat\sigma_b^2>0$, prior variance $\tau_0^2(m)=\hat\sigma_b^2/(m+m_0)$ and donor mean $\mu_0(m)=m\bar y_{-b}/(m+m_0)$, the posterior mean in \eqref{eq:nn-post} simplifies to
+\begin{equation}\label{eq:shrinkage}
+  \mu_n(m)=\frac{m\,\bar y_{-b}+n_b\,\bar y_b}{m+m_0+n_b},
+\end{equation}
+so the donor weight $m/(m+m_0+n_b)$ is nondecreasing in $m\ge0$ and vanishes at $m=0$.
+\end{proposition}
+\begin{proof}
+Substitute $\tau_0^{-2}=(m+m_0)/\hat\sigma_b^2$ and $\sigma^{-2}=1/\hat\sigma_b^2$ into \eqref{eq:nn-post}: $\tau_n^{-2}=(m+m_0+n_b)/\hat\sigma_b^2$ and $\mu_n=\tau_n^2[(m+m_0)\hat\sigma_b^{-2}\cdot m\bar y_{-b}/(m+m_0)+n_b\bar y_b/\hat\sigma_b^2]=(m\bar y_{-b}+n_b\bar y_b)/(m+m_0+n_b)$. The derivative of the donor weight with respect to $m$ is $(m_0+n_b)/(m+m_0+n_b)^2\ge0$, and at $m=0$ it is zero.
+\end{proof}
+
+For Dirichlet--Multinomial outcomes with donor counts $r_k$ and smoothing pseudocount one, the prior is
+\begin{equation}\label{eq:hier-dir}
+  \alpha_k(m)=1+m\,\frac{r_k}{\sum_j r_j}, \qquad m\in\mathcal{M}.
+\end{equation}
+The borrowing mass is selected only on tuning rows by design-weighted log loss,
+\begin{equation}\label{eq:hier-select}
+  m_b^\star = \arg\min_{m\in\mathcal{M}}\frac{\sum_i w_i\,\ell\bigl(y_i,\hat p_i(m)\bigr)}{\sum_i w_i},
+\end{equation}
+and the hierarchical model is reported only if $m_b^\star>0$ and held-out support thresholds are met; otherwise the direct pooled model is retained. For scalar predictions $\mu$ and variances $v$, and categorical probabilities $\mathbf{p}$, the loss functions are
+\begin{equation}\label{eq:logloss}
+  \ell_{\mathrm{N}}(y;\mu,v)=\frac12\left[\log(2\pi v)+\frac{(y-\mu)^2}{v}\right],\qquad
+  \ell_{\mathrm{C}}(y;\mathbf{p})=-\log p_y,
+\end{equation}
+and weighted means use survey weights $w_i$. Forecast uncertainty uses stratified PSU resampling with replacement within strata, computing percentile intervals from the empirical distribution of weighted loss differences \citep{lumley2004survey}. For Normal--Normal outcomes we report the probability integral transform $u_i=\Phi((y_i-\mu_i)/\sqrt{v_i})$, empirical coverage of the nominal 90\% central interval
+\begin{equation}\label{eq:coverage}
+  \widehat{\mathrm{cov}}_{90}=\frac{\sum_i w_i\,\mathbf{1}\{0.05\le u_i\le0.95\}}{\sum_i w_i},
+\end{equation}
+and weighted mean absolute error; for categorical outcomes we additionally report weighted multicategory Brier score
+\begin{equation}\label{eq:brier}
+  \mathrm{Brier}=\frac{\sum_i w_i\sum_k(\mathbf{1}\{y_i=k\}-p_{ik})^2}{\sum_i w_i}.
+\end{equation}
+
+\begin{protocol}[Wave-partitioned evaluation]\label{prot:evaluation}
+For each study: (1) pin source files by size and SHA-256; (2) parse the published codebook and match exact transport columns; (3) construct population-scoped endpoints under published eligibility rules; (4) partition development PSUs into disjoint fit, donor and tuning roles by hashed ordering; (5) evaluate only on the untouched held-out cycle with design weights and PSU-bootstrap intervals; (6) re-run planning after mutating held-out targets to confirm fit, tuning and qualification invariance; and (7) render, execute and analytically audit every native GNN receipt.
+\end{protocol}
+
+\subsection{Factor-Graph Exchange, Invariance and Mutual Information}\label{sec:formal-exchange}
+
+\begin{definition}[Finite factor graph and query]\label{def:factor-graph}
+Let $\mathcal{G}$ be a finite factor graph with variables $X_1,\ldots,X_d$, cardinalities $K_j$, and nonnegative factors $\{\phi_f(x_{\mathrm{scope}(f)})\}_{f\in F}$. The unnormalized joint is $\tilde p(x)=\prod_{f\in F}\phi_f(x_{\mathrm{scope}(f)})$ and the exact marginal query for $Q\subseteq\{1,\ldots,d\}$ is
+\begin{equation}\label{eq:sumprod}
+  p(x_Q)=\frac{1}{Z}\sum_{x_{V\setminus Q}}\prod_{f\in F}\phi_f(x_{\mathrm{scope}(f)}),\qquad
+  Z=\sum_{x_V}\prod_{f\in F}\phi_f(x_{\mathrm{scope}(f)}).
+\end{equation}
+\end{definition}
+
+\begin{proposition}[Exact enumeration equals sum-product marginal]\label{prop:enumeration}
+For finite state spaces, the direct summation \eqref{eq:sumprod} and variable elimination in any order compute the same normalized marginal; the independent Python oracle and the GNN finite renderer therefore agree up to floating-point rounding.
+\end{proposition}
+\begin{proof}
+Multiplication distributes over addition in the semiring $(\R_{\ge0},+,\times)$: eliminating a variable multiplies its incident factors and sums over its states, producing a factor on the union of remaining variables. Repeating until only $Q$ remains yields exactly the nested sums in \eqref{eq:sumprod}; normalization cancels the common constant.
+\end{proof}
+
+In the cooperation benchmarks a joint distribution factorizes across measured record scope $M$ and reported phenotype scope $P$:
+\begin{equation}\label{eq:factorization}
+  p(x_M,x_P)=\underbrace{p(x_M)}_{\text{record marginal}}\;\underbrace{p(x_P\mid x_M)}_{\text{report conditional}} .
+\end{equation}
+A sender observing local evidence $E$ on $x_M$ transmits an exact separator message over declared scope $S$ (for example $S=\{x_M\}$):
+\begin{equation}\label{eq:message}
+  \mu_E(x_S)=\frac{p(x_S)\,\mathbf{1}\{x_S\in E\}}{\sum_{x_S'}p(x_S')\,\mathbf{1}\{x_S'\in E\}} .
+\end{equation}
+The receiver combines the message with its local conditional and queries its target scope:
+\begin{equation}\label{eq:receiver}
+  q_E(x_P)=\frac{1}{Z_E}\sum_{x_S} \mu_E(x_S)\,p(x_P\mid x_S),
+  \qquad
+  Z_E=\sum_{x_P}\sum_{x_S}\mu_E(x_S)p(x_P\mid x_S).
+\end{equation}
+
+\begin{proposition}[Routed--centralized equivalence]\label{prop:routed}
+Suppose that $p(x_M,x_P)=p(x_M)\,p(x_P\mid x_M)$ factorizes and let $E\subseteq M$ be an evidence set. Then the receiver query \eqref{eq:receiver} equals the centralized conditional $p(x_P\mid x_M\in E)$. When $E$ is absent, the message is the record marginal and the receiver returns the unconditional $p(x_P)$.
+\end{proposition}
+\begin{proof}
+Substituting \eqref{eq:message} into \eqref{eq:receiver} cancels the normalizing constant of $\mu_E$ against $Z_E$ and yields
+$q_E(x_P)=\sum_{x_M} p(x_M)\mathbf{1}\{x_M\in E\}p(x_P\mid x_M)\big/\sum_{x_M}p(x_M)\mathbf{1}\{x_M\in E\}=p(x_P,x_M\in E)/p(x_M\in E)$,
+which is the centralized conditional. For $E=M$, $\mu(x_S)=p(x_S)$ and $\sum_{x_S}p(x_S)p(x_P\mid x_S)=p(x_P)$.
+\end{proof}
+
+\begin{proposition}[Withheld-target invariance]\label{prop:withheld}
+In a routed computation whose sender evidence $E$ and receiver query scope $Q$ are disjoint from a target coordinate $x_T$, arbitrary perturbations of $x_T$ leave both the transmitted message and the returned query distribution unchanged.
+\end{proposition}
+\begin{proof}
+By \eqref{eq:message}, $\mu_E$ depends only on scope $S$ and evidence $E$; if $T\notin S\cup E$, permuting $x_T$ changes no summand. Equation \eqref{eq:receiver} depends on the message and receiver factors whose scope excludes $T$, so the normalized query is unchanged. Every benchmark evaluates this control explicitly by mutating held-out targets and comparing arrays exactly.
+\end{proof}
+
+\begin{proposition}[Paired log-loss improvement equals mutual information]\label{prop:mi}
+Let $(X,Y)\sim p(x,y)$ with marginals $p(x),p(y)$ and conditionals $p(y\mid x),p(x\mid y)$. Under the true joint,
+\begin{equation}\label{eq:mutual-info}
+  \E\left[\log\frac{p(Y\mid X)}{p(Y)}\right]
+  =\E\left[\log\frac{p(X\mid Y)}{p(X)}\right]
+  =\I(X;Y)
+  =\KL\bigl(p(x,y)\,\|\,p(x)p(y)\bigr).
+\end{equation}
+Thus a paired log-loss improvement from record evidence predicting a report equals the improvement from report evidence predicting the record when both directions use the same joint model and absent-evidence baseline.
+\end{proposition}
+\begin{proof}
+By Bayes' rule $p(x\mid y)=p(y\mid x)p(x)/p(y)$, the two log ratios are equal almost surely; expectation gives $\I(X;Y)$ and the KL identity. Averaging per-subject log losses with matched weights and resampling the same PSUs yields identical point estimates; Table~\ref{tab:cooperation} confirms floating-point equality.
+\end{proof}
+
+\begin{corollary}[Nonnegative expected evidence gain]\label{cor:nonneg}
+Under the conditions of Proposition~\ref{prop:mi}, expected log-loss improvement is nonnegative in both directions. Per-sample contributions and finite-sample interval estimates may still be negative, which is why paired PSU intervals are reported rather than only aggregate differences.
+\end{corollary}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_exchange.pdf}
+\caption{Bidirectional record--phenotype exchange. Sender evidence on the measured scope is compressed to an exact separator message, combined with the receiver's local conditional, and compared against centralized inference and exact enumeration; the reverse direction exchanges a phenotype-scope message. Bottom strip lists the automated controls applied to every benchmark.}
+\label{fig:exchange}
+\end{figure}
+
+\subsection{Evidence Aggregation, Partial Identification and Measurement Shift}\label{sec:formal-aggregation}
+
+Each release evaluates a finite candidate ledger and retains unsupported contexts explicitly. Let $\mathcal{C}$ be the candidate endpoint set, $\mathcal{Q}\subseteq\mathcal{C}$ the evaluated held-out contexts, and $\mathcal{A}=\mathcal{C}\setminus\mathcal{Q}$ the unsupported contexts.
+
+\begin{definition}[Evidence-ledger partition]\label{def:ledger-partition}
+An evidence ledger is a triple $\mathcal{L}=(\mathcal{C},\mathcal{Q},\mathcal{D})$, where $\mathcal{Q}$ is the evaluated set and $\mathcal{D}:\mathcal{A}\to\{\text{insufficient},\text{deterministic},\text{unidentified},\text{constant}\}$ assigns each unsupported context its recorded disposition. The evaluated row volume is $R_{\mathcal{Q}}=\sum_{q\in\mathcal{Q}}r_q$.
+\end{definition}
+
+\begin{proposition}[Ledger conservation]\label{prop:ledger-conservation}
+If the dispositions in $\mathcal{D}$ are disjoint and $\mathcal{C}=\mathcal{Q}\mathbin{\dot\cup}\mathcal{A}$, then
+\begin{equation}\label{eq:ledger-conservation}
+  |\mathcal{C}|=|\mathcal{Q}|+|\mathcal{A}|,\qquad
+  N_{\mathrm{rows}}^{\mathrm{ledger}}=\sum_{q\in\mathcal{Q}}r_q+\sum_{a\in\mathcal{A}}0,
+\end{equation}
+and an update that reclassifies an unsupported context as qualified must record a new held-out row count and new native model identifiers rather than inheriting the old disposition.
+\end{proposition}
+\begin{proof}
+Disjointness partitions $\mathcal{C}$; counting the finite sets gives the cardinality identity. Unsupported contexts carry no held-out rows by definition, so their row contribution is zero. Reclassification changes membership and row contribution together, which the registry extension records explicitly.
+\end{proof}
+
+\begin{definition}[Cross-wave measurement shift]\label{def:measurement-shift}
+Let $Y_L$ denote a target-wave outcome derived from source-wave measurement $Y_P$ under an assay, instrument or coding change, and let $\mu$ be a source-wave predictor. For a bounded shift $Y_L=Y_P+\delta$ with $|\delta|\le\Delta$ and an $L_\ell$-Lipschitz loss $\ell(\cdot,\mu)$ in its outcome argument, define the target risk difference
+\begin{equation}\label{eq:shift-risk}
+  \Delta R_L(\delta)=\E_L\bigl[\ell(Y_P+\delta,\mu)\bigr]-\E_L\bigl[\ell(Y_P,\mu)\bigr].
+\end{equation}
+\end{definition}
+
+\begin{proposition}[Bounded-shift risk and ranking stability]\label{prop:shift-bound}
+Under Definition~\ref{def:measurement-shift}, $|\Delta R_L(\delta)|\le L_\ell|\delta|$ for every admissible shift. For two predictors $\mu_1,\mu_2$ with paired source-wave risk gap $G=R_L(\mu_2)-R_L(\mu_1)>0$, if $G>2L_\ell\Delta$, the sign of the risk gap is unchanged under every admissible common outcome shift.
+\end{proposition}
+\begin{proof}
+Pointwise Lipschitz continuity gives $|\ell(y+\delta,\mu)-\ell(y,\mu)|\le L_\ell|\delta|$; taking expectations over the target-wave weighted distribution yields the first bound. Applying the bound to both predictors gives a pairwise risk movement of at most $2L_\ell\Delta$, so a gap larger than $2L_\ell\Delta$ cannot change sign.
+\end{proof}
+
+\begin{corollary}[Reporting obligation under shift]\label{cor:shift-report}
+When an assay or instrument change exceeds the Lipschitz margin that would preserve a reported ranking, the release records the change as a measurement caveat and treats affected cross-wave contrasts as sensitivity analyses rather than harmonized effects.
+\end{corollary}
+
+\subsection{Qualification Algebra and Profile Admission}\label{sec:formal-qual}
+
+\begin{definition}[Registry disposition]\label{def:status}
+For a variable $v$, its disposition $s(v)$ takes one of six values: held-out outcome context; mapping or measured context only; insufficient independent observations; deterministic or structural; no direct empirical identification; or constant reported state. A variable receives the first, \emph{held-out outcome context}, only when a declared study produces an independently held-out endpoint row count and PSU group count above its support floor, with development PSUs disjoint from held-out cycles. Deterministic constraints, single-wave gaps and sparse fit/tuning categories retain their own dispositions rather than being merged into a missingness label.
+\end{definition}
+
+The registry extension is deterministic and auditable:
+\begin{equation}\label{eq:registry}
+  \mathcal{L}_{t} = \mathrm{Extend}\bigl(\mathcal{L}_{t-1};\{\mathcal{A}_{t}^{\mathrm{clinical}},\mathcal{A}_{t}^{\mathrm{phenotype}}\}\bigr),
+\end{equation}
+where $\mathcal{A}_t$ are pinned study summaries, source-field ledgers and registry-binding lists; the archive checks that the recomputed compressed inventory hash matches the published SHA-256.
+
+\begin{proposition}[Monotone registry extension]\label{prop:registry}
+If a variable was already classified as held-out outcome context (respectively deterministic or structural) in $\mathcal{L}_{t-1}$, then its classification in $\mathcal{L}_{t}$ is unchanged unless a new study explicitly binds new held-out evidence to it; existing dispositions are never silently downgraded or overwritten by unrelated study rows.
+\end{proposition}
+\begin{proof}
+The extension iterates the sorted union of prior keys, new statuses and new contexts. For a prior key with no new study scope, the record branch retains the previous status; a new held-out status is attached only when a study ledger names precisely that variable with valid held-out bindings and the pipeline checks its denominator against the study summary. Duplicate or conflicting bindings fail the validation predicate before output.
+\end{proof}
+
+For FHIR profile qualification, let $\mathcal{P}=(suite,\mathrm{canonical},\mathrm{version},h_{\mathrm{snapshot}})$ be a published profile snapshot with pinned artifact hash and package context. An exact qualification is a tuple
+\begin{equation}\label{eq:profile-qual}
+  \mathcal{Q}(\mathcal{P})=
+  \bigl(x^{+},x^{-},\,\mathrm{validator},\,\mathrm{package},\,\mathrm{disposition}\bigr),
+\end{equation}
+where $x^{+}$ is a positive witness admitted by official HL7 validator 7.0.10 under the unchanged canonical/version, $x^{-}$ is an attributable negative control rejected at a named constraint, and any successor-edition receipt binds an unaltered official package tree hash with zero synthetic wrappers. Diagnostic profiles with separately named canonicals are recorded in a separate ledger and never counted as exact qualification.
+
+\begin{protocol}[FHIR qualification gate]\label{prot:fhir}
+For each target: (1) capture the publisher snapshot and package tree hash; (2) construct a conformant witness and a single attributable fault pair; (3) run the official validator under the pinned package cache; (4) require witness admission and fault attribution at the targeted constraint; (5) keep exact and diagnostic canonicals separate; (6) record the disposition even when upstream artifacts block qualification; and (7) memory-bind the native finite GNN receipt to the validator outcomes.
+\end{protocol}
+
+\begin{protocol}[Hypertext and primary-source verification]\label{prot:hypertext}
+For every evidence layer: (1) read the embedded study or profile document in the hypertext evidence atlas; (2) resolve its source URLs and pin the corresponding release and version; (3) compare each reported count and disposition against the aggregate JSON or validator ledger; (4) retain exact and diagnostic canonicals separately; and (5) list the key primary links in Appendix~\ref{app:hypertext} so readers can inspect sources without network access during replay.
+\end{protocol}
+
+\begin{remark}[GNN notation versus graph neural networks]
+Throughout this manuscript GNN refers to Generalized Notation Notation, a declarative model specification whose model records render to executable programs and receipts \citep{gnnnotation}. The record-field, conjugate and factor-graph structures are graphical probabilistic models \citep{koller2009pgm,kschischang2001factor}; no graph-neural-network training is implied.
+\end{remark}
+
+% ================================================================== RESULTS
+\section{Verified Evidence and Results}\label{sec:results}
+
+\subsection{Albuminuria and Sleep Phenotypes (Post26)}\label{sec:results-post26}
+
+Table~\ref{tab:post26roles}, Figure~\ref{fig:post26}, Figure~\ref{fig:pit} and Figure~\ref{fig:hierarchy} summarize the two new Post26 studies. In the kidney panel, all 20 primary continuous and categorical contexts across four age scopes qualified (20 of 28 candidates; 59{,}100 held-out endpoint rows; 19 hierarchical comparisons over 29{,}926 rows; 96 native conjugate models, 192 calls; max oracle error $8.88\times10^{-16}$). The eight unqualified contexts are the two assay detection comment flags in all four populations, where the development wave contains only two below-detection albumin observations and no held-out creatinine below-detection observations; their failure is recorded explicitly as insufficient training or tuning support rather than imputed. Numeric coverage of the nominal 90\% interval ranges from 0.855 to 0.906 (median 0.876), and exact base R4/R5 typed projections reconstruct all 118{,}200 kidney held-out values. Post26 kidney hierarchical comparisons favor borrowing in 21 of 38 band-level intervals, with 16 including zero and one favoring direct evidence. Albuminuria thresholds follow KDIGO A1/A2/A3 staging \citep{kdigo2012}. CDC documents that the 2021--2023 urinary albumin assay changed from fluorescence immunoassay to LC-MS/MS, yielding values about 6.2\% higher with published bridging equations \citep{nhanesalb}; we did not apply that crosswalk in the primary contrasts and instead treat the wave difference as a measurement shift.
+
+In the sleep study, all 32 of 32 contexts qualified (99{,}964 held-out endpoint rows; 32 hierarchical comparisons over 59{,}155 rows; 198 native models, 396 calls; max oracle error $3.55\times10^{-15}$). Reported weekday and weekend sleep hours, their difference, the short-sleep indicator, and clock-derived durations and circular midpoints each have four age-scope contexts. Numeric 90\% interval coverage ranges from 0.906 to 0.986 (median 0.938), and every distinct held-out value round-trips through Phenopacket v2 (99{,}964 value reconstructions). Sleep hierarchical comparisons favor borrowing in 35 of 83 band-level intervals, include zero in 43 and favor direct evidence in 5. The higher coverage of sleep timing than nominal reflects discrete clock-time bins and overdispersion; we report it as observed calibration rather than adjusting intervals post hoc. SLQ sleep-time items are adapted from the Munich ChronoType Questionnaire \citep{roenneberg2003,nhanesslq}; CDC rounds reported hours to the nearest half hour and sets clock times to missing for extreme-duration recodes, contributing to the coarse sleep-timing support observed here. Pooled PIT deciles (Figure~\ref{fig:pit}) show modest boundary deviations while per-context deviations decline as coverage approaches nominal.
+
+\begin{table}[ht]
+\centering
+\caption{Post26 endpoint families, held-out rows, median empirical 90\% coverage for numeric contexts, and hierarchical rows.}
+\label{tab:post26roles}
+\small
+\input{tables/tab_post26_roles.tex}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_post26.pdf}
+\caption{Post26 evidence and calibration. (A) Empirical coverage of nominal 90\% predictive intervals for the numeric kidney ($n=12$) and sleep ($n=28$) contexts; points are individual contexts, horizontal bars mark medians, vertical bars interquartile ranges, and the dashed line is nominal 90\%. (B) Evaluated context counts by study role.}
+\label{fig:post26}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_pit.pdf}
+\caption{Probability-integral-transform calibration for Post26 numeric endpoints. (A) Row-weighted pooled PIT deciles against the uniform 0.1 reference. (B) Per-context PIT deviation versus empirical 90\% interval coverage for kidney and sleep.}
+\label{fig:pit}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_hierarchy.pdf}
+\caption{Post26 hierarchical donor-borrowing diagnostics. (A) Band-level paired comparisons classified by whether the 95\% PSU interval excludes zero. (B) Distribution of paired log-loss differences by selected donor prior mass.}
+\label{fig:hierarchy}
+\end{figure}
+
+\subsection{Post27--Post29 Clinical and Phenotype Layers}\label{sec:results-post27}
+
+Table~\ref{tab:new-studies} and Figure~\ref{fig:layer29} summarize six held-out NHANES studies added after Post26. The Post27 measured body-measures panel qualified all 40 of 40 candidate contexts across 22 inventoried \texttt{BMX} fields (112{,}460 held-out rows; 32 hierarchical comparisons over 66{,}010 rows; 220 native models and 440 calls; maximum oracle error $1.14\times10^{-13}$). Numeric 90\% interval coverage has median 0.910 (range 0.869--0.929), and all 224{,}920 held-out values reconstruct under exact base R4/R5 typed Observation projections. The urinary-leakage/kidney interview panel qualified 29 of 32 contexts across 18 \texttt{KIQ\_U} fields (63{,}492 held-out rows; 26 hierarchical comparisons over 26{,}018 rows; 117 models and 234 calls; maximum oracle error $1.11\times10^{-16}$), with all 63{,}492 values round-tripping through Phenopacket v2. Three contexts retained explicit insufficient training or tuning support: dialysis in ages 20--39 and 40--59, and urine-loss amount in ages 20--39.
+
+The Post28 blood-pressure panel qualified all 40 of 40 contexts across 12 \texttt{BPXO} fields (116{,}840 held-out rows; 40 hierarchical comparisons over 68{,}075 rows; 210 models and 420 calls; maximum oracle error $5.68\times10^{-14}$). Numeric coverage has median 0.930 (range 0.872--0.956), and 233{,}680 values pass exact base typed projection; weighted held-out category shares rise from 16\% at or above 140/90 mmHg in ages 20--39 to 27\% in ages 60+ (Figure~\ref{fig:layer29}C). The depressive-symptom panel qualified 47 of 48 contexts across 11 \texttt{DPQ} fields (127{,}727 held-out rows; 47 hierarchical comparisons over 91{,}044 rows; 305 models and 610 calls; maximum oracle error $3.55\times10^{-15}$), with 127{,}727 Phenopacket round-trips. One context retained insufficient support: PHQ-9 item 9 (self-harm thoughts) in ages 40--59. PHQ-9 responses are treated as a screening instrument, not a diagnosis; item-level weighted profiles are displayed in Figure~\ref{fig:layer29}D.
+
+The Post29 serum-lipid panel qualified all 60 of 60 contexts across 17 inventoried fields in three files (122{,}090 held-out rows; 54 hierarchical comparisons over 41{,}157 rows; 264 models and 528 calls; maximum oracle error $2.27\times10^{-13}$). Analysis respects the separate MEC and fasting-subsample weights: total cholesterol, HDL, non-HDL and their ratio use MEC weights, while triglycerides and all three LDL equations use fasting weights. Numeric coverage has median 0.909 (range 0.879--0.956), and 244{,}180 values pass exact base typed projection. The alcohol-use panel qualified all 36 of 36 contexts across 11 \texttt{ALQ} fields (65{,}628 held-out rows; 35 hierarchical comparisons over 33{,}667 rows; 180 models and 360 calls; maximum oracle error $7.11\times10^{-15}$), with 65{,}628 Phenopacket round-trips and median numeric coverage 0.935 (range 0.905--0.953). Across these six studies, hierarchical borrowing is not universally beneficial: band-level paired intervals favor donor borrowing in 21 of 90 body-measure, 16 of 44 urinary, 51 of 85 blood-pressure, 39 of 129 depression, 24 of 102 lipid and 23 of 72 alcohol comparisons, while the remaining intervals include zero or favor direct estimation.
+
+\begin{table}[ht]
+\centering
+\caption{Post27--Post29 held-out NHANES studies: inventoried fields, evaluated/candidate endpoint contexts, held-out rows, hierarchical variables (matched rows), native conjugate models (calls), typed or Phenopacket reconstructions, and median numeric 90\% interval coverage (range).}
+\label{tab:new-studies}
+\input{tables/tab_new_studies.tex}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_layer29.pdf}
+\caption{Post27--Post29 evidence synthesis. (A) Evaluated versus total candidate endpoint contexts for six studies (dark/total labels). (B) Empirical 90\% predictive-interval coverage for numeric contexts across Post26--Post29 studies; points are individual contexts, bars show medians and interquartile ranges, dashed line marks nominal 0.90. (C) Weighted held-out three-level blood-pressure category shares by age scope. (D) Weighted held-out PHQ-9 response-category profiles for the nine symptom items in ages 18 and older.}
+\label{fig:layer29}
+\end{figure}
+
+\subsection{Cumulative Calibration Evidence}\label{sec:results-calibration}
+
+Table~\ref{tab:studies} lists all fourteen calibration studies from Post21 through Post29. Across them, 917 endpoint contexts qualified over 1{,}516{,}691 held-out endpoint rows, and 3{,}903 native conjugate models were fitted in Julia/RxInfer (7{,}806 calls). Figure~\ref{fig:growth} shows growth of the cumulative registry and strict GNN programs from 7{,}624 contexts and 2{,}051 programs at Post21 to 8{,}137 contexts and 2{,}229 programs at Post29. Figure~\ref{fig:native} details native model counts for every newer layer; Post26 kidney and sleep add 294 models and 588 calls, and Post27--Post29 add 1{,}296 models and 2{,}592 calls.
+
+The preceding layers establish complementary evidence. Post21 trace metals qualified 264 of 420 contexts across urine metals and serum copper/selenium/zinc (149{,}408 held-out rows; 724 models; maximum oracle error $8.88\times10^{-16}$) and cardiovascular fitness qualified 140 of 205 contexts on independent 2001--2004 waves (141{,}653 rows; 510 models), including measured task performance and published workflow categories. Post22 smoking interview qualified 21 of 22 contexts (28{,}665 rows; 117 models), retaining one adolescent age-at-initiation context as sparse support. Post23 weight history and self-reported anthropometry qualified all 28 contexts (87{,}464 rows; 120 models), including self-reported height, weight, prior-year weight, derived BMI, obesity category, weight change and weight-loss attempt. Post24 spirometry qualified 78 of 80 contexts (145{,}985 rows; 436 models), with two sparse second-test curve-count contexts retained as insufficient support. Post25 medical conditions and respiratory interview qualified 82 of 88 contexts (196{,}215 rows; 406 models), with six sparse young-adult conditions retained; its endpoints span asthma, hay fever, COPD, cardiometabolic conditions, arthritis subtype, liver and thyroid history, cancer, gallstones and exam-safety history. Across all layers, deterministic schema/typing fields, sparse contexts and no-direct-identification fields are kept separate rather than collapsed.
+
+\begin{table}[ht]
+\centering
+\caption{Post21--Post29 calibration studies, waves, evaluated/candidate contexts, held-out endpoint rows, hierarchical variables (matched held-out rows), native conjugate models (calls), and exact typed or Phenopacket value reconstructions.}
+\label{tab:studies}
+\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\resizebox{\textwidth}{!}{\input{tables/tab_studies.tex}}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_growth.pdf}
+\caption{Cumulative qualification growth. (A) Held-out outcome contexts in the cumulative registry across Post21--Post29. (B) New strict GNN programs added per release (bars) and cumulative programs (line).}
+\label{fig:growth}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.96\textwidth]{figures/fig_native_models.pdf}
+\caption{Native Julia 1.13.4 / RxInfer.jl 6.1.0 conjugate models by study for the newer Post21--Post29 layers, colored by clinical, phenotype or cooperation lane.}
+\label{fig:native}
+\end{figure}
+
+\subsection{Field Compiler, Local-Encounter and Temporal Replay}\label{sec:results-field}
+
+The release hypertext evidence atlas contains three verification layers beyond aggregate cohort calibration (Figures~\ref{fig:field-replay} and~\ref{fig:local-temporal}; Table~\ref{tab:sources} maps pinned resources to evidence). First, the probabilistic field compiler replayed 28{,}239 catalog and ontology fields across 314 batches and 158{,}614 cases spanning seven families: categorical (61{,}551), deterministic constraints (58{,}378), gamma--Poisson (16{,}095), beta--Bernoulli (14{,}139), Dirichlet--categorical (7{,}081), Gaussian (1{,}359) and log-normal (11). Of these, 100{,}236 cases were verified in native Julia/RxInfer 6.1.0 and 58{,}378 deterministic constraints were checked directly; maximum absolute error against the analytical oracles was $2.0\times10^{-12}$. The largest semantic roles were comparison annotations (36{,}737 fields), trait presence (19{,}508), obsolete terms (19{,}060) and sourced comparative links (16{,}833), showing that schema semantics and constraints dominate raw numerical likelihoods in a record catalog.
+
+Across the local release workspace, 2{,}249 GNN model records were parsed for their section contract and tensor declarations (Figure~\ref{fig:gnn-record-corpus}). Every record contains \texttt{StateSpaceBlock} and \texttt{Connections}; 2{,}248 declare initial parameterization, time and footer; 1{,}931 declare explicit equations; 1{,}915 carry structured \texttt{JointFactors}; and 316 carry \texttt{ProbabilisticFields}. State-space declarations total 1{,}297{,}626 variables, of which 1{,}232{,}596 are rank-1 state or observation vectors and 65{,}030 are rank-2 matrix declarations; explicit canonical matrices $A$, $B$ and $D$ occur in 7, 2 and 7 records, respectively. This census separates explicit state-space dynamics (Section~\ref{sec:formal-statespace}) from the much larger population of field likelihood matrices and deterministic record graphs, showing that GNN Life uses one record syntax across heterogeneous model families.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_gnn_record_corpus.pdf}
+\caption{Corpus-level anatomy of 2{,}249 GNN model records from the local release workspace. (A) Section coverage (log-scaled counts); core structural sections are universal, whereas \texttt{Equations}, \texttt{JointFactors} and \texttt{ProbabilisticFields} identify different rendering families. (B) Declared tensor ranks: 1{,}232{,}596 rank-1 vectors and 65{,}030 rank-2 matrices, with explicit canonical $A$, $B$ and $D$ blocks in 7, 2 and 7 records. (C) Initial-state priors $D$ for four phenotype models and two longitudinal record or cooperation models; state-axis labels are model-specific.}
+\label{fig:gnn-record-corpus}
+\end{figure}
+
+Second, the local EHR benchmark replays one eligible, subject-disjoint held-out encounter from the open MIMIC-IV Clinical Database Demo on FHIR 2.1.0 (R4, ODbL-1.0) \citep{mimicfhir2025,bennett2023mimicfhir,mimiciv2023}, with state likelihoods estimated in a separate training partition and a relative hematocrit proxy as the reported state. The timeline contains six snapshots, six selected assays and 16 laboratory observations; six strict GNN programs answer 42 exact queries with zero central error and maximum enumeration error $2.61\times10^{-15}$, and the representative Bundle is conformant to \texttt{Bundle|4.0.1} under validator 7.0.10. This is a representation and replay result on one de-identified demo encounter, not a clinical validation of MIMIC.
+
+Third, temporal replay across 10 snapshots, both R4 and R5 and 50 strict GNN programs checked 492 exact queries and 20 cooperative message invariants; maximum central and enumeration errors were $1.78\times10^{-15}$ and $2.50\times10^{-15}$, and maximum R4/R5 divergence was exactly 0.0. The matched synthetic R4 and R5 trajectories both evolved $5\to9\to14\to15\to16$ active claims across five snapshots (Figure~\ref{fig:local-temporal}C). Together these layers extend verification from cohort parameters to compiled schema fields, local encounter timelines and cross-release record dynamics.
+
+\begin{table}[ht]
+\centering
+\caption{Primary standards, data resources and verification evidence. Each resource is pinned by version and linked to its bibliography entry; values are drawn from the Post29 hypertext evidence atlas and qualification summaries.}
+\label{tab:sources}
+\footnotesize
+\renewcommand{\arraystretch}{1.28}
+\setlength{\tabcolsep}{3pt}
+\input{tables/tab_sources.tex}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_field_replay.pdf}
+\caption{Field-compiler and numerical verification frontier. (A) 158{,}614 field-replay cases across seven likelihood and constraint families (log-scaled bars). (B) Ten largest semantic roles among 28{,}239 compiled fields. (C) Maximum absolute error against analytical oracles across schema, local, temporal and Post29 cohort models on a log scale with the $10^{-10}$ qualification gate; zero R4/R5 divergence is plotted at the left limit.}
+\label{fig:field-replay}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_local_temporal.pdf}
+\caption{Local and temporal replay. (A) MIMIC-IV FHIR demo encounter (R4, version 2.1.0): six snapshots, six selected assays, 16 laboratory observations, six strict GNN programs, 42 exact queries and conformant \texttt{Bundle|4.0.1} validation. (B) Ten-snapshot temporal replay metrics across R4/R5. (C) Active-claim trajectories for the matched synthetic R4 and R5 scenarios; the paths coincide exactly.}
+\label{fig:local-temporal}
+\end{figure}
+
+\subsection{Bidirectional Record--Phenotype Exchange}\label{sec:results-cooperation}
+
+Table~\ref{tab:cooperation} lists the three Post21--Post23 measured-to-reported exchange benchmarks, and Figure~\ref{fig:cooperation} places them alongside six earlier benchmarks (glycemia, dentition, hearing, systolic blood pressure, renal and spirometry); the hypertext evidence atlas documents paired sample sizes, masking, validator admission and directional equality controls for all nine, plus the ordered blood pressure study. Each benchmark fits two age-band Dirichlet--Multinomial joint tables on development waves, renders 72--78 strict GNN programs that exchange a 4-state measured separator with a 2- or 3-state report conditional, and evaluates paired weighted log-loss contrasts on 5{,}465--5{,}647 held-out adults. Centralized and routed messages agree to at most $2.22\times10^{-16}$; exact enumeration agrees to at most $1.67\times10^{-16}$; neutral absent-evidence controls return the fitted marginal; and every held-out target mutation leaves its prediction unchanged (33{,}078 masked controls for lipids and cotinine, 33{,}882 for adiposity).
+
+The two directional contrasts in Table~\ref{tab:cooperation} are numerically equal for each benchmark, as predicted by Proposition~\ref{prop:mi}: for adiposity, making both measured BMI and waist available improves reported-obesity log loss by 0.410 (95\% CI 0.426 to 0.390), and the reverse report-to-measure improvement is identical. For lipids the gain over absent evidence is 0.015 (0.023 to 0.007), and for cotinine/smoking 0.231 (0.253 to 0.213). The table reports paired differences, not causal effects; each benchmark is a conditional predictive comparison under a fitted joint model.
+
+\begin{table}[ht]
+\centering
+\caption{Post21--Post23 bidirectional cooperation benchmarks. Contrasts are paired design-weighted log-loss differences with 95\% stratified PSU intervals; negative values favor the evidence condition. Both-vs-absent and report-vs-absent point estimates coincide by the mutual-information identity of Proposition~\ref{prop:mi}.}
+\label{tab:cooperation}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\input{tables/tab_cooperation.tex}}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_cooperation.pdf}
+\caption{Exchange-benchmark atlas across nine record--phenotype tasks. (A) Full-evidence minus absent-evidence paired log-loss differences with 95\% PSU-bootstrap intervals; teal circles/lines denote measured-record evidence predicting a report, amber open diamonds/dashed lines denote reported phenotype evidence predicting a measured state. The two directional estimates coincide to maximum absolute difference $2.4\times10^{-16}$ by Proposition~\ref{prop:mi}. (B) Absolute effect magnitude against held-out participant count on a log scale; the three Post21--Post23 benchmarks appear with the six earlier benchmarks. Negative values in (A) favor the full-evidence condition.}
+\label{fig:cooperation}
+\end{figure}
+
+\subsection{Registry Coverage and the FHIR Qualification Frontier}\label{sec:results-fhir}
+
+The cumulative registry contains 141{,}189 variables: 8{,}137 held-out outcome contexts, 1{,}895 mapping/measured contexts, 22{,}497 with insufficient independent observations, 39{,}604 deterministic or structural fields, 68{,}941 without direct empirical identification and 115 constant reported states (Figure~\ref{fig:registry}). All nine release archives Post21--Post29 are cumulative: each preserves its predecessor byte-for-byte and recomputes its qualification file byte-identically from clean extraction (Table~\ref{tab:releases}). Native replay of the Post29 archive re-executed 291 conjugate programs across 45 studies (35{,}718 models; 71{,}436 calls) with identical receipts, and three standalone wheels (FHIR R4 record, human HPO, Drosophila phenotype) executed in native RxInfer; Figure~\ref{fig:replay} tracks archive, replay and study-roster growth.
+
+Exact FHIR qualification remains 924 of 933 published targets (R4 4.0.1 and R5 5.0.0; Figure~\ref{fig:fhir}). Four unaltered official R4/R5 Extensions Pack 5.4.1 successor editions qualify separately (\texttt{allergyintolerance-substanceExposureRisk|5.4.1} and \texttt{iso21090-EN-use|5.4.1}; two witness/fault pairs each, with one host-context control confirming \texttt{cqf-cdsHooksEndpoint|5.4.1} is PlanDefinition-only), and twelve molar calculated-LDL diagnostic pairs complement the mass/direct-LDL branch. The nine open exact profiles (Table~\ref{tab:open}) all trace to upstream publisher or terminology blockers: unavailable versioned R4 ValueSet, fixed LOINC display rejection, contradictory BatchBundle literal/pattern, unconstrained HistoryBundle PATCH slice, unresolved SubscriptionNotificationBundle slice path, and extension placement/context conflicts. Diagnostic canonicals are tracked separately: 66 verified diagnostic pairs across nine targets and 18 correction artifacts are retained but never counted in the 924.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_registry.pdf}
+\caption{Cumulative registry disposition by namespace. Percentages are shares within each namespace; total variable counts appear at right.}
+\label{fig:registry}
+\end{figure}
+
+\begin{table}[ht]
+\centering
+\caption{Cumulative Post21--Post29 release lineage: archive SHA-256 prefix, verified payload members, new held-out contexts, cumulative held-out contexts, and cumulative strict GNN programs.}
+\label{tab:releases}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\input{tables/tab_releases.tex}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_fhir.pdf}
+\caption{Published FHIR exact qualification frontier. (A) 924 of 933 exact targets verified, with 9 remaining upstream-blocked profiles. (B) Recorded dispositions of the nine open exact targets.}
+\label{fig:fhir}
+\end{figure}
+
+\begin{table}[ht]
+\centering
+\caption{The nine remaining historical exact FHIR targets and recorded upstream blocker dispositions. All nine remain open pending upstream artifacts or terminology releases; separately named diagnostic canonicals are preserved in the archive.}
+\label{tab:open}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\input{tables/tab_open.tex}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_replay_growth.pdf}
+\caption{Verification growth across Post21--Post29. (A) Cumulative verified archive payload members. (B) Native replay programs and conjugate models. (C) Number of native studies replayed.}
+\label{fig:replay}
+\end{figure}
+
+\subsection{Reproducibility, Hypertext Provenance and Artifact Lineage}\label{sec:repro}
+
+Each release is a self-contained ZIP with SHA-256 manifest and extracted qualification; replay from clean extraction checks all hashes, recomputes the qualification JSON byte-for-byte, replays every native conjugate program, and runs standalone wheel smoke tests in Julia. The manuscript figures and tables are generated from the verified Post29 qualification, verification, handoff and study summaries, the embedded hypertext evidence atlas, and pinned figure/tables scripts (Appendix~\ref{app:repro}); all values are traceable to public aggregate artifacts. Full SHA-256 digests appear in Appendix~\ref{app:hashes}. The lineage in Table~\ref{tab:releases} shows unbroken preservation of Post21--Post28 inside Post29. No raw participant rows are included in any archive or display; survey data stay in local scratch and only aggregate sufficient statistics, model parameters, receipts and synthetic examples are published. The release also embeds a self-contained hypertext evidence atlas (\texttt{gnn-life-coverage-post29.html}) containing 25 study and profile documents plus 83 distinct external URLs (279 occurrences); the field-replay, local-encounter and temporal figures above are generated directly from its embedded JSON, and key links are reproduced in Appendix~\ref{app:hypertext}.
+
+\section{Discussion: What the Evidence Establishes}\label{sec:discussion}
+
+\subsection{Established Scope}\label{sec:disc-established}
+
+The release demonstrates a complete local evidence pipeline from reversible schema-level record encoding and ontology-aware phenotype exchange to exact conjugate inference, hierarchical borrowing, survey-weighted evaluation, exact factor-graph routing, and official FHIR validation receipts. Post26 extends this pipeline to albuminuria and sleep, and Post27--Post29 add body measures, urinary leakage, blood pressure, depressive symptoms, serum lipids and alcohol use; the atlas figures extend verification to 28{,}239 compiled fields (158{,}614 cases), a six-snapshot MIMIC-IV FHIR encounter and a ten-snapshot R4/R5 temporal replay. Negative results are retained: 8 of 28 kidney contexts, 6 of 88 medical-condition contexts, 3 of 32 urinary-leakage contexts and 1 of 48 depression contexts fail independent support and are exposed as insufficient rather than dropped; 9 of 933 FHIR targets remain open.
+
+\subsection{Limitations and Measurement Caveats}\label{sec:disc-limits}
+
+All empirical estimates concern observational NHANES waves and conditional predictive associations; they are not causal effects or clinical decision rules. Conjugate models use declared transformations (logs for concentrations, litres for spirometry, clock hours for sleep) and unweighted sufficient statistics with design-weighted scoring; this matches the declared model but does not reproduce the complex survey likelihood. Instrument, unit and eligibility changes across waves limit transportability and are documented as dispositions rather than harmonized away. Base typed projections do not establish official profile admission; only dedicated validator trials do, and exact qualification remains bounded by upstream artifacts. The phenotype ontology layer indexes explicit relations and does not perform complete OWL reasoning; the standalone ant/bee/Drosophila examples are synthetic interfaces, and empirical insect cohort calibration remains future work. Two Post26 measurement caveats are material: CDC reports that the 2021--2023 urinary albumin assay change yielded values about 6.2\% higher than the earlier fluorescence immunoassay, with bridging equations supplied but not applied to the primary contrasts \citep{nhanesalb}; and NHANES sleep hours are rounded to the nearest half hour while clock times are set to missing for extreme-duration recodes \citep{roenneberg2003,nhanesslq}. Additional Post27--Post29 caveats concern instrument construction and sampling: PHQ-9 items screen for depressive symptoms rather than diagnose major depression; alcohol and urinary outcomes are self-report with skip patterns; blood pressure uses complete three-reading oscillometric triplets; body measures require a complete component and use sex-specific waist thresholds; and lipid endpoints use either MEC or fasting-subsample weights, so fasting-subsample prevalences are not general-population prevalences. The MIMIC-IV demo replay concerns one de-identified encounter and validates representation and computability, not clinical transportability; field-compiler cases are synthetic element-local tests of catalog semantics, not participant outcomes. Hypertext source readings verify provenance of definitions and counts, but do not convert observational associations into causal claims.
+
+\subsection{Responsible Use and Next Steps}\label{sec:disc-next}
+
+All resources are public-use aggregate or synthetic. Future layers can extend independent calibration to additional assay and symptom domains and insect phenotype cohorts, add assay-bridging sensitivity analyses where CDC supplies crosswalks, strengthen official profile validation when upstream terminology and publisher artifacts update, and develop richer factor-graph exchange models beyond two-scope benchmarks while preserving documented receipts, hypertext provenance and byte-level lineage.
+
+\section{Conclusion: Verified GNN Evidence and Open Frontier}\label{sec:conclusion}
+
+GNN Life now provides a verified dual-domain foundation for healthcare-record and phenotype modeling in Generalized Notation Notation: reversible FHIR-grounded record graphs, ontology-aware phenotype import and Phenopackets exchange, exact conjugate/hierarchical inference with native Julia/RxInfer receipts, and audited cross-domain message passing. Post29 brings cumulative verified coverage to 8{,}137 held-out outcome contexts, 2{,}229 strict GNN programs and 35{,}718 replayed native models, with Post21--Post28 preserved byte-for-byte and exact FHIR qualification documented at 924 of 933 plus four official successor editions. Field-compiler replay adds 28{,}239 compiled fields and 158{,}614 cases, while MIMIC-IV and temporal replays contribute 42 and 492 exact queries with conformant Bundle validation and exact R4/R5 parity. Formal definitions, proofs, hyperlinked sources, visualizations and reproducible artifact digests make scope, successes and remaining limitations inspectable.
+
+\appendix
+The appendices collect supplemental formalism, estimation details, profile-admission notes, audit registers, reproduction commands, hypertext sources and artifact digests. Supplements~\ref{app:statespace}--\ref{app:fhir} expand methods; Supplements~\ref{app:statuses}--\ref{app:hashes} are audit and reproducibility registers.
+
+\section{Supplement: GNN State-Space Matrix Calculus}\label{app:statespace}
+
+This supplement expands Section~\ref{sec:formal-statespace}. Table~\ref{tab:statespace} summarises the objects, dimensions, normalization constraints, conjugate roles and local source examples for the GNN state-space matrices. For the concrete local records used in Figure~\ref{fig:gnn-state-space},
+\begin{align*}
+  A^{\mathrm{rec}}&=\begin{pmatrix}0.80&0.20\\0.20&0.80\end{pmatrix},&
+  B^{\mathrm{rec}}&=\begin{pmatrix}0.90&0.10\\0.10&0.90\end{pmatrix},&
+  D^{\mathrm{rec}}&=(0.50,0.50),\\
+  A^{\mathrm{coop}}&=\begin{pmatrix}0.86&0.24\\0.14&0.76\end{pmatrix},&
+  B^{\mathrm{coop}}&=\begin{pmatrix}0.81&0.23\\0.19&0.77\end{pmatrix},&
+  D^{\mathrm{coop}}&=(0.72,0.28),
+\end{align*}
+where every displayed column sums to one. The cooperation record additionally declares $K$, $L_{\mathrm{exam}}$, a two-component query-cost vector $(0.28,0.06)$ and a policy variable. Policy scoring consumes $C$ and the query cost; observation likelihoods update beliefs only through $A$, $B$ and $D$.
+
+\input{tables/tab_statespace.tex}
+
+\clearpage
+
+The supplementary portability atlas in Figure~\ref{fig:gnn-matrix-atlas} reads the full state-space specification of \texttt{work/cooperation/longitudinal.gnn.md}: record likelihood $A$, latent transition $B$, phenotype transition $K$, examination likelihood $L_{\mathrm{exam}}$, initial prior $D$ and query-cost vector.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_gnn_matrix_atlas.pdf}
+\caption{Supplementary cooperation state-space matrix atlas for the longitudinal cooperation model. Four column-stochastic matrices describe the synthetic record--phenotype model: record likelihood $A$, latent transition $B$, phenotype transition $K$ and examination likelihood $L_{\mathrm{exam}}$; all columns sum to one. The bottom panels show the initial-state prior $D=(0.72,0.28)$ and the query-cost vector $(0.28,0.06)$ passed to the policy scoring rule.}
+\label{fig:gnn-matrix-atlas}
+\end{figure}
+
+The exact matrix filter of \eqref{eq:statespace-predict}--\eqref{eq:statespace-update} is evaluated by the following recursion:
+\begin{enumerate}
+  \item initialise $q_0(s)=D_s$;
+  \item for $t=0,\ldots,T-1$, form the one-step prediction $q^-(s_{t+1}\mid u_t)=\sum_s B_{s_{t+1},s,u_t}q_t(s)$;
+  \item observe $o_t$ and normalise $q_t(s)=A_{o_t,s}\,q^-(s)/\sum_{s'}A_{o_t,s'}q^-(s')$;
+  \item for $C$-dependent planning, score each control with the current belief and preference vector, retaining the declared control indices;
+  \item record column-sum residuals, posterior normalisation residuals and receipt hashes in the native manifest.
+\end{enumerate}
+All observed reprojections reported in this work satisfy column-sum residuals below machine precision; where an observation factor is absent, the prediction step is the identity message and the belief remains the previous marginal.
+
+\section{Supplement: Survey Estimation and Prior-Selection Details}\label{app:survey}
+
+Design-weighted scoring uses the estimator
+\begin{equation}\label{eq:supp-weight}
+  \widehat{R}(\theta)=\frac{\sum_{i\in\mathcal{H}} w_i\,\ell_i(\theta)}{\sum_{i\in\mathcal{H}} w_i},
+\end{equation}
+where $\mathcal{H}$ is the untouched held-out cycle, $w_i$ is the published examination or interview weight, and $\ell_i$ is log loss, Brier score or interval coverage. Uncertainty intervals resample primary sampling units with replacement within strata (paired across compared models); no participant-level rows enter the release.
+
+For hierarchical borrowing, each age band $b$ uses target fit rows $D_b$ and opposite-band donor rows $D_{-b}$. The Normal prior centre and variance follow \eqref{eq:hier-normal} with $m_0=10^{-3}$; the Dirichlet prior follows \eqref{eq:hier-dir}; the borrowing mass is selected on tuning rows only over $\mathcal{M}=\{0,4,16,64\}$ by \eqref{eq:hier-select}. A hierarchical report requires $m_b^\star>0$ and held-out support thresholds. Table~\ref{tab:hier-supp} summarises band-level evidence for the eight studies in Post26--Post29: borrowing intervals range from 16 of 44 (urinary leakage) to 51 of 85 (blood pressure), while the paired intervals that include zero or favour direct estimation are reported explicitly for every study.
+
+\begin{table}[ht]
+\centering
+\caption{Post26--Post29 hierarchical donor-borrowing supplement. Counts classify every band-level paired 95\% PSU interval as favoring borrowing (upper bound below zero), including zero, or favoring direct estimation (lower bound above zero).}
+\label{tab:hier-supp}
+\small
+\resizebox{\textwidth}{!}{\input{tables/tab_hier_supp.tex}}
+\end{table}
+
+Forecast calibration uses the probability integral transform $u_i=\Phi((y_i-\mu_i)/\sqrt{v_i})$, empirical 90\% coverage \eqref{eq:coverage}, weighted mean absolute error and multicategory Brier score \eqref{eq:brier}. Sleep-timing intervals exceed nominal coverage because discrete clock bins and overdispersion produce conservative predictive intervals; the values are reported as observed calibration without post-hoc interval tuning.
+
+\section{Supplement: FHIR Profile Admission and Blocker Ledger}\label{app:fhir}
+
+Exact qualification remains 924 of 933 published targets for R4 4.0.1 and R5 5.0.0. A target is counted as exact only when a positive witness is admitted by official HL7 Validator 7.0.10 under the unchanged canonical and version and a single attributable fault is rejected at the targeted constraint. Four unaltered official R4/R5 Extensions Pack 5.4.1 successor editions qualify separately (two witness/fault pairs per edition; one host-context control confirms the \texttt{cqf-cdsHooksEndpoint|5.4.1} constraint is PlanDefinition-only). Diagnostic canonicals remain outside the exact count: Post21 contributes 12 molar calculated-LDL pairs, and the diagnostic ledger retains 66 verified pairs across nine targets together with 18 correction artifacts. Native admission re-executes five strict GNN gate programs over 62 cases. The nine open exact targets listed in Table~\ref{tab:open} trace to unavailable versioned R4 ValueSet artifacts, LOINC display rejection, contradictory BatchBundle literal/pattern constraints, an unconstrained HistoryBundle PATCH slice, unresolved SubscriptionNotificationBundle slicing and extension placement or context conflicts; each remains open pending upstream artifacts or terminology releases.
+
+\section{Supplement: Registry Disposition Taxonomy}\label{app:statuses}
+\begin{itemize}
+  \item \textbf{Held-out outcome context:} an evaluated endpoint with disjoint development/held-out waves or PSUs, support thresholds met, native model receipts and a registry binding.
+  \item \textbf{Mapping or measured context only:} a source field or typed mapping with documented measurement/context semantics but no direct held-out outcome model.
+  \item \textbf{Insufficient independent observations:} candidate scope lacking enough independent cycles, fit/tuning rows, PSUs, or category support.
+  \item \textbf{Deterministic or structural:} identity, unit-conversion, schema/cardinality or fixed constraint fields with no stochastic likelihood.
+  \item \textbf{No direct empirical identification:} registry scope without an identifiable outcome or independent group in the available public data.
+  \item \textbf{Constant reported state:} recorded reporting channel with one observed state in the studied source.
+\end{itemize}
+
+\section{Supplement: Complete Post26 Endpoint Ledger}\label{app:post26}
+Table~\ref{tab:post26full} lists all 60 candidate Post26 contexts with final disposition, held-out row count and empirical 90\% coverage where available.
+
+{\scriptsize
+\setlength{\tabcolsep}{3pt}
+\input{tables/tab_post26_full.tex}
+}
+
+\section{Supplement: Native Conjugate Replay Roster}\label{app:replay}
+Table~\ref{tab:nativeroster} lists every native conjugate study replayed from the Post29 archive.
+
+{\scriptsize
+\setlength{\tabcolsep}{4pt}
+\input{tables/tab_native_roster.tex}
+}
+
+\section{Supplement: Reproduction and Figure-Generation Commands}\label{app:repro}
+From a clean extraction of \texttt{gnn-life-rxinfer-2026.12.17.post29.zip}:
+\begin{verbatim}
+shasum -a 256 -c SHA256SUMS
+export JULIA_PKG_OFFLINE=true JULIA_LOAD_PATH=@:@stdlib \
+       OPENBLAS_NUM_THREADS=1 JULIA_NUM_THREADS=1
+python3.14 -B post29/verify.py --scratch "$LIFE_SCRATCH"
+python3.14 -B post29/native_smoke.py --scratch "$LIFE_SCRATCH"
+sh post29/smoke_wheels.sh "$LIFE_SCRATCH" "$PWD"
+\end{verbatim}
+With the local aggregate outputs present, the manuscript pipeline runs in this order (front-matter figures last, so they override earlier drafts):
+\begin{verbatim}
+python make_assets.py
+python make_extra_assets.py
+python make_front_figures.py
+python make_gnn_matrix_figures.py
+python make_post29_figures.py
+python make_atlas_figures.py
+python refresh_appendix_hashes.py
+pdflatex gnn-life-manuscript && bibtex gnn-life-manuscript
+pdflatex gnn-life-manuscript && pdflatex gnn-life-manuscript
+\end{verbatim}
+
+\section{Supplement: Hypertext Evidence Atlas and Primary-Source Register}\label{app:hypertext}
+The release hypertext document \texttt{gnn-life-coverage-post29.html} embeds 25 study, registry and profile documents alongside interactive evidence tables and 83 distinct external URLs (279 occurrences). Protocol~\ref{prot:hypertext} was applied to the sources used in this revision: definitions, versions, sample counts and dispositions were checked against the embedded documents, public codebooks or publisher pages before being cited. Table~\ref{tab:hyperlinks} reproduces the key primary links, including the six Post27--Post29 NHANES source domains so the PDF remains independently navigable; references additionally expose clickable DOIs and URLs. All local study documents, field codebooks and profile-case records remain available in the released archive and hypertext atlas, while raw participant rows remain outside both.
+
+\input{tables/tab_hyperlinks.tex}
+
+\section{Supplement: Artifact Digest Register}\label{app:hashes}
+\input{tables/appendix_hashes.tex}
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

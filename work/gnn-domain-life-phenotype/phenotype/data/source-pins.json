@@ -1,0 +1,58 @@
+{
+  "hp": {
+    "artifact": "hp.obo",
+    "version": "hp/releases/2026-12-09",
+    "url": "https://purl.obolibrary.org/obo/hp.obo",
+    "sha256": "af1b95a96840e915d9560005d736443c106d3fc6274f1e88b4536e8089ea53b4",
+    "license": "https://hpo.jax.org/app/license",
+    "namespace": "HP"
+  },
+  "dpo": {
+    "artifact": "dpo.obo",
+    "version": "dpo/releases/2026-11-02",
+    "url": "https://purl.obolibrary.org/obo/dpo.obo",
+    "sha256": "230f08cbd32df54cad5ff2f8b65880cfda52d644e73ec5f00bccded9237b310b",
+    "license": "CC BY 4.0",
+    "namespace": "FBcv"
+  },
+  "hao": {
+    "artifact": "hao.obo",
+    "version": "2023-06-01T13:30 (OBO header date)",
+    "url": "https://purl.obolibrary.org/obo/hao.obo",
+    "sha256": "2fbbc0ccfda41d1b1d201dff9abe4056ca635878ab1bcedf958cf484d8c2c633",
+    "license": "CC0 1.0",
+    "namespace": "HAO"
+  },
+  "pato": {
+    "artifact": "pato.obo",
+    "version": "releases/2026-10-01/pato.obo",
+    "url": "https://purl.obolibrary.org/obo/pato.obo",
+    "sha256": "951ca3dc2f0821ab56f46c240836cab1719c789dc79508cbec32e6f99cb8174e",
+    "license": "CC BY 3.0",
+    "namespace": "PATO"
+  },
+  "upheno": {
+    "artifact": "upheno.obo",
+    "version": "releases/2026-10-19",
+    "url": "https://purl.obolibrary.org/obo/upheno.obo",
+    "sha256": "8255d41070766b25cb5d87579e917862e0dabd2690a4c68972dff870e6563025",
+    "license": "CC0 1.0",
+    "namespace": "UPHENO"
+  },
+  "phenopacket": {
+    "artifact": "phenopacket-2.0.0.tar.gz",
+    "version": "2.0.0",
+    "url": "https://codeload.github.com/ga4gh/phenopacket-schema/tar.gz/refs/tags/2.0.0",
+    "sha256": "e24f37ffa9ef502c754b914f6ba8eb725700354e9e23c694c4b9dc9a67b6991b",
+    "license": "BSD-3-Clause",
+    "descriptor_sha256": "01f5e6307be32c37ba7c02b9e245d1496814200f0f625d622fd2744ffc683e74",
+    "protoc": "36.2"
+  },
+  "vrs-protobuf": {
+    "artifact": "vrs-protobuf.tar.gz",
+    "version": "d045bb0c65152a0cb32177dfc21148cc13d40fbe",
+    "url": "https://codeload.github.com/ga4gh/vrs-protobuf/tar.gz/d045bb0c65152a0cb32177dfc21148cc13d40fbe",
+    "sha256": "549407fb26d7af2b2ed263bef8a8ee1615b6730a69cfa4acb2f6d7387eabdd65",
+    "license": "MIT"
+  }
+}

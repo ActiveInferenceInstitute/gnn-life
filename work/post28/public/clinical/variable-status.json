@@ -1,0 +1,2114 @@
+[
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2809
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5842
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2426
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2384
+      }
+    },
+    "component": "BPXO",
+    "derived": "mean_systolic_mmhg",
+    "endpoint": "age-20-plus:systolic-mean",
+    "fhir_branch": "Quantity",
+    "label": "Mean systolic blood pressure",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean systolic pressure across three oscillometric readings in mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_blood_pressure",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "mmHg",
+    "variable_id": "study:nhanes:blood-pressure:age-20-plus:systolic-mean"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2809
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5842
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2426
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2384
+      }
+    },
+    "component": "BPXO",
+    "derived": "mean_diastolic_mmhg",
+    "endpoint": "age-20-plus:diastolic-mean",
+    "fhir_branch": "Quantity",
+    "label": "Mean diastolic blood pressure",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean diastolic pressure across three oscillometric readings in mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_blood_pressure",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "mmHg",
+    "variable_id": "study:nhanes:blood-pressure:age-20-plus:diastolic-mean"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2446
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5842
+        }
+      },
+      "prior_donor": {
+        "psus": 15,
+        "rows": 2256
+      },
+      "tune": {
+        "psus": 15,
+        "rows": 2253
+      }
+    },
+    "component": "BPXO",
+    "derived": "mean_pulse_bpm",
+    "endpoint": "age-20-plus:pulse-mean",
+    "fhir_branch": "Quantity",
+    "label": "Mean pulse",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean pulse across three oscillometric readings in beats per minute",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOPLS1",
+      "BPXOPLS2",
+      "BPXOPLS3"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_blood_pressure",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "bpm",
+    "variable_id": "study:nhanes:blood-pressure:age-20-plus:pulse-mean"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2809
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5842
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2426
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2384
+      }
+    },
+    "component": "BPXO",
+    "derived": "pulse_pressure_mmhg",
+    "endpoint": "age-20-plus:pulse-pressure",
+    "fhir_branch": "Quantity",
+    "label": "Pulse pressure",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived mean systolic minus mean diastolic pulse pressure in mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3",
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_hemodynamics",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "mmHg",
+    "variable_id": "study:nhanes:blood-pressure:age-20-plus:pulse-pressure"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2809
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5842
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2426
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2384
+      }
+    },
+    "component": "BPXO",
+    "derived": "mean_arterial_pressure_mmhg",
+    "endpoint": "age-20-plus:mean-arterial-pressure",
+    "fhir_branch": "Quantity",
+    "label": "Mean arterial pressure",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived mean arterial pressure (SBP + 2 DBP) / 3 in mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3",
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_hemodynamics",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "mmHg",
+    "variable_id": "study:nhanes:blood-pressure:age-20-plus:mean-arterial-pressure"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "Below 130 mmHg",
+      "130 mmHg or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2809
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5842
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2426
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2384
+      }
+    },
+    "component": "BPXO",
+    "derived": "systolic_ge_130",
+    "endpoint": "age-20-plus:systolic-ge130",
+    "fhir_branch": "CodeableConcept",
+    "label": "Systolic at or above 130 mmHg",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean systolic pressure at or above 130 mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3"
+    ],
+    "status": "evaluated",
+    "study_role": "blood_pressure_threshold",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "category",
+    "variable_id": "study:nhanes:blood-pressure:age-20-plus:systolic-ge130"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "Below 140 mmHg",
+      "140 mmHg or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2809
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5842
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2426
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2384
+      }
+    },
+    "component": "BPXO",
+    "derived": "systolic_ge_140",
+    "endpoint": "age-20-plus:systolic-ge140",
+    "fhir_branch": "CodeableConcept",
+    "label": "Systolic at or above 140 mmHg",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean systolic pressure at or above 140 mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3"
+    ],
+    "status": "evaluated",
+    "study_role": "blood_pressure_threshold",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "category",
+    "variable_id": "study:nhanes:blood-pressure:age-20-plus:systolic-ge140"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "Below 80 mmHg",
+      "80 mmHg or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2809
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5842
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2426
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2384
+      }
+    },
+    "component": "BPXO",
+    "derived": "diastolic_ge_80",
+    "endpoint": "age-20-plus:diastolic-ge80",
+    "fhir_branch": "CodeableConcept",
+    "label": "Diastolic at or above 80 mmHg",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean diastolic pressure at or above 80 mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "blood_pressure_threshold",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "category",
+    "variable_id": "study:nhanes:blood-pressure:age-20-plus:diastolic-ge80"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "Below 130/80 mmHg",
+      "130/80 mmHg or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2809
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5842
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2426
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2384
+      }
+    },
+    "component": "BPXO",
+    "derived": "hypertension_130_80",
+    "endpoint": "age-20-plus:hypertension-130-80",
+    "fhir_branch": "CodeableConcept",
+    "label": "Pressure at or above 130/80 mmHg",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean pressure at or above 130 systolic or 80 diastolic mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3",
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "blood_pressure_threshold",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "category",
+    "variable_id": "study:nhanes:blood-pressure:age-20-plus:hypertension-130-80"
+  },
+  {
+    "age_scope_years": [
+      20,
+      80
+    ],
+    "categories": [
+      "Below 130/80 mmHg",
+      "130/80 to 139/89 mmHg",
+      "140/90 mmHg or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 2809
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 5842
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 2426
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 2384
+      }
+    },
+    "component": "BPXO",
+    "derived": "bp_category_3",
+    "endpoint": "age-20-plus:bp-category",
+    "fhir_branch": "CodeableConcept",
+    "label": "Three-level blood-pressure category",
+    "population": "age-20-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Three-level blood-pressure category using 130/80 and 140/90 mmHg thresholds",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3",
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "blood_pressure_threshold",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "category",
+    "variable_id": "study:nhanes:blood-pressure:age-20-plus:bp-category"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 871
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1487
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 706
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 721
+      }
+    },
+    "component": "BPXO",
+    "derived": "mean_systolic_mmhg",
+    "endpoint": "age-20-39:systolic-mean",
+    "fhir_branch": "Quantity",
+    "label": "Mean systolic blood pressure",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean systolic pressure across three oscillometric readings in mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_blood_pressure",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "mmHg",
+    "variable_id": "study:nhanes:blood-pressure:age-20-39:systolic-mean"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 871
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1487
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 706
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 721
+      }
+    },
+    "component": "BPXO",
+    "derived": "mean_diastolic_mmhg",
+    "endpoint": "age-20-39:diastolic-mean",
+    "fhir_branch": "Quantity",
+    "label": "Mean diastolic blood pressure",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean diastolic pressure across three oscillometric readings in mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_blood_pressure",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "mmHg",
+    "variable_id": "study:nhanes:blood-pressure:age-20-39:diastolic-mean"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 763
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1487
+        }
+      },
+      "prior_donor": {
+        "psus": 15,
+        "rows": 656
+      },
+      "tune": {
+        "psus": 15,
+        "rows": 676
+      }
+    },
+    "component": "BPXO",
+    "derived": "mean_pulse_bpm",
+    "endpoint": "age-20-39:pulse-mean",
+    "fhir_branch": "Quantity",
+    "label": "Mean pulse",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean pulse across three oscillometric readings in beats per minute",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOPLS1",
+      "BPXOPLS2",
+      "BPXOPLS3"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_blood_pressure",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "bpm",
+    "variable_id": "study:nhanes:blood-pressure:age-20-39:pulse-mean"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 871
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1487
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 706
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 721
+      }
+    },
+    "component": "BPXO",
+    "derived": "pulse_pressure_mmhg",
+    "endpoint": "age-20-39:pulse-pressure",
+    "fhir_branch": "Quantity",
+    "label": "Pulse pressure",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived mean systolic minus mean diastolic pulse pressure in mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3",
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_hemodynamics",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "mmHg",
+    "variable_id": "study:nhanes:blood-pressure:age-20-39:pulse-pressure"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 871
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1487
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 706
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 721
+      }
+    },
+    "component": "BPXO",
+    "derived": "mean_arterial_pressure_mmhg",
+    "endpoint": "age-20-39:mean-arterial-pressure",
+    "fhir_branch": "Quantity",
+    "label": "Mean arterial pressure",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived mean arterial pressure (SBP + 2 DBP) / 3 in mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3",
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_hemodynamics",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "mmHg",
+    "variable_id": "study:nhanes:blood-pressure:age-20-39:mean-arterial-pressure"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "Below 130 mmHg",
+      "130 mmHg or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 871
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1487
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 706
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 721
+      }
+    },
+    "component": "BPXO",
+    "derived": "systolic_ge_130",
+    "endpoint": "age-20-39:systolic-ge130",
+    "fhir_branch": "CodeableConcept",
+    "label": "Systolic at or above 130 mmHg",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean systolic pressure at or above 130 mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3"
+    ],
+    "status": "evaluated",
+    "study_role": "blood_pressure_threshold",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "category",
+    "variable_id": "study:nhanes:blood-pressure:age-20-39:systolic-ge130"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "Below 140 mmHg",
+      "140 mmHg or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 871
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1487
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 706
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 721
+      }
+    },
+    "component": "BPXO",
+    "derived": "systolic_ge_140",
+    "endpoint": "age-20-39:systolic-ge140",
+    "fhir_branch": "CodeableConcept",
+    "label": "Systolic at or above 140 mmHg",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean systolic pressure at or above 140 mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3"
+    ],
+    "status": "evaluated",
+    "study_role": "blood_pressure_threshold",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "category",
+    "variable_id": "study:nhanes:blood-pressure:age-20-39:systolic-ge140"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "Below 80 mmHg",
+      "80 mmHg or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 871
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1487
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 706
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 721
+      }
+    },
+    "component": "BPXO",
+    "derived": "diastolic_ge_80",
+    "endpoint": "age-20-39:diastolic-ge80",
+    "fhir_branch": "CodeableConcept",
+    "label": "Diastolic at or above 80 mmHg",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean diastolic pressure at or above 80 mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "blood_pressure_threshold",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "category",
+    "variable_id": "study:nhanes:blood-pressure:age-20-39:diastolic-ge80"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "Below 130/80 mmHg",
+      "130/80 mmHg or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 871
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1487
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 706
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 721
+      }
+    },
+    "component": "BPXO",
+    "derived": "hypertension_130_80",
+    "endpoint": "age-20-39:hypertension-130-80",
+    "fhir_branch": "CodeableConcept",
+    "label": "Pressure at or above 130/80 mmHg",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean pressure at or above 130 systolic or 80 diastolic mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3",
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "blood_pressure_threshold",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "category",
+    "variable_id": "study:nhanes:blood-pressure:age-20-39:hypertension-130-80"
+  },
+  {
+    "age_scope_years": [
+      20,
+      39
+    ],
+    "categories": [
+      "Below 130/80 mmHg",
+      "130/80 to 139/89 mmHg",
+      "140/90 mmHg or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 871
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1487
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 706
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 721
+      }
+    },
+    "component": "BPXO",
+    "derived": "bp_category_3",
+    "endpoint": "age-20-39:bp-category",
+    "fhir_branch": "CodeableConcept",
+    "label": "Three-level blood-pressure category",
+    "population": "age-20-39",
+    "predicate": "source-scoped-observation",
+    "scope": "Three-level blood-pressure category using 130/80 and 140/90 mmHg thresholds",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3",
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "blood_pressure_threshold",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "category",
+    "variable_id": "study:nhanes:blood-pressure:age-20-39:bp-category"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 940
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1680
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 797
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 797
+      }
+    },
+    "component": "BPXO",
+    "derived": "mean_systolic_mmhg",
+    "endpoint": "age-40-59:systolic-mean",
+    "fhir_branch": "Quantity",
+    "label": "Mean systolic blood pressure",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean systolic pressure across three oscillometric readings in mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_blood_pressure",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "mmHg",
+    "variable_id": "study:nhanes:blood-pressure:age-40-59:systolic-mean"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 940
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1680
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 797
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 797
+      }
+    },
+    "component": "BPXO",
+    "derived": "mean_diastolic_mmhg",
+    "endpoint": "age-40-59:diastolic-mean",
+    "fhir_branch": "Quantity",
+    "label": "Mean diastolic blood pressure",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean diastolic pressure across three oscillometric readings in mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_blood_pressure",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "mmHg",
+    "variable_id": "study:nhanes:blood-pressure:age-40-59:diastolic-mean"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 839
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1680
+        }
+      },
+      "prior_donor": {
+        "psus": 15,
+        "rows": 760
+      },
+      "tune": {
+        "psus": 15,
+        "rows": 759
+      }
+    },
+    "component": "BPXO",
+    "derived": "mean_pulse_bpm",
+    "endpoint": "age-40-59:pulse-mean",
+    "fhir_branch": "Quantity",
+    "label": "Mean pulse",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean pulse across three oscillometric readings in beats per minute",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOPLS1",
+      "BPXOPLS2",
+      "BPXOPLS3"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_blood_pressure",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "bpm",
+    "variable_id": "study:nhanes:blood-pressure:age-40-59:pulse-mean"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 940
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1680
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 797
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 797
+      }
+    },
+    "component": "BPXO",
+    "derived": "pulse_pressure_mmhg",
+    "endpoint": "age-40-59:pulse-pressure",
+    "fhir_branch": "Quantity",
+    "label": "Pulse pressure",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived mean systolic minus mean diastolic pulse pressure in mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3",
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_hemodynamics",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "mmHg",
+    "variable_id": "study:nhanes:blood-pressure:age-40-59:pulse-pressure"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 940
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1680
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 797
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 797
+      }
+    },
+    "component": "BPXO",
+    "derived": "mean_arterial_pressure_mmhg",
+    "endpoint": "age-40-59:mean-arterial-pressure",
+    "fhir_branch": "Quantity",
+    "label": "Mean arterial pressure",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived mean arterial pressure (SBP + 2 DBP) / 3 in mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3",
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_hemodynamics",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "mmHg",
+    "variable_id": "study:nhanes:blood-pressure:age-40-59:mean-arterial-pressure"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Below 130 mmHg",
+      "130 mmHg or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 940
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1680
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 797
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 797
+      }
+    },
+    "component": "BPXO",
+    "derived": "systolic_ge_130",
+    "endpoint": "age-40-59:systolic-ge130",
+    "fhir_branch": "CodeableConcept",
+    "label": "Systolic at or above 130 mmHg",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean systolic pressure at or above 130 mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3"
+    ],
+    "status": "evaluated",
+    "study_role": "blood_pressure_threshold",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "category",
+    "variable_id": "study:nhanes:blood-pressure:age-40-59:systolic-ge130"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Below 140 mmHg",
+      "140 mmHg or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 940
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1680
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 797
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 797
+      }
+    },
+    "component": "BPXO",
+    "derived": "systolic_ge_140",
+    "endpoint": "age-40-59:systolic-ge140",
+    "fhir_branch": "CodeableConcept",
+    "label": "Systolic at or above 140 mmHg",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean systolic pressure at or above 140 mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3"
+    ],
+    "status": "evaluated",
+    "study_role": "blood_pressure_threshold",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "category",
+    "variable_id": "study:nhanes:blood-pressure:age-40-59:systolic-ge140"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Below 80 mmHg",
+      "80 mmHg or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 940
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1680
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 797
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 797
+      }
+    },
+    "component": "BPXO",
+    "derived": "diastolic_ge_80",
+    "endpoint": "age-40-59:diastolic-ge80",
+    "fhir_branch": "CodeableConcept",
+    "label": "Diastolic at or above 80 mmHg",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean diastolic pressure at or above 80 mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "blood_pressure_threshold",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "category",
+    "variable_id": "study:nhanes:blood-pressure:age-40-59:diastolic-ge80"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Below 130/80 mmHg",
+      "130/80 mmHg or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 940
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1680
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 797
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 797
+      }
+    },
+    "component": "BPXO",
+    "derived": "hypertension_130_80",
+    "endpoint": "age-40-59:hypertension-130-80",
+    "fhir_branch": "CodeableConcept",
+    "label": "Pressure at or above 130/80 mmHg",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean pressure at or above 130 systolic or 80 diastolic mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3",
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "blood_pressure_threshold",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "category",
+    "variable_id": "study:nhanes:blood-pressure:age-40-59:hypertension-130-80"
+  },
+  {
+    "age_scope_years": [
+      40,
+      59
+    ],
+    "categories": [
+      "Below 130/80 mmHg",
+      "130/80 to 139/89 mmHg",
+      "140/90 mmHg or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 940
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 1680
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 797
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 797
+      }
+    },
+    "component": "BPXO",
+    "derived": "bp_category_3",
+    "endpoint": "age-40-59:bp-category",
+    "fhir_branch": "CodeableConcept",
+    "label": "Three-level blood-pressure category",
+    "population": "age-40-59",
+    "predicate": "source-scoped-observation",
+    "scope": "Three-level blood-pressure category using 130/80 and 140/90 mmHg thresholds",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3",
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "blood_pressure_threshold",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "category",
+    "variable_id": "study:nhanes:blood-pressure:age-40-59:bp-category"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 998
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2675
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 923
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 866
+      }
+    },
+    "component": "BPXO",
+    "derived": "mean_systolic_mmhg",
+    "endpoint": "age-60-plus:systolic-mean",
+    "fhir_branch": "Quantity",
+    "label": "Mean systolic blood pressure",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean systolic pressure across three oscillometric readings in mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_blood_pressure",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "mmHg",
+    "variable_id": "study:nhanes:blood-pressure:age-60-plus:systolic-mean"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 998
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2675
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 923
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 866
+      }
+    },
+    "component": "BPXO",
+    "derived": "mean_diastolic_mmhg",
+    "endpoint": "age-60-plus:diastolic-mean",
+    "fhir_branch": "Quantity",
+    "label": "Mean diastolic blood pressure",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean diastolic pressure across three oscillometric readings in mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_blood_pressure",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "mmHg",
+    "variable_id": "study:nhanes:blood-pressure:age-60-plus:diastolic-mean"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 844
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2675
+        }
+      },
+      "prior_donor": {
+        "psus": 15,
+        "rows": 840
+      },
+      "tune": {
+        "psus": 15,
+        "rows": 818
+      }
+    },
+    "component": "BPXO",
+    "derived": "mean_pulse_bpm",
+    "endpoint": "age-60-plus:pulse-mean",
+    "fhir_branch": "Quantity",
+    "label": "Mean pulse",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean pulse across three oscillometric readings in beats per minute",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOPLS1",
+      "BPXOPLS2",
+      "BPXOPLS3"
+    ],
+    "status": "evaluated",
+    "study_role": "measured_blood_pressure",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "bpm",
+    "variable_id": "study:nhanes:blood-pressure:age-60-plus:pulse-mean"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 998
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2675
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 923
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 866
+      }
+    },
+    "component": "BPXO",
+    "derived": "pulse_pressure_mmhg",
+    "endpoint": "age-60-plus:pulse-pressure",
+    "fhir_branch": "Quantity",
+    "label": "Pulse pressure",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived mean systolic minus mean diastolic pulse pressure in mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3",
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_hemodynamics",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "mmHg",
+    "variable_id": "study:nhanes:blood-pressure:age-60-plus:pulse-pressure"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 998
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2675
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 923
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 866
+      }
+    },
+    "component": "BPXO",
+    "derived": "mean_arterial_pressure_mmhg",
+    "endpoint": "age-60-plus:mean-arterial-pressure",
+    "fhir_branch": "Quantity",
+    "label": "Mean arterial pressure",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Derived mean arterial pressure (SBP + 2 DBP) / 3 in mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3",
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "derived_hemodynamics",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "mmHg",
+    "variable_id": "study:nhanes:blood-pressure:age-60-plus:mean-arterial-pressure"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Below 130 mmHg",
+      "130 mmHg or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 998
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2675
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 923
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 866
+      }
+    },
+    "component": "BPXO",
+    "derived": "systolic_ge_130",
+    "endpoint": "age-60-plus:systolic-ge130",
+    "fhir_branch": "CodeableConcept",
+    "label": "Systolic at or above 130 mmHg",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean systolic pressure at or above 130 mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3"
+    ],
+    "status": "evaluated",
+    "study_role": "blood_pressure_threshold",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "category",
+    "variable_id": "study:nhanes:blood-pressure:age-60-plus:systolic-ge130"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Below 140 mmHg",
+      "140 mmHg or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 998
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2675
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 923
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 866
+      }
+    },
+    "component": "BPXO",
+    "derived": "systolic_ge_140",
+    "endpoint": "age-60-plus:systolic-ge140",
+    "fhir_branch": "CodeableConcept",
+    "label": "Systolic at or above 140 mmHg",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean systolic pressure at or above 140 mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3"
+    ],
+    "status": "evaluated",
+    "study_role": "blood_pressure_threshold",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "category",
+    "variable_id": "study:nhanes:blood-pressure:age-60-plus:systolic-ge140"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Below 80 mmHg",
+      "80 mmHg or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 998
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2675
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 923
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 866
+      }
+    },
+    "component": "BPXO",
+    "derived": "diastolic_ge_80",
+    "endpoint": "age-60-plus:diastolic-ge80",
+    "fhir_branch": "CodeableConcept",
+    "label": "Diastolic at or above 80 mmHg",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean diastolic pressure at or above 80 mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "blood_pressure_threshold",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "category",
+    "variable_id": "study:nhanes:blood-pressure:age-60-plus:diastolic-ge80"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Below 130/80 mmHg",
+      "130/80 mmHg or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 998
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2675
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 923
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 866
+      }
+    },
+    "component": "BPXO",
+    "derived": "hypertension_130_80",
+    "endpoint": "age-60-plus:hypertension-130-80",
+    "fhir_branch": "CodeableConcept",
+    "label": "Pressure at or above 130/80 mmHg",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Mean pressure at or above 130 systolic or 80 diastolic mmHg",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3",
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "blood_pressure_threshold",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "category",
+    "variable_id": "study:nhanes:blood-pressure:age-60-plus:hypertension-130-80"
+  },
+  {
+    "age_scope_years": [
+      60,
+      80
+    ],
+    "categories": [
+      "Below 130/80 mmHg",
+      "130/80 to 139/89 mmHg",
+      "140/90 mmHg or higher"
+    ],
+    "cohorts": {
+      "fit": {
+        "psus": 17,
+        "rows": 998
+      },
+      "heldout": {
+        "L": {
+          "psus": 30,
+          "rows": 2675
+        }
+      },
+      "prior_donor": {
+        "psus": 16,
+        "rows": 923
+      },
+      "tune": {
+        "psus": 16,
+        "rows": 866
+      }
+    },
+    "component": "BPXO",
+    "derived": "bp_category_3",
+    "endpoint": "age-60-plus:bp-category",
+    "fhir_branch": "CodeableConcept",
+    "label": "Three-level blood-pressure category",
+    "population": "age-60-plus",
+    "predicate": "source-scoped-observation",
+    "scope": "Three-level blood-pressure category using 130/80 and 140/90 mmHg thresholds",
+    "source_codes": [],
+    "source_cycles": [
+      "P",
+      "L"
+    ],
+    "source_fields": [
+      "BPXOSY1",
+      "BPXOSY2",
+      "BPXOSY3",
+      "BPXODI1",
+      "BPXODI2",
+      "BPXODI3"
+    ],
+    "status": "evaluated",
+    "study_role": "blood_pressure_threshold",
+    "study_title": "NHANES Oscillometric Blood Pressure and Pulse",
+    "unit": "category",
+    "variable_id": "study:nhanes:blood-pressure:age-60-plus:bp-category"
+  }
+]

@@ -1,0 +1,5349 @@
+{
+  "cycles": {
+    "L": "August 2021\u2013August 2023",
+    "P": "2017\u2013March 2020 pre-pandemic"
+  },
+  "endpoints": {
+    "age-20-39:kiq005-any-leakage": {
+      "age_scope_years": [
+        20,
+        39
+      ],
+      "bands": {
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.3898942650110596,
+                  "high95": 0.4966196996395579,
+                  "low95": 0.27447306019923723
+                },
+                "multicategory_brier": 0.22215940575240758,
+                "observed_weighted_category_frequencies": [
+                  0.8760030686122121,
+                  0.12399693138778804
+                ],
+                "participant_roster_sha256": "65c07b2c57d7ce9a16a80569f59aa794de13ea7b36225341d35f3491ad81fa76",
+                "predicted_category_probabilities": [
+                  0.9255813953488372,
+                  0.07441860465116279
+                ],
+                "psus": 30,
+                "rows": 345
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.38772864392169837,
+                  "high95": 0.4925440330933506,
+                  "low95": 0.2743731111649199
+                },
+                "multicategory_brier": 0.22155128290634524,
+                "observed_weighted_category_frequencies": [
+                  0.8760030686122121,
+                  0.12399693138778804
+                ],
+                "participant_roster_sha256": "65c07b2c57d7ce9a16a80569f59aa794de13ea7b36225341d35f3491ad81fa76",
+                "predicted_category_probabilities": [
+                  0.9224137253515039,
+                  0.07758627464849613
+                ],
+                "psus": 30,
+                "rows": 345
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.002165621089361372,
+                "high95": -9.994903431737731e-05,
+                "low95": -0.004075666546207376
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-39.kiq005-any-leakage.age1-sex1.direct",
+            "age-20-39.kiq005-any-leakage.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 4,
+          "tuning_losses": {
+            "0": 0.2783099745653916,
+            "16": 0.27840078600373075,
+            "4": 0.27814135698098685,
+            "64": 0.28459485373714083
+          }
+        }
+      },
+      "categories": [
+        "Never",
+        "Any leakage"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 880
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1333
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 765
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 765
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "any_urinary_leakage",
+      "endpoint": "age-20-39:kiq005-any-leakage",
+      "label": "Any urinary leakage",
+      "models": [
+        "age-20-39.kiq005-any-leakage.pooled",
+        "age-20-39.kiq005-any-leakage.age1-sex1.direct",
+        "age-20-39.kiq005-any-leakage.age1-sex1.borrowed"
+      ],
+      "population": "age-20-39",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported any urinary leakage frequency",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.5178903184266053,
+            "high95": 0.5626531922699131,
+            "low95": 0.4755204310152891
+          },
+          "multicategory_brier": 0.3350578476234216,
+          "observed_weighted_category_frequencies": [
+            0.7876354398769299,
+            0.2123645601230694
+          ],
+          "participant_roster_sha256": "e548b6b288d824f2a6136af8482033063c31d7a86aa45a25c2615d6d6458e2b7",
+          "predicted_category_probabilities": [
+            0.8038548752834467,
+            0.1961451247165533
+          ],
+          "psus": 30,
+          "rows": 1333
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ005"
+      ],
+      "status": "evaluated",
+      "study_role": "urinary_leakage",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-20-39:kiq005-any-leakage"
+    },
+    "age-20-39:kiq005-frequency": {
+      "age_scope_years": [
+        20,
+        39
+      ],
+      "bands": {
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.5402033817819639,
+                  "high95": 0.715219525643175,
+                  "low95": 0.36122741504544736
+                },
+                "multicategory_brier": 0.22954605331206715,
+                "observed_weighted_category_frequencies": [
+                  0.8760030686122121,
+                  0.053756889413727645,
+                  0.034468086069652376,
+                  0.024345629099184023,
+                  0.01142632680522399
+                ],
+                "participant_roster_sha256": "65c07b2c57d7ce9a16a80569f59aa794de13ea7b36225341d35f3491ad81fa76",
+                "predicted_category_probabilities": [
+                  0.9128440366972478,
+                  0.04128440366972477,
+                  0.022935779816513763,
+                  0.01834862385321101,
+                  0.0045871559633027525
+                ],
+                "psus": 30,
+                "rows": 345
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.5388065840309751,
+                  "high95": 0.712381317170119,
+                  "low95": 0.36128694973414954
+                },
+                "multicategory_brier": 0.22927190249527285,
+                "observed_weighted_category_frequencies": [
+                  0.8760030686122121,
+                  0.053756889413727645,
+                  0.034468086069652376,
+                  0.024345629099184023,
+                  0.01142632680522399
+                ],
+                "participant_roster_sha256": "65c07b2c57d7ce9a16a80569f59aa794de13ea7b36225341d35f3491ad81fa76",
+                "predicted_category_probabilities": [
+                  0.9098790571393313,
+                  0.042916203875107986,
+                  0.023941749969147233,
+                  0.018449956806121194,
+                  0.004813032210292486
+                ],
+                "psus": 30,
+                "rows": 345
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0013967977509887347,
+                "high95": 0.00025549593760949846,
+                "low95": -0.003197739905546067
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-39.kiq005-frequency.age1-sex1.direct",
+            "age-20-39.kiq005-frequency.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 4,
+          "tuning_losses": {
+            "0": 0.3406372167736002,
+            "16": 0.3408453122532418,
+            "4": 0.3405220923976935,
+            "64": 0.34670707734725653
+          }
+        }
+      },
+      "categories": [
+        "Never",
+        "Less than once a month",
+        "A few times a month",
+        "A few times a week",
+        "Every day and/or night"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 880
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1333
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 765
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 765
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "urinary_leakage_frequency",
+      "endpoint": "age-20-39:kiq005-frequency",
+      "label": "Urinary leakage frequency",
+      "models": [
+        "age-20-39.kiq005-frequency.pooled",
+        "age-20-39.kiq005-frequency.age1-sex1.direct",
+        "age-20-39.kiq005-frequency.age1-sex1.borrowed"
+      ],
+      "population": "age-20-39",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported five-level urinary leakage frequency",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.7802310490165004,
+            "high95": 0.8534658960933682,
+            "low95": 0.705261639473859
+          },
+          "multicategory_brier": 0.36526913604249533,
+          "observed_weighted_category_frequencies": [
+            0.7876354398769299,
+            0.09645141678452507,
+            0.059058808515240466,
+            0.04295167188832413,
+            0.013902662934979767
+          ],
+          "participant_roster_sha256": "e548b6b288d824f2a6136af8482033063c31d7a86aa45a25c2615d6d6458e2b7",
+          "predicted_category_probabilities": [
+            0.8011299435028248,
+            0.096045197740113,
+            0.05649717514124294,
+            0.027118644067796613,
+            0.0192090395480226
+          ],
+          "psus": 30,
+          "rows": 1333
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ005"
+      ],
+      "status": "evaluated",
+      "study_role": "leakage_frequency",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-20-39:kiq005-frequency"
+    },
+    "age-20-39:kiq010-amount": {
+      "age_scope_years": [
+        20,
+        39
+      ],
+      "categories": [
+        "Drops",
+        "Small splashes",
+        "More"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 172
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 316
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 159
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 149
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "urinary_leakage_amount",
+      "endpoint": "age-20-39:kiq010-amount",
+      "label": "Amount of urine lost per episode",
+      "population": "age-20-39",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported three-level amount of urine lost per episode",
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ010"
+      ],
+      "status": "insufficient_training_or_tuning_support",
+      "study_role": "leakage_amount",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-20-39:kiq010-amount"
+    },
+    "age-20-39:kiq022-kidney-disease": {
+      "age_scope_years": [
+        20,
+        39
+      ],
+      "bands": {
+        "age0-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.05809724687745166,
+                  "high95": 0.11942559501853092,
+                  "low95": 0.008620743043906975
+                },
+                "multicategory_brier": 0.02062508191706574,
+                "observed_weighted_category_frequencies": [
+                  0.9895822940551783,
+                  0.010417705944820567
+                ],
+                "participant_roster_sha256": "c5242a13d8ffe3c872010818279ccb3467929485d759b3d249f7dbeb20b42af4",
+                "predicted_category_probabilities": [
+                  0.9914163090128756,
+                  0.008583690987124463
+                ],
+                "psus": 30,
+                "rows": 364
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.05794717638715196,
+                  "high95": 0.11782849241430321,
+                  "low95": 0.009638062383956654
+                },
+                "multicategory_brier": 0.020619719051832047,
+                "observed_weighted_category_frequencies": [
+                  0.9895822940551783,
+                  0.010417705944820567
+                ],
+                "participant_roster_sha256": "c5242a13d8ffe3c872010818279ccb3467929485d759b3d249f7dbeb20b42af4",
+                "predicted_category_probabilities": [
+                  0.9904082348812725,
+                  0.009591765118727336
+                ],
+                "psus": 30,
+                "rows": 364
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.00015007049029968142,
+                "high95": 0.0010173193400496786,
+                "low95": -0.001597102604227683
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-39.kiq022-kidney-disease.age0-sex2.direct",
+            "age-20-39.kiq022-kidney-disease.age0-sex2.borrowed"
+          ],
+          "selected_prior_mass": 16,
+          "tuning_losses": {
+            "0": 0.057716807621735255,
+            "16": 0.057575713532025195,
+            "4": 0.05766709144571081,
+            "64": 0.0576644660826895
+          }
+        },
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.054250489708479545,
+                  "high95": 0.09653753509912731,
+                  "low95": 0.02118761058563455
+                },
+                "multicategory_brier": 0.01903927309156141,
+                "observed_weighted_category_frequencies": [
+                  0.9903887576885542,
+                  0.009611242311446598
+                ],
+                "participant_roster_sha256": "e8e7d434f35913e3bd30ce0c9b37c2eebb0fbf3b5929a2de48baef27f60eb66f",
+                "predicted_category_probabilities": [
+                  0.9912663755458515,
+                  0.008733624454148471
+                ],
+                "psus": 30,
+                "rows": 389
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.05425532803020417,
+                  "high95": 0.09479651657840626,
+                  "low95": 0.022557478154835036
+                },
+                "multicategory_brier": 0.019039679596025448,
+                "observed_weighted_category_frequencies": [
+                  0.9903887576885542,
+                  0.009611242311446598
+                ],
+                "participant_roster_sha256": "e8e7d434f35913e3bd30ce0c9b37c2eebb0fbf3b5929a2de48baef27f60eb66f",
+                "predicted_category_probabilities": [
+                  0.9894021142192765,
+                  0.010597885780723421
+                ],
+                "psus": 30,
+                "rows": 389
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 4.8383217246182065e-06,
+                "high95": 0.0013698675692004805,
+                "low95": -0.0017410185207210672
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-39.kiq022-kidney-disease.age1-sex1.direct",
+            "age-20-39.kiq022-kidney-disease.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.06055679966363902,
+            "16": 0.06043603055356089,
+            "4": 0.06052092439716463,
+            "64": 0.06030127658427521
+          }
+        }
+      },
+      "categories": [
+        "No",
+        "Yes"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 944
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1558
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 832
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 818
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "kidney_disease_report",
+      "endpoint": "age-20-39:kiq022-kidney-disease",
+      "label": "Ever told weak or failing kidneys",
+      "models": [
+        "age-20-39.kiq022-kidney-disease.pooled",
+        "age-20-39.kiq022-kidney-disease.age0-sex2.direct",
+        "age-20-39.kiq022-kidney-disease.age0-sex2.borrowed",
+        "age-20-39.kiq022-kidney-disease.age1-sex1.direct",
+        "age-20-39.kiq022-kidney-disease.age1-sex1.borrowed"
+      ],
+      "population": "age-20-39",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported ever being told of weak or failing kidneys",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.05486841294361012,
+            "high95": 0.08699027976580684,
+            "low95": 0.027332679567285422
+          },
+          "multicategory_brier": 0.01930508678511863,
+          "observed_weighted_category_frequencies": [
+            0.9902531341208216,
+            0.009746865879177087
+          ],
+          "participant_roster_sha256": "6195f9c1a690ba844264f3b6a06087a1b39aeadf881f88ba62b8152c50b72723",
+          "predicted_category_probabilities": [
+            0.9894291754756871,
+            0.010570824524312896
+          ],
+          "psus": 30,
+          "rows": 1558
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ022"
+      ],
+      "status": "evaluated",
+      "study_role": "kidney_condition_report",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-20-39:kiq022-kidney-disease"
+    },
+    "age-20-39:kiq025-dialysis": {
+      "age_scope_years": [
+        20,
+        39
+      ],
+      "categories": [
+        "No",
+        "Yes"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 6,
+          "rows": 9
+        },
+        "heldout": {
+          "L": {
+            "psus": 15,
+            "rows": 18
+          }
+        },
+        "prior_donor": {
+          "psus": 11,
+          "rows": 17
+        },
+        "tune": {
+          "psus": 7,
+          "rows": 7
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "dialysis_report",
+      "endpoint": "age-20-39:kiq025-dialysis",
+      "label": "Dialysis in past 12 months",
+      "population": "age-20-39",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported dialysis in the past 12 months",
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ025"
+      ],
+      "status": "insufficient_training_or_tuning_support",
+      "study_role": "dialysis_report",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-20-39:kiq025-dialysis"
+    },
+    "age-20-39:kiq042-stress-leakage": {
+      "age_scope_years": [
+        20,
+        39
+      ],
+      "bands": {},
+      "categories": [
+        "No",
+        "Yes"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 880
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1333
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 765
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 765
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "stress_urinary_leakage",
+      "endpoint": "age-20-39:kiq042-stress-leakage",
+      "label": "Leakage with physical activity",
+      "models": [
+        "age-20-39.kiq042-stress-leakage.pooled"
+      ],
+      "population": "age-20-39",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported leakage with physical activity, coughing or exercise",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.5271846981548367,
+            "high95": 0.5837929684518536,
+            "low95": 0.4804127813572453
+          },
+          "multicategory_brier": 0.34183674334426234,
+          "observed_weighted_category_frequencies": [
+            0.7843590494994966,
+            0.21564095050050172
+          ],
+          "participant_roster_sha256": "dec9ecc5cfad6dd923fd6de9e95a9e512afccf5b94c720234b9131badbcc8472",
+          "predicted_category_probabilities": [
+            0.826530612244898,
+            0.17346938775510204
+          ],
+          "psus": 30,
+          "rows": 1333
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ042"
+      ],
+      "status": "evaluated",
+      "study_role": "stress_leakage",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-20-39:kiq042-stress-leakage"
+    },
+    "age-20-39:kiq044-urge-leakage": {
+      "age_scope_years": [
+        20,
+        39
+      ],
+      "bands": {
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.3331947267643601,
+                  "high95": 0.4203058541383678,
+                  "low95": 0.24109030692606936
+                },
+                "multicategory_brier": 0.18087816508002896,
+                "observed_weighted_category_frequencies": [
+                  0.9012785384419304,
+                  0.09872146155806988
+                ],
+                "participant_roster_sha256": "65c07b2c57d7ce9a16a80569f59aa794de13ea7b36225341d35f3491ad81fa76",
+                "predicted_category_probabilities": [
+                  0.9395348837209302,
+                  0.06046511627906977
+                ],
+                "psus": 30,
+                "rows": 345
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.3307625118679882,
+                  "high95": 0.4157469745171038,
+                  "low95": 0.24090665919420862
+                },
+                "multicategory_brier": 0.18030923368795218,
+                "observed_weighted_category_frequencies": [
+                  0.9012785384419304,
+                  0.09872146155806988
+                ],
+                "participant_roster_sha256": "65c07b2c57d7ce9a16a80569f59aa794de13ea7b36225341d35f3491ad81fa76",
+                "predicted_category_probabilities": [
+                  0.9356163056679407,
+                  0.06438369433205922
+                ],
+                "psus": 30,
+                "rows": 345
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0024322148963719513,
+                "high95": -0.00018364773186075006,
+                "low95": -0.004558879621264072
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-39.kiq044-urge-leakage.age1-sex1.direct",
+            "age-20-39.kiq044-urge-leakage.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 16,
+          "tuning_losses": {
+            "0": 0.24524451117422688,
+            "16": 0.24495944586345422,
+            "4": 0.24514198933859238,
+            "64": 0.24526475429841807
+          }
+        },
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.5727341211033133,
+                  "high95": 0.6429817381227572,
+                  "low95": 0.5111113001754283
+                },
+                "multicategory_brier": 0.38295202361975794,
+                "observed_weighted_category_frequencies": [
+                  0.74670663026204,
+                  0.2532933697379598
+                ],
+                "participant_roster_sha256": "b977dd66d72fed9f0e9149432be7e4dc9cee7b7fbf94e2ddfc2227e3b591b587",
+                "predicted_category_probabilities": [
+                  0.7950819672131147,
+                  0.20491803278688525
+                ],
+                "psus": 30,
+                "rows": 416
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.5823947154225335,
+                  "high95": 0.6608616686939385,
+                  "low95": 0.5135617042064783
+                },
+                "multicategory_brier": 0.3889345867697282,
+                "observed_weighted_category_frequencies": [
+                  0.74670663026204,
+                  0.2532933697379598
+                ],
+                "participant_roster_sha256": "b977dd66d72fed9f0e9149432be7e4dc9cee7b7fbf94e2ddfc2227e3b591b587",
+                "predicted_category_probabilities": [
+                  0.8197234420256003,
+                  0.1802765579743997
+                ],
+                "psus": 30,
+                "rows": 416
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.009660594319220096,
+                "high95": 0.01787993057118129,
+                "low95": 0.0024504040310500894
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-39.kiq044-urge-leakage.age1-sex2.direct",
+            "age-20-39.kiq044-urge-leakage.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.44181208810654604,
+            "16": 0.439790874405012,
+            "4": 0.441255702911425,
+            "64": 0.43615412419349275
+          }
+        }
+      },
+      "categories": [
+        "No",
+        "Yes"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 880
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1332
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 765
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 764
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "urge_urinary_leakage",
+      "endpoint": "age-20-39:kiq044-urge-leakage",
+      "label": "Leakage with urge before reaching toilet",
+      "models": [
+        "age-20-39.kiq044-urge-leakage.pooled",
+        "age-20-39.kiq044-urge-leakage.age1-sex1.direct",
+        "age-20-39.kiq044-urge-leakage.age1-sex1.borrowed",
+        "age-20-39.kiq044-urge-leakage.age1-sex2.direct",
+        "age-20-39.kiq044-urge-leakage.age1-sex2.borrowed"
+      ],
+      "population": "age-20-39",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported leakage with urge or pressure before reaching the toilet",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.4392574962756206,
+            "high95": 0.4898331869970976,
+            "low95": 0.3931961563360095
+          },
+          "multicategory_brier": 0.26653207703701687,
+          "observed_weighted_category_frequencies": [
+            0.8434731731291277,
+            0.15652682687087066
+          ],
+          "participant_roster_sha256": "738400e3e03703b3d341658bc7de23345b83881b1316299588e0739cb463e71d",
+          "predicted_category_probabilities": [
+            0.8786848072562359,
+            0.12131519274376418
+          ],
+          "psus": 30,
+          "rows": 1332
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ044"
+      ],
+      "status": "evaluated",
+      "study_role": "urge_leakage",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-20-39:kiq044-urge-leakage"
+    },
+    "age-20-39:kiq052-activity-impact": {
+      "age_scope_years": [
+        20,
+        39
+      ],
+      "bands": {
+        "age0-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.6812448468664253,
+                  "high95": 0.8353353470780573,
+                  "low95": 0.5292075367197424
+                },
+                "multicategory_brier": 0.47965756242086205,
+                "observed_weighted_category_frequencies": [
+                  0.6585206899196838,
+                  0.34147931008031635
+                ],
+                "participant_roster_sha256": "1be81ee3380771f7cc749dd5171110ddb7500b90a2bffa15042462ffdbe05aaf",
+                "predicted_category_probabilities": [
+                  0.7808219178082192,
+                  0.2191780821917808
+                ],
+                "psus": 29,
+                "rows": 118
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.6849717340863684,
+                  "high95": 0.842683008511679,
+                  "low95": 0.5293618949950715
+                },
+                "multicategory_brier": 0.4821872847556828,
+                "observed_weighted_category_frequencies": [
+                  0.6585206899196838,
+                  0.34147931008031635
+                ],
+                "participant_roster_sha256": "1be81ee3380771f7cc749dd5171110ddb7500b90a2bffa15042462ffdbe05aaf",
+                "predicted_category_probabilities": [
+                  0.7858880778588807,
+                  0.21411192214111924
+                ],
+                "psus": 29,
+                "rows": 118
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.003726887219943286,
+                "high95": 0.007347661433621667,
+                "low95": 0.00015435827532912146
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-39.kiq052-activity-impact.age0-sex2.direct",
+            "age-20-39.kiq052-activity-impact.age0-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.4978186413350443,
+            "16": 0.49757749109613947,
+            "4": 0.4977468307170304,
+            "64": 0.49723543238300594
+          }
+        }
+      },
+      "categories": [
+        "Not at all",
+        "Any activity impact"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 225
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 408
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 191
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 211
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "urinary_activity_impact",
+      "endpoint": "age-20-39:kiq052-activity-impact",
+      "label": "Leakage effect on daily activities",
+      "models": [
+        "age-20-39.kiq052-activity-impact.pooled",
+        "age-20-39.kiq052-activity-impact.age0-sex2.direct",
+        "age-20-39.kiq052-activity-impact.age0-sex2.borrowed"
+      ],
+      "population": "age-20-39",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported any effect of urinary leakage on day-to-day activities",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.678727162469417,
+            "high95": 0.7474205275171869,
+            "low95": 0.612394933948793
+          },
+          "multicategory_brier": 0.4723043328301897,
+          "observed_weighted_category_frequencies": [
+            0.6775803735681749,
+            0.3224196264318247
+          ],
+          "participant_roster_sha256": "eb686874ce614af4c8511bd83e6e97bc6517a7ccc86c108bb6c49db25b4a2014",
+          "predicted_category_probabilities": [
+            0.8105726872246697,
+            0.18942731277533043
+          ],
+          "psus": 30,
+          "rows": 408
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ052"
+      ],
+      "status": "evaluated",
+      "study_role": "activity_impact",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-20-39:kiq052-activity-impact"
+    },
+    "age-20-plus:kiq005-any-leakage": {
+      "age_scope_years": [
+        20,
+        80
+      ],
+      "bands": {
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.6405974387450057,
+                  "high95": 0.65007301710761,
+                  "low95": 0.6318822227744283
+                },
+                "multicategory_brier": 0.44806190813781366,
+                "observed_weighted_category_frequencies": [
+                  0.32347399690360573,
+                  0.6765260030963939
+                ],
+                "participant_roster_sha256": "355d4ab44b20f0bce098888ee60afcf7fc39dfdd5205c7bf65bee69aac51bde7",
+                "predicted_category_probabilities": [
+                  0.3955321944809461,
+                  0.6044678055190539
+                ],
+                "psus": 30,
+                "rows": 1744
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.6495017130376463,
+                  "high95": 0.6566288432246541,
+                  "low95": 0.6429464953555958
+                },
+                "multicategory_brier": 0.45666816170691715,
+                "observed_weighted_category_frequencies": [
+                  0.32347399690360573,
+                  0.6765260030963939
+                ],
+                "participant_roster_sha256": "355d4ab44b20f0bce098888ee60afcf7fc39dfdd5205c7bf65bee69aac51bde7",
+                "predicted_category_probabilities": [
+                  0.42091890761035744,
+                  0.5790810923896426
+                ],
+                "psus": 30,
+                "rows": 1744
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.008904274292640447,
+                "high95": 0.01106427258116766,
+                "low95": 0.006555826117044106
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.kiq005-any-leakage.age1-sex2.direct",
+            "age-20-plus.kiq005-any-leakage.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.6811031238073318,
+            "16": 0.6805387369556531,
+            "4": 0.6809415516329965,
+            "64": 0.6799683800531883
+          }
+        }
+      },
+      "categories": [
+        "Never",
+        "Any leakage"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 2846
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 5203
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 2594
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 2516
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "any_urinary_leakage",
+      "endpoint": "age-20-plus:kiq005-any-leakage",
+      "label": "Any urinary leakage",
+      "models": [
+        "age-20-plus.kiq005-any-leakage.pooled",
+        "age-20-plus.kiq005-any-leakage.age1-sex2.direct",
+        "age-20-plus.kiq005-any-leakage.age1-sex2.borrowed"
+      ],
+      "population": "age-20-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported any urinary leakage frequency",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.6742113340304638,
+            "high95": 0.6849130572466702,
+            "low95": 0.6620682091433174
+          },
+          "multicategory_brier": 0.4810482411726842,
+          "observed_weighted_category_frequencies": [
+            0.6035080551378006,
+            0.3964919448622006
+          ],
+          "participant_roster_sha256": "5d491cc8c9ae4e4768ea85cbf8ded5f753f48289d92db0b872010c772763fd05",
+          "predicted_category_probabilities": [
+            0.6386938202247191,
+            0.3613061797752809
+          ],
+          "psus": 30,
+          "rows": 5203
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ005"
+      ],
+      "status": "evaluated",
+      "study_role": "urinary_leakage",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-20-plus:kiq005-any-leakage"
+    },
+    "age-20-plus:kiq005-frequency": {
+      "age_scope_years": [
+        20,
+        80
+      ],
+      "bands": {
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 1.2305200256134434,
+                  "high95": 1.2944924386051302,
+                  "low95": 1.1710248145350148
+                },
+                "multicategory_brier": 0.6033892702306977,
+                "observed_weighted_category_frequencies": [
+                  0.601851530601224,
+                  0.14839969208909592,
+                  0.10835973941754673,
+                  0.08147552364512901,
+                  0.05991351424700458
+                ],
+                "participant_roster_sha256": "c3840ba2b58a73805bd55de403286293e92580db614fc6f775ec544939a33e00",
+                "predicted_category_probabilities": [
+                  0.6717752234993615,
+                  0.0842911877394636,
+                  0.10855683269476374,
+                  0.06130268199233717,
+                  0.07407407407407408
+                ],
+                "psus": 30,
+                "rows": 1456
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 1.2279891270008316,
+                  "high95": 1.2911094466564539,
+                  "low95": 1.1695758374500644
+                },
+                "multicategory_brier": 0.6025275922505714,
+                "observed_weighted_category_frequencies": [
+                  0.601851530601224,
+                  0.14839969208909592,
+                  0.10835973941754673,
+                  0.08147552364512901,
+                  0.05991351424700458
+                ],
+                "participant_roster_sha256": "c3840ba2b58a73805bd55de403286293e92580db614fc6f775ec544939a33e00",
+                "predicted_category_probabilities": [
+                  0.6680814390825898,
+                  0.08704835632338509,
+                  0.10780665441194784,
+                  0.0622101335565087,
+                  0.07485341662556852
+                ],
+                "psus": 30,
+                "rows": 1456
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0025308986126120173,
+                "high95": -0.0017061690334822068,
+                "low95": -0.003334725789268881
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.kiq005-frequency.age1-sex1.direct",
+            "age-20-plus.kiq005-frequency.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.0282304492188392,
+            "16": 1.0279899046718397,
+            "4": 1.0281682826523935,
+            "64": 1.0273833902341971
+          }
+        },
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 1.5862784620724995,
+                  "high95": 1.6083103881458642,
+                  "low95": 1.5626610405216828
+                },
+                "multicategory_brier": 0.7893100408002834,
+                "observed_weighted_category_frequencies": [
+                  0.32347399690360573,
+                  0.20967594526863176,
+                  0.13602249530921764,
+                  0.17759985421502708,
+                  0.15322770830351795
+                ],
+                "participant_roster_sha256": "355d4ab44b20f0bce098888ee60afcf7fc39dfdd5205c7bf65bee69aac51bde7",
+                "predicted_category_probabilities": [
+                  0.39397905759162305,
+                  0.16099476439790578,
+                  0.1636125654450262,
+                  0.12041884816753927,
+                  0.16099476439790578
+                ],
+                "psus": 30,
+                "rows": 1744
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 1.5942442132734516,
+                  "high95": 1.6183491357856021,
+                  "low95": 1.5685002159739654
+                },
+                "multicategory_brier": 0.7941819859388928,
+                "observed_weighted_category_frequencies": [
+                  0.32347399690360573,
+                  0.20967594526863176,
+                  0.13602249530921764,
+                  0.17759985421502708,
+                  0.15322770830351795
+                ],
+                "participant_roster_sha256": "355d4ab44b20f0bce098888ee60afcf7fc39dfdd5205c7bf65bee69aac51bde7",
+                "predicted_category_probabilities": [
+                  0.41930497282288515,
+                  0.15707527113078312,
+                  0.15694975947869116,
+                  0.11504551718485048,
+                  0.15162447938279003
+                ],
+                "psus": 30,
+                "rows": 1744
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.007965751200952753,
+                "high95": 0.010227993747248193,
+                "low95": 0.005587845307466378
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.kiq005-frequency.age1-sex2.direct",
+            "age-20-plus.kiq005-frequency.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.476605866831346,
+            "16": 1.475967845097225,
+            "4": 1.4764251386759615,
+            "64": 1.4752217285736817
+          }
+        }
+      },
+      "categories": [
+        "Never",
+        "Less than once a month",
+        "A few times a month",
+        "A few times a week",
+        "Every day and/or night"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 2846
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 5203
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 2594
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 2516
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "urinary_leakage_frequency",
+      "endpoint": "age-20-plus:kiq005-frequency",
+      "label": "Urinary leakage frequency",
+      "models": [
+        "age-20-plus.kiq005-frequency.pooled",
+        "age-20-plus.kiq005-frequency.age1-sex1.direct",
+        "age-20-plus.kiq005-frequency.age1-sex1.borrowed",
+        "age-20-plus.kiq005-frequency.age1-sex2.direct",
+        "age-20-plus.kiq005-frequency.age1-sex2.borrowed"
+      ],
+      "population": "age-20-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported five-level urinary leakage frequency",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 1.2169965983968987,
+            "high95": 1.2554029825620912,
+            "low95": 1.1761532569449216
+          },
+          "multicategory_brier": 0.5963945103993219,
+          "observed_weighted_category_frequencies": [
+            0.6035080551378006,
+            0.14649001227745345,
+            0.09331154544062215,
+            0.09245278005174234,
+            0.06423760709238226
+          ],
+          "participant_roster_sha256": "5d491cc8c9ae4e4768ea85cbf8ded5f753f48289d92db0b872010c772763fd05",
+          "predicted_category_probabilities": [
+            0.6380217467555244,
+            0.11399508944230094,
+            0.10873377762188705,
+            0.0634864959663276,
+            0.07576289021396002
+          ],
+          "psus": 30,
+          "rows": 5203
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ005"
+      ],
+      "status": "evaluated",
+      "study_role": "leakage_frequency",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-20-plus:kiq005-frequency"
+    },
+    "age-20-plus:kiq010-amount": {
+      "age_scope_years": [
+        20,
+        80
+      ],
+      "bands": {
+        "age0-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.5823868171410889,
+                  "high95": 0.7325463381760282,
+                  "low95": 0.450454467643291
+                },
+                "multicategory_brier": 0.3030509102682656,
+                "observed_weighted_category_frequencies": [
+                  0.8400206074532643,
+                  0.12371376433385672,
+                  0.03626562821287886
+                ],
+                "participant_roster_sha256": "a5fd8dffb9174a0db52b944bdbe9b8187eac1e08e4c59a3e70122c140d3cbc27",
+                "predicted_category_probabilities": [
+                  0.711864406779661,
+                  0.1694915254237288,
+                  0.11864406779661017
+                ],
+                "psus": 29,
+                "rows": 115
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.5872623251780228,
+                  "high95": 0.7282518848010596,
+                  "low95": 0.4617170506581561
+                },
+                "multicategory_brier": 0.3092395015014515,
+                "observed_weighted_category_frequencies": [
+                  0.8400206074532643,
+                  0.12371376433385672,
+                  0.03626562821287886
+                ],
+                "participant_roster_sha256": "a5fd8dffb9174a0db52b944bdbe9b8187eac1e08e4c59a3e70122c140d3cbc27",
+                "predicted_category_probabilities": [
+                  0.6951219512195123,
+                  0.19686411149825786,
+                  0.10801393728222997
+                ],
+                "psus": 29,
+                "rows": 115
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.004875508036933955,
+                "high95": 0.014918616571891566,
+                "low95": -0.00554205894102904
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.kiq010-amount.age0-sex1.direct",
+            "age-20-plus.kiq010-amount.age0-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.6373621037390172,
+            "16": 0.6323417200497301,
+            "4": 0.6357722764376835,
+            "64": 0.6266033071303234
+          }
+        },
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.6401860141802566,
+                  "high95": 0.706060359567107,
+                  "low95": 0.5842113746178377
+                },
+                "multicategory_brier": 0.3385608321750577,
+                "observed_weighted_category_frequencies": [
+                  0.8159327339594338,
+                  0.1584415465025652,
+                  0.025625719538001055
+                ],
+                "participant_roster_sha256": "eee14b723aa157ba66e84a01413dd4a75c99c005a6f3cd2988acf76e5e9081e9",
+                "predicted_category_probabilities": [
+                  0.6941176470588235,
+                  0.1568627450980392,
+                  0.14901960784313725
+                ],
+                "psus": 30,
+                "rows": 606
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.6380394604757389,
+                  "high95": 0.7030225602925244,
+                  "low95": 0.5832591899245142
+                },
+                "multicategory_brier": 0.3382732784664243,
+                "observed_weighted_category_frequencies": [
+                  0.8159327339594338,
+                  0.1584415465025652,
+                  0.025625719538001055
+                ],
+                "participant_roster_sha256": "eee14b723aa157ba66e84a01413dd4a75c99c005a6f3cd2988acf76e5e9081e9",
+                "predicted_category_probabilities": [
+                  0.692331545164191,
+                  0.16165875944473732,
+                  0.14600969539107156
+                ],
+                "psus": 30,
+                "rows": 606
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0021465537045177417,
+                "high95": -0.000902662300184431,
+                "low95": -0.003402260227098465
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.kiq010-amount.age1-sex1.direct",
+            "age-20-plus.kiq010-amount.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 16,
+          "tuning_losses": {
+            "0": 0.6627600243142683,
+            "16": 0.6625244842127812,
+            "4": 0.6626839641058013,
+            "64": 0.6625471551761541
+          }
+        },
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.8970858280754267,
+                  "high95": 0.919707211075231,
+                  "low95": 0.8779012159351948
+                },
+                "multicategory_brier": 0.5360264934185137,
+                "observed_weighted_category_frequencies": [
+                  0.6091204627984539,
+                  0.3076354556054372,
+                  0.08324408159610887
+                ],
+                "participant_roster_sha256": "3846f42288dccc5e41d4b73cb5ad0f98dcb684b45b950cf4031f3b003946a1d2",
+                "predicted_category_probabilities": [
+                  0.6082251082251082,
+                  0.24242424242424243,
+                  0.14935064935064934
+                ],
+                "psus": 30,
+                "rows": 1150
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.8954086631716042,
+                  "high95": 0.9197760172802701,
+                  "low95": 0.8747547517422843
+                },
+                "multicategory_brier": 0.5363194599436856,
+                "observed_weighted_category_frequencies": [
+                  0.6091204627984539,
+                  0.3076354556054372,
+                  0.08324408159610887
+                ],
+                "participant_roster_sha256": "3846f42288dccc5e41d4b73cb5ad0f98dcb684b45b950cf4031f3b003946a1d2",
+                "predicted_category_probabilities": [
+                  0.6282088564802362,
+                  0.2334004609266516,
+                  0.13839068259311227
+                ],
+                "psus": 30,
+                "rows": 1150
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0016771649038225323,
+                "high95": 6.880620503908812e-05,
+                "low95": -0.0031464641929105724
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.kiq010-amount.age1-sex2.direct",
+            "age-20-plus.kiq010-amount.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.8184458380251818,
+            "16": 0.816178959025038,
+            "4": 0.8178531700188707,
+            "64": 0.8107826135115042
+          }
+        }
+      },
+      "categories": [
+        "Drops",
+        "Small splashes",
+        "More"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 1027
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 2321
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 947
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 872
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "urinary_leakage_amount",
+      "endpoint": "age-20-plus:kiq010-amount",
+      "label": "Amount of urine lost per episode",
+      "models": [
+        "age-20-plus.kiq010-amount.pooled",
+        "age-20-plus.kiq010-amount.age0-sex1.direct",
+        "age-20-plus.kiq010-amount.age0-sex1.borrowed",
+        "age-20-plus.kiq010-amount.age1-sex1.direct",
+        "age-20-plus.kiq010-amount.age1-sex1.borrowed",
+        "age-20-plus.kiq010-amount.age1-sex2.direct",
+        "age-20-plus.kiq010-amount.age1-sex2.borrowed"
+      ],
+      "population": "age-20-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported three-level amount of urine lost per episode",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.7676694776339521,
+            "high95": 0.7976257035506366,
+            "low95": 0.7386359095320956
+          },
+          "multicategory_brier": 0.44454020606151506,
+          "observed_weighted_category_frequencies": [
+            0.7094250404611063,
+            0.23697660686436386,
+            0.05359835267452907
+          ],
+          "participant_roster_sha256": "ca32fe03aec5c7ae98d259e8d063b4b427de681c29587576cf2d7a772c4d559b",
+          "predicted_category_probabilities": [
+            0.6669902912621359,
+            0.21262135922330097,
+            0.1203883495145631
+          ],
+          "psus": 30,
+          "rows": 2321
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ010"
+      ],
+      "status": "evaluated",
+      "study_role": "leakage_amount",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-20-plus:kiq010-amount"
+    },
+    "age-20-plus:kiq022-kidney-disease": {
+      "age_scope_years": [
+        20,
+        80
+      ],
+      "bands": {
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.1941336802637874,
+                  "high95": 0.23318641754524522,
+                  "low95": 0.1581424836264479
+                },
+                "multicategory_brier": 0.09077769808277177,
+                "observed_weighted_category_frequencies": [
+                  0.9528661764913026,
+                  0.047133823508697284
+                ],
+                "participant_roster_sha256": "ee37a56574a28427592e082012408beffddbaaa53bdf36a439fbe4403cc62e24",
+                "predicted_category_probabilities": [
+                  0.9310344827586207,
+                  0.06896551724137931
+                ],
+                "psus": 30,
+                "rows": 1687
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.1933223290690176,
+                  "high95": 0.23296661084906795,
+                  "low95": 0.15678596208381904
+                },
+                "multicategory_brier": 0.09057275063817265,
+                "observed_weighted_category_frequencies": [
+                  0.9528661764913026,
+                  0.047133823508697284
+                ],
+                "participant_roster_sha256": "ee37a56574a28427592e082012408beffddbaaa53bdf36a439fbe4403cc62e24",
+                "predicted_category_probabilities": [
+                  0.9335232416328572,
+                  0.06647675836714276
+                ],
+                "psus": 30,
+                "rows": 1687
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0008113511947698434,
+                "high95": -0.00021980669617732688,
+                "low95": -0.0013565215426288727
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.kiq022-kidney-disease.age1-sex1.direct",
+            "age-20-plus.kiq022-kidney-disease.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.20261112142286383,
+            "16": 0.20242324714709567,
+            "4": 0.2025629791684618,
+            "64": 0.20192818078338098
+          }
+        }
+      },
+      "categories": [
+        "No",
+        "Yes"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 3018
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 6053
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 2811
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 2701
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "kidney_disease_report",
+      "endpoint": "age-20-plus:kiq022-kidney-disease",
+      "label": "Ever told weak or failing kidneys",
+      "models": [
+        "age-20-plus.kiq022-kidney-disease.pooled",
+        "age-20-plus.kiq022-kidney-disease.age1-sex1.direct",
+        "age-20-plus.kiq022-kidney-disease.age1-sex1.borrowed"
+      ],
+      "population": "age-20-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported ever being told of weak or failing kidneys",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.1336165914128522,
+            "high95": 0.15398000690167402,
+            "low95": 0.11479614112595037
+          },
+          "multicategory_brier": 0.05703230919903758,
+          "observed_weighted_category_frequencies": [
+            0.9707226325919345,
+            0.029277367408066364
+          ],
+          "participant_roster_sha256": "fb8ab19c90f71d1b8b0afc92789a8f21effe659d6183d2527ca1d0e90e76b773",
+          "predicted_category_probabilities": [
+            0.9609271523178808,
+            0.0390728476821192
+          ],
+          "psus": 30,
+          "rows": 6053
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ022"
+      ],
+      "status": "evaluated",
+      "study_role": "kidney_condition_report",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-20-plus:kiq022-kidney-disease"
+    },
+    "age-20-plus:kiq025-dialysis": {
+      "age_scope_years": [
+        20,
+        80
+      ],
+      "bands": {
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.2549035954834155,
+                  "high95": 0.3540833290427679,
+                  "low95": 0.16598299693172228
+                },
+                "multicategory_brier": 0.12522360380152112,
+                "observed_weighted_category_frequencies": [
+                  0.9369948003363642,
+                  0.06300519966363569
+                ],
+                "participant_roster_sha256": "68ea9118f6b360100b0bf70293e27db34d84680fda582733aabb100c55c4d6ab",
+                "predicted_category_probabilities": [
+                  0.8771929824561403,
+                  0.12280701754385964
+                ],
+                "psus": 27,
+                "rows": 98
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.23908359470264515,
+                  "high95": 0.3577759628809476,
+                  "low95": 0.1326687451848591
+                },
+                "multicategory_brier": 0.11920666145528207,
+                "observed_weighted_category_frequencies": [
+                  0.9369948003363642,
+                  0.06300519966363569
+                ],
+                "participant_roster_sha256": "68ea9118f6b360100b0bf70293e27db34d84680fda582733aabb100c55c4d6ab",
+                "predicted_category_probabilities": [
+                  0.9131665345862108,
+                  0.0868334654137892
+                ],
+                "psus": 27,
+                "rows": 98
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.015820000780770373,
+                "high95": 0.003692633838179601,
+                "low95": -0.033314251746863144
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.kiq025-dialysis.age1-sex1.direct",
+            "age-20-plus.kiq025-dialysis.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.2013776793209322,
+            "16": 0.1897599306528089,
+            "4": 0.19781140108894965,
+            "64": 0.175026982325919
+          }
+        }
+      },
+      "categories": [
+        "No",
+        "Yes"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 117
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 231
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 118
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 119
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "dialysis_report",
+      "endpoint": "age-20-plus:kiq025-dialysis",
+      "label": "Dialysis in past 12 months",
+      "models": [
+        "age-20-plus.kiq025-dialysis.pooled",
+        "age-20-plus.kiq025-dialysis.age1-sex1.direct",
+        "age-20-plus.kiq025-dialysis.age1-sex1.borrowed"
+      ],
+      "population": "age-20-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported dialysis in the past 12 months",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.2383357045433028,
+            "high95": 0.29788271018285617,
+            "low95": 0.16756203539252165
+          },
+          "multicategory_brier": 0.11522315773544478,
+          "observed_weighted_category_frequencies": [
+            0.9415525826018066,
+            0.05844741739819435
+          ],
+          "participant_roster_sha256": "66fa046fd7b63bb0531f638fe924fa481e1f62a93e5d946f75aa1d511386d4db",
+          "predicted_category_probabilities": [
+            0.8907563025210083,
+            0.1092436974789916
+          ],
+          "psus": 30,
+          "rows": 231
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ025"
+      ],
+      "status": "evaluated",
+      "study_role": "dialysis_report",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-20-plus:kiq025-dialysis"
+    },
+    "age-20-plus:kiq042-stress-leakage": {
+      "age_scope_years": [
+        20,
+        80
+      ],
+      "bands": {
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.6937878638738223,
+                  "high95": 0.6939660511558998,
+                  "low95": 0.6936232517830723
+                },
+                "multicategory_brier": 0.5006406799748276,
+                "observed_weighted_category_frequencies": [
+                  0.41972596852778543,
+                  0.5802740314722153
+                ],
+                "participant_roster_sha256": "ed03b6b52cab7cb0c7b03f08898815286ecf45a262e72dc576f0856620f5642e",
+                "predicted_category_probabilities": [
+                  0.5019710906701709,
+                  0.4980289093298292
+                ],
+                "psus": 30,
+                "rows": 1744
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.6961923542082501,
+                  "high95": 0.6970042611741896,
+                  "low95": 0.6954423023437214
+                },
+                "multicategory_brier": 0.5030448375052234,
+                "observed_weighted_category_frequencies": [
+                  0.41972596852778543,
+                  0.5802740314722153
+                ],
+                "participant_roster_sha256": "ed03b6b52cab7cb0c7b03f08898815286ecf45a262e72dc576f0856620f5642e",
+                "predicted_category_probabilities": [
+                  0.5089803178975153,
+                  0.49101968210248464
+                ],
+                "psus": 30,
+                "rows": 1744
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.0024044903344279424,
+                "high95": 0.003038210018289699,
+                "low95": 0.0018190505606491293
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.kiq042-stress-leakage.age1-sex2.direct",
+            "age-20-plus.kiq042-stress-leakage.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 16,
+          "tuning_losses": {
+            "0": 0.6930895780929618,
+            "16": 0.6930106283124038,
+            "4": 0.693050916605413,
+            "64": 0.6938181136228212
+          }
+        }
+      },
+      "categories": [
+        "No",
+        "Yes"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 2845
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 5198
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 2595
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 2515
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "stress_urinary_leakage",
+      "endpoint": "age-20-plus:kiq042-stress-leakage",
+      "label": "Leakage with physical activity",
+      "models": [
+        "age-20-plus.kiq042-stress-leakage.pooled",
+        "age-20-plus.kiq042-stress-leakage.age1-sex2.direct",
+        "age-20-plus.kiq042-stress-leakage.age1-sex2.borrowed"
+      ],
+      "population": "age-20-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported leakage with physical activity, coughing or exercise",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.6203660586755528,
+            "high95": 0.6425632556920744,
+            "low95": 0.5989156917970617
+          },
+          "multicategory_brier": 0.42806219767054926,
+          "observed_weighted_category_frequencies": [
+            0.6957647108249633,
+            0.30423528917503556
+          ],
+          "participant_roster_sha256": "c481d884a8a1e10f6e8827886392981a9a55451b8739c2f70a3c19448ab61045",
+          "predicted_category_probabilities": [
+            0.7442922374429224,
+            0.2557077625570776
+          ],
+          "psus": 30,
+          "rows": 5198
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ042"
+      ],
+      "status": "evaluated",
+      "study_role": "stress_leakage",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-20-plus:kiq042-stress-leakage"
+    },
+    "age-20-plus:kiq044-urge-leakage": {
+      "age_scope_years": [
+        20,
+        80
+      ],
+      "bands": {
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.650616624167997,
+                  "high95": 0.6759703236796573,
+                  "low95": 0.6224177419867397
+                },
+                "multicategory_brier": 0.45770148467886207,
+                "observed_weighted_category_frequencies": [
+                  0.6510575975030052,
+                  0.3489424024969954
+                ],
+                "participant_roster_sha256": "77b2a09e0aec573b9acd9594d2653889ff390072369cc7ca57ef268d4692d9cb",
+                "predicted_category_probabilities": [
+                  0.6919127086007701,
+                  0.30808729139922975
+                ],
+                "psus": 30,
+                "rows": 1453
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.6515908395312515,
+                  "high95": 0.6776504175752659,
+                  "low95": 0.6226068653929415
+                },
+                "multicategory_brier": 0.4585284996192493,
+                "observed_weighted_category_frequencies": [
+                  0.6510575975030052,
+                  0.3489424024969954
+                ],
+                "participant_roster_sha256": "77b2a09e0aec573b9acd9594d2653889ff390072369cc7ca57ef268d4692d9cb",
+                "predicted_category_probabilities": [
+                  0.6966936312154601,
+                  0.3033063687845399
+                ],
+                "psus": 30,
+                "rows": 1453
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.00097421536325443,
+                "high95": 0.0016800938956085967,
+                "low95": 0.00018912340620178805
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.kiq044-urge-leakage.age1-sex1.direct",
+            "age-20-plus.kiq044-urge-leakage.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.5732020471336965,
+            "16": 0.5728794711966221,
+            "4": 0.5731195230405999,
+            "64": 0.5720209443748501
+          }
+        }
+      },
+      "categories": [
+        "No",
+        "Yes"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 2845
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 5189
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 2594
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 2514
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "urge_urinary_leakage",
+      "endpoint": "age-20-plus:kiq044-urge-leakage",
+      "label": "Leakage with urge before reaching toilet",
+      "models": [
+        "age-20-plus.kiq044-urge-leakage.pooled",
+        "age-20-plus.kiq044-urge-leakage.age1-sex1.direct",
+        "age-20-plus.kiq044-urge-leakage.age1-sex1.borrowed"
+      ],
+      "population": "age-20-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported leakage with urge or pressure before reaching the toilet",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.6206210945993518,
+            "high95": 0.6371024638451607,
+            "low95": 0.6028221757051881
+          },
+          "multicategory_brier": 0.42894517419716544,
+          "observed_weighted_category_frequencies": [
+            0.6909905753685698,
+            0.3090094246314304
+          ],
+          "participant_roster_sha256": "b40f9804e9d6f8bead06f3639fe75362936e369c2932077c84b16a747fe6f3cb",
+          "predicted_category_probabilities": [
+            0.7218124341412012,
+            0.2781875658587987
+          ],
+          "psus": 30,
+          "rows": 5189
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ044"
+      ],
+      "status": "evaluated",
+      "study_role": "urge_leakage",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-20-plus:kiq044-urge-leakage"
+    },
+    "age-20-plus:kiq052-activity-impact": {
+      "age_scope_years": [
+        20,
+        80
+      ],
+      "bands": {
+        "age0-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.7498905258856023,
+                  "high95": 0.9569487785967499,
+                  "low95": 0.5181973683819793
+                },
+                "multicategory_brier": 0.48835704625385357,
+                "observed_weighted_category_frequencies": [
+                  0.707871739746293,
+                  0.29212826025370686
+                ],
+                "participant_roster_sha256": "bf6748e574a6724ea264b69b2aa8852705ab6bd570a70b45e7df0ee5963fb602",
+                "predicted_category_probabilities": [
+                  0.9012345679012346,
+                  0.09876543209876543
+                ],
+                "psus": 30,
+                "rows": 115
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.6851671608367619,
+                  "high95": 0.8576317509163186,
+                  "low95": 0.4921834718995031
+                },
+                "multicategory_brier": 0.4617951478216218,
+                "observed_weighted_category_frequencies": [
+                  0.707871739746293,
+                  0.29212826025370686
+                ],
+                "participant_roster_sha256": "bf6748e574a6724ea264b69b2aa8852705ab6bd570a70b45e7df0ee5963fb602",
+                "predicted_category_probabilities": [
+                  0.8631400046814096,
+                  0.13685999531859028
+                ],
+                "psus": 30,
+                "rows": 115
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.06472336504884016,
+                "high95": -0.02601389648247621,
+                "low95": -0.09931702768043117
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.kiq052-activity-impact.age0-sex1.direct",
+            "age-20-plus.kiq052-activity-impact.age0-sex1.borrowed"
+          ],
+          "selected_prior_mass": 16,
+          "tuning_losses": {
+            "0": 0.40225874023747277,
+            "16": 0.39561495692597753,
+            "4": 0.3986713766761146,
+            "64": 0.4104428279661282
+          }
+        },
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.7272254786742854,
+                  "high95": 0.7480716162229321,
+                  "low95": 0.7065185016432256
+                },
+                "multicategory_brier": 0.532780138758043,
+                "observed_weighted_category_frequencies": [
+                  0.5066052467736007,
+                  0.49339475322639964
+                ],
+                "participant_roster_sha256": "de52b8c7862c9ac986d45e18a70a6b77cdb66d4229ae53aa0de7145345a28b63",
+                "predicted_category_probabilities": [
+                  0.6347992351816444,
+                  0.3652007648183556
+                ],
+                "psus": 30,
+                "rows": 1278
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.7345092940524023,
+                  "high95": 0.7573982536923319,
+                  "low95": 0.7117731319973053
+                },
+                "multicategory_brier": 0.539483152074069,
+                "observed_weighted_category_frequencies": [
+                  0.5066052467736007,
+                  0.49339475322639964
+                ],
+                "participant_roster_sha256": "de52b8c7862c9ac986d45e18a70a6b77cdb66d4229ae53aa0de7145345a28b63",
+                "predicted_category_probabilities": [
+                  0.647265139145146,
+                  0.35273486085485406
+                ],
+                "psus": 30,
+                "rows": 1278
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.007283815378117074,
+                "high95": 0.009326637469399901,
+                "low95": 0.005254630354079818
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-20-plus.kiq052-activity-impact.age1-sex2.direct",
+            "age-20-plus.kiq052-activity-impact.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.6189012972569556,
+            "16": 0.6179325112412428,
+            "4": 0.618649219438075,
+            "64": 0.6155698593152167
+          }
+        }
+      },
+      "categories": [
+        "Not at all",
+        "Any activity impact"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 1212
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 2539
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 1064
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 1061
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "urinary_activity_impact",
+      "endpoint": "age-20-plus:kiq052-activity-impact",
+      "label": "Leakage effect on daily activities",
+      "models": [
+        "age-20-plus.kiq052-activity-impact.pooled",
+        "age-20-plus.kiq052-activity-impact.age0-sex1.direct",
+        "age-20-plus.kiq052-activity-impact.age0-sex1.borrowed",
+        "age-20-plus.kiq052-activity-impact.age1-sex2.direct",
+        "age-20-plus.kiq052-activity-impact.age1-sex2.borrowed"
+      ],
+      "population": "age-20-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported any effect of urinary leakage on day-to-day activities",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.7109485510619793,
+            "high95": 0.7216407199743976,
+            "low95": 0.7005705051076621
+          },
+          "multicategory_brier": 0.5153088724168333,
+          "observed_weighted_category_frequencies": [
+            0.5715148463862463,
+            0.42848515361375444
+          ],
+          "participant_roster_sha256": "d59c41a8cf19e6a2988f191ac6975907bb57676f7f2e862724f2eedf2389eb15",
+          "predicted_category_probabilities": [
+            0.6845140032948929,
+            0.3154859967051071
+          ],
+          "psus": 30,
+          "rows": 2539
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ052"
+      ],
+      "status": "evaluated",
+      "study_role": "activity_impact",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-20-plus:kiq052-activity-impact"
+    },
+    "age-40-59:kiq005-any-leakage": {
+      "age_scope_years": [
+        40,
+        59
+      ],
+      "bands": {
+        "age0-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.6890057693992672,
+                  "high95": 0.6951537709327922,
+                  "low95": 0.6823685569901313
+                },
+                "multicategory_brier": 0.49586097329984735,
+                "observed_weighted_category_frequencies": [
+                  0.4421670513856201,
+                  0.5578329486143797
+                ],
+                "participant_roster_sha256": "0bdf11be724df517b58204fa2c14d15bdaa2ce19963631752922cc64ca2121b7",
+                "predicted_category_probabilities": [
+                  0.47787610619469023,
+                  0.5221238938053098
+                ],
+                "psus": 30,
+                "rows": 364
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.7023889762441318,
+                  "high95": 0.7118090657092088,
+                  "low95": 0.693663215953935
+                },
+                "multicategory_brier": 0.5092283544063424,
+                "observed_weighted_category_frequencies": [
+                  0.4421670513856201,
+                  0.5578329486143797
+                ],
+                "participant_roster_sha256": "0bdf11be724df517b58204fa2c14d15bdaa2ce19963631752922cc64ca2121b7",
+                "predicted_category_probabilities": [
+                  0.5313793103448275,
+                  0.46862068965517245
+                ],
+                "psus": 30,
+                "rows": 364
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.013383206844864631,
+                "high95": 0.029440508719077444,
+                "low95": -0.0014905549788571625
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.kiq005-any-leakage.age0-sex2.direct",
+            "age-40-59.kiq005-any-leakage.age0-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.6983733937416675,
+            "16": 0.6943906228721607,
+            "4": 0.6972252558248798,
+            "64": 0.6890936567724838
+          }
+        },
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.6640086296044708,
+                  "high95": 0.6781812915815324,
+                  "low95": 0.6510370273560282
+                },
+                "multicategory_brier": 0.47100144227819984,
+                "observed_weighted_category_frequencies": [
+                  0.3556592458547359,
+                  0.6443407541452639
+                ],
+                "participant_roster_sha256": "c6f8603963f6cf89cbafc3f8f73f4adeec4c5715bae30cb6387e3e38cd640a53",
+                "predicted_category_probabilities": [
+                  0.4352517985611511,
+                  0.564748201438849
+                ],
+                "psus": 30,
+                "rows": 441
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.6874156009871851,
+                  "high95": 0.6896562410513876,
+                  "low95": 0.6853648435683037
+                },
+                "multicategory_brier": 0.49426921516498956,
+                "observed_weighted_category_frequencies": [
+                  0.3556592458547359,
+                  0.6443407541452639
+                ],
+                "participant_roster_sha256": "c6f8603963f6cf89cbafc3f8f73f4adeec4c5715bae30cb6387e3e38cd640a53",
+                "predicted_category_probabilities": [
+                  0.489707225659425,
+                  0.510292774340575
+                ],
+                "psus": 30,
+                "rows": 441
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.02340697138271449,
+                "high95": 0.03432781621227557,
+                "low95": 0.011474949469855186
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.kiq005-any-leakage.age1-sex2.direct",
+            "age-40-59.kiq005-any-leakage.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.7061408081251234,
+            "16": 0.7013745815871926,
+            "4": 0.7047970636880917,
+            "64": 0.6940765266014625
+          }
+        }
+      },
+      "categories": [
+        "Never",
+        "Any leakage"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 939
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1470
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 844
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 848
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "any_urinary_leakage",
+      "endpoint": "age-40-59:kiq005-any-leakage",
+      "label": "Any urinary leakage",
+      "models": [
+        "age-40-59.kiq005-any-leakage.pooled",
+        "age-40-59.kiq005-any-leakage.age0-sex2.direct",
+        "age-40-59.kiq005-any-leakage.age0-sex2.borrowed",
+        "age-40-59.kiq005-any-leakage.age1-sex2.direct",
+        "age-40-59.kiq005-any-leakage.age1-sex2.borrowed"
+      ],
+      "population": "age-40-59",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported any urinary leakage frequency",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.6819384157897593,
+            "high95": 0.6986533103694932,
+            "low95": 0.6642992633140513
+          },
+          "multicategory_brier": 0.48868673893745435,
+          "observed_weighted_category_frequencies": [
+            0.5854243795740326,
+            0.41457562042596796
+          ],
+          "participant_roster_sha256": "13c4d84ac9f3b51049c00cf10d5b58bf534f5a018513742bf01cadda5d4cd408",
+          "predicted_category_probabilities": [
+            0.6259298618490967,
+            0.3740701381509033
+          ],
+          "psus": 30,
+          "rows": 1470
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ005"
+      ],
+      "status": "evaluated",
+      "study_role": "urinary_leakage",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-40-59:kiq005-any-leakage"
+    },
+    "age-40-59:kiq005-frequency": {
+      "age_scope_years": [
+        40,
+        59
+      ],
+      "bands": {
+        "age0-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 1.4602186215436008,
+                  "high95": 1.5724858814256089,
+                  "low95": 1.356733744397483
+                },
+                "multicategory_brier": 0.7273694383976947,
+                "observed_weighted_category_frequencies": [
+                  0.4421670513856201,
+                  0.2294656125663449,
+                  0.12359696648673843,
+                  0.14626783223759923,
+                  0.05850253732369731
+                ],
+                "participant_roster_sha256": "0bdf11be724df517b58204fa2c14d15bdaa2ce19963631752922cc64ca2121b7",
+                "predicted_category_probabilities": [
+                  0.47161572052401746,
+                  0.16593886462882096,
+                  0.1965065502183406,
+                  0.07860262008733623,
+                  0.08733624454148471
+                ],
+                "psus": 30,
+                "rows": 364
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 1.4655980737685403,
+                  "high95": 1.5861143974947318,
+                  "low95": 1.3538023311396785
+                },
+                "multicategory_brier": 0.7322664479547987,
+                "observed_weighted_category_frequencies": [
+                  0.4421670513856201,
+                  0.2294656125663449,
+                  0.12359696648673843,
+                  0.14626783223759923,
+                  0.05850253732369731
+                ],
+                "participant_roster_sha256": "0bdf11be724df517b58204fa2c14d15bdaa2ce19963631752922cc64ca2121b7",
+                "predicted_category_probabilities": [
+                  0.5252044862233877,
+                  0.15245303849808123,
+                  0.1671718002749484,
+                  0.07366281137373343,
+                  0.08150786362984942
+                ],
+                "psus": 30,
+                "rows": 364
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.005379452224939624,
+                "high95": 0.018376506261113933,
+                "low95": -0.007718373790792229
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.kiq005-frequency.age0-sex2.direct",
+            "age-40-59.kiq005-frequency.age0-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.2893689906029433,
+            "16": 1.2840048262752204,
+            "4": 1.287859029179413,
+            "64": 1.2754468271731543
+          }
+        },
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 1.5602913151270716,
+                  "high95": 1.6246158792716074,
+                  "low95": 1.4968385349251838
+                },
+                "multicategory_brier": 0.7781208640598664,
+                "observed_weighted_category_frequencies": [
+                  0.3556592458547359,
+                  0.24022563744645167,
+                  0.12497815726452402,
+                  0.16783610910339594,
+                  0.11130085033089246
+                ],
+                "participant_roster_sha256": "c6f8603963f6cf89cbafc3f8f73f4adeec4c5715bae30cb6387e3e38cd640a53",
+                "predicted_category_probabilities": [
+                  0.4306049822064057,
+                  0.16370106761565836,
+                  0.18861209964412812,
+                  0.11387900355871886,
+                  0.10320284697508897
+                ],
+                "psus": 30,
+                "rows": 441
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 1.5790022966259423,
+                  "high95": 1.653924626084857,
+                  "low95": 1.506897378518212
+                },
+                "multicategory_brier": 0.7902047237728785,
+                "observed_weighted_category_frequencies": [
+                  0.3556592458547359,
+                  0.24022563744645167,
+                  0.12497815726452402,
+                  0.16783610910339594,
+                  0.11130085033089246
+                ],
+                "participant_roster_sha256": "c6f8603963f6cf89cbafc3f8f73f4adeec4c5715bae30cb6387e3e38cd640a53",
+                "predicted_category_probabilities": [
+                  0.4848011891490152,
+                  0.15384615384615385,
+                  0.16729840208101077,
+                  0.10256410256410257,
+                  0.09149015235971758
+                ],
+                "psus": 30,
+                "rows": 441
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.01871098149887043,
+                "high95": 0.029675450445428624,
+                "low95": 0.007903566512450673
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.kiq005-frequency.age1-sex2.direct",
+            "age-40-59.kiq005-frequency.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.3352177608135132,
+            "16": 1.3303214277173994,
+            "4": 1.3338382086183465,
+            "64": 1.322819203662436
+          }
+        }
+      },
+      "categories": [
+        "Never",
+        "Less than once a month",
+        "A few times a month",
+        "A few times a week",
+        "Every day and/or night"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 939
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1470
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 844
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 848
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "urinary_leakage_frequency",
+      "endpoint": "age-40-59:kiq005-frequency",
+      "label": "Urinary leakage frequency",
+      "models": [
+        "age-40-59.kiq005-frequency.pooled",
+        "age-40-59.kiq005-frequency.age0-sex2.direct",
+        "age-40-59.kiq005-frequency.age0-sex2.borrowed",
+        "age-40-59.kiq005-frequency.age1-sex2.direct",
+        "age-40-59.kiq005-frequency.age1-sex2.borrowed"
+      ],
+      "population": "age-40-59",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported five-level urinary leakage frequency",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 1.2436372992012705,
+            "high95": 1.314830881103059,
+            "low95": 1.1822560078025204
+          },
+          "multicategory_brier": 0.6134654879196618,
+          "observed_weighted_category_frequencies": [
+            0.5854243795740326,
+            0.17195751918697716,
+            0.09183184532056944,
+            0.09028167974990113,
+            0.06050457616851985
+          ],
+          "participant_roster_sha256": "13c4d84ac9f3b51049c00cf10d5b58bf534f5a018513742bf01cadda5d4cd408",
+          "predicted_category_probabilities": [
+            0.6239406779661016,
+            0.125,
+            0.1302966101694915,
+            0.0614406779661017,
+            0.059322033898305086
+          ],
+          "psus": 30,
+          "rows": 1470
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ005"
+      ],
+      "status": "evaluated",
+      "study_role": "leakage_frequency",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-40-59:kiq005-frequency"
+    },
+    "age-40-59:kiq010-amount": {
+      "age_scope_years": [
+        40,
+        59
+      ],
+      "bands": {
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.4829977109154056,
+                  "high95": 0.5624082401999612,
+                  "low95": 0.4117717395409012
+                },
+                "multicategory_brier": 0.24190669771760998,
+                "observed_weighted_category_frequencies": [
+                  0.8999756142786822,
+                  0.09711761395902795,
+                  0.0029067717622893374
+                ],
+                "participant_roster_sha256": "d12fce1afef96ed050e39c516ccaa17ae61dbceb943fb9d15176152fc8f3ac0f",
+                "predicted_category_probabilities": [
+                  0.6981132075471698,
+                  0.20754716981132074,
+                  0.09433962264150943
+                ],
+                "psus": 30,
+                "rows": 113
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.467178737401925,
+                  "high95": 0.5434750558115429,
+                  "low95": 0.3982446240658598
+                },
+                "multicategory_brier": 0.23832733523272107,
+                "observed_weighted_category_frequencies": [
+                  0.8999756142786822,
+                  0.09711761395902795,
+                  0.0029067717622893374
+                ],
+                "participant_roster_sha256": "d12fce1afef96ed050e39c516ccaa17ae61dbceb943fb9d15176152fc8f3ac0f",
+                "predicted_category_probabilities": [
+                  0.7063002632622887,
+                  0.22096000577013236,
+                  0.07273973096757907
+                ],
+                "psus": 30,
+                "rows": 113
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.01581897351348068,
+                "high95": -0.012366592807425606,
+                "low95": -0.019824169582344002
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.kiq010-amount.age1-sex1.direct",
+            "age-40-59.kiq010-amount.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.6706761738096436,
+            "16": 0.6660553926764623,
+            "4": 0.6692158802719983,
+            "64": 0.660820462459623
+          }
+        },
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.7725455929936054,
+                  "high95": 0.8153764627979826,
+                  "low95": 0.7341802611775899
+                },
+                "multicategory_brier": 0.46689723330391625,
+                "observed_weighted_category_frequencies": [
+                  0.6747017796905592,
+                  0.28368384623300635,
+                  0.04161437407643454
+                ],
+                "participant_roster_sha256": "d2ead4f3c87a423d4ca83e5f147774274be8832d52d213d591ca5002c7a32eaf",
+                "predicted_category_probabilities": [
+                  0.6855345911949686,
+                  0.23270440251572327,
+                  0.08176100628930819
+                ],
+                "psus": 30,
+                "rows": 272
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.772181845866707,
+                  "high95": 0.8180116823079463,
+                  "low95": 0.7309431480811636
+                },
+                "multicategory_brier": 0.46846668165535776,
+                "observed_weighted_category_frequencies": [
+                  0.6747017796905592,
+                  0.28368384623300635,
+                  0.04161437407643454
+                ],
+                "participant_roster_sha256": "d2ead4f3c87a423d4ca83e5f147774274be8832d52d213d591ca5002c7a32eaf",
+                "predicted_category_probabilities": [
+                  0.7057044530190844,
+                  0.22098237563875273,
+                  0.07331317134216289
+                ],
+                "psus": 30,
+                "rows": 272
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.00036374712689852347,
+                "high95": 0.002560821353537872,
+                "low95": -0.003211981755859526
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.kiq010-amount.age1-sex2.direct",
+            "age-40-59.kiq010-amount.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.597531391365738,
+            "16": 0.5931161778621583,
+            "4": 0.5963317567948148,
+            "64": 0.5841791892453562
+          }
+        }
+      },
+      "categories": [
+        "Drops",
+        "Small splashes",
+        "More"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 350
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 634
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 278
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 274
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "urinary_leakage_amount",
+      "endpoint": "age-40-59:kiq010-amount",
+      "label": "Amount of urine lost per episode",
+      "models": [
+        "age-40-59.kiq010-amount.pooled",
+        "age-40-59.kiq010-amount.age1-sex1.direct",
+        "age-40-59.kiq010-amount.age1-sex1.borrowed",
+        "age-40-59.kiq010-amount.age1-sex2.direct",
+        "age-40-59.kiq010-amount.age1-sex2.borrowed"
+      ],
+      "population": "age-40-59",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported three-level amount of urine lost per episode",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.6826964124657566,
+            "high95": 0.7238288943304547,
+            "low95": 0.6404506642014184
+          },
+          "multicategory_brier": 0.3976371907347135,
+          "observed_weighted_category_frequencies": [
+            0.7465739327742321,
+            0.21946777641196677,
+            0.033958290813801306
+          ],
+          "participant_roster_sha256": "9801fa410671cb2aa02847e11139f33033537a7228fbe1998cc6f6f6ea4ec51f",
+          "predicted_category_probabilities": [
+            0.6968838526912181,
+            0.22662889518413598,
+            0.0764872521246459
+          ],
+          "psus": 30,
+          "rows": 634
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ010"
+      ],
+      "status": "evaluated",
+      "study_role": "leakage_amount",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-40-59:kiq010-amount"
+    },
+    "age-40-59:kiq022-kidney-disease": {
+      "age_scope_years": [
+        40,
+        59
+      ],
+      "bands": {
+        "age0-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.08793271724931405,
+                  "high95": 0.12183735685829103,
+                  "low95": 0.050783924752681446
+                },
+                "multicategory_brier": 0.029147702654847077,
+                "observed_weighted_category_frequencies": [
+                  0.9861783878428276,
+                  0.01382161215717108
+                ],
+                "participant_roster_sha256": "dd1270aba35c9054a7c0f6b3d6474485abdf78c67bac13f2909ba69f2a02912a",
+                "predicted_category_probabilities": [
+                  0.9554655870445344,
+                  0.04453441295546559
+                ],
+                "psus": 30,
+                "rows": 452
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.08671151726452157,
+                  "high95": 0.12106852478027329,
+                  "low95": 0.04906707220544555
+                },
+                "multicategory_brier": 0.0289436424735195,
+                "observed_weighted_category_frequencies": [
+                  0.9861783878428276,
+                  0.01382161215717108
+                ],
+                "participant_roster_sha256": "dd1270aba35c9054a7c0f6b3d6474485abdf78c67bac13f2909ba69f2a02912a",
+                "predicted_category_probabilities": [
+                  0.9571741460459481,
+                  0.04282585395405191
+                ],
+                "psus": 30,
+                "rows": 452
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.001221199984792465,
+                "high95": -0.000768832078017741,
+                "low95": -0.0017168525472358905
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.kiq022-kidney-disease.age0-sex2.direct",
+            "age-40-59.kiq022-kidney-disease.age0-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.06582240206988892,
+            "16": 0.0653727929322486,
+            "4": 0.06570451616248266,
+            "64": 0.0643061983006232
+          }
+        },
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.1322443698115014,
+                  "high95": 0.18293989949764886,
+                  "low95": 0.0782543528568487
+                },
+                "multicategory_brier": 0.05650037034462027,
+                "observed_weighted_category_frequencies": [
+                  0.9709636962293631,
+                  0.029036303770637577
+                ],
+                "participant_roster_sha256": "910fc4156ab745d8c55bb3cd8fa6106b86719db7c1c90a4fb2196b4879ca5945",
+                "predicted_category_probabilities": [
+                  0.9634146341463415,
+                  0.03658536585365854
+                ],
+                "psus": 30,
+                "rows": 421
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.1319340458114543,
+                  "high95": 0.18334210870350273,
+                  "low95": 0.07718519114259847
+                },
+                "multicategory_brier": 0.056457502774974286,
+                "observed_weighted_category_frequencies": [
+                  0.9709636962293631,
+                  0.029036303770637577
+                ],
+                "participant_roster_sha256": "910fc4156ab745d8c55bb3cd8fa6106b86719db7c1c90a4fb2196b4879ca5945",
+                "predicted_category_probabilities": [
+                  0.9650009323140033,
+                  0.03499906768599664
+                ],
+                "psus": 30,
+                "rows": 421
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0003103240000471511,
+                "high95": 0.00040220920585388716,
+                "low95": -0.001069161714250222
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.kiq022-kidney-disease.age1-sex1.direct",
+            "age-40-59.kiq022-kidney-disease.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.11937899012942886,
+            "16": 0.11922832669815388,
+            "4": 0.1193390903937865,
+            "64": 0.11888784130544244
+          }
+        },
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.159273863041139,
+                  "high95": 0.2149865694529302,
+                  "low95": 0.10125495419116165
+                },
+                "multicategory_brier": 0.07128709571338984,
+                "observed_weighted_category_frequencies": [
+                  0.9631069668986365,
+                  0.036893033101363236
+                ],
+                "participant_roster_sha256": "d8976581dfadc4efa1949dbf97f22a8056ab37311884d6fbc78e5e6be8a9ae9a",
+                "predicted_category_probabilities": [
+                  0.9525423728813559,
+                  0.04745762711864407
+                ],
+                "psus": 30,
+                "rows": 511
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.15868338758565012,
+                  "high95": 0.2155972879962565,
+                  "low95": 0.09941356185123217
+                },
+                "multicategory_brier": 0.07118323807622906,
+                "observed_weighted_category_frequencies": [
+                  0.9631069668986365,
+                  0.036893033101363236
+                ],
+                "participant_roster_sha256": "d8976581dfadc4efa1949dbf97f22a8056ab37311884d6fbc78e5e6be8a9ae9a",
+                "predicted_category_probabilities": [
+                  0.9553815654094205,
+                  0.04461843459057944
+                ],
+                "psus": 30,
+                "rows": 511
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0005904754554888277,
+                "high95": 0.0006107185433263169,
+                "low95": -0.001841392339929495
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.kiq022-kidney-disease.age1-sex2.direct",
+            "age-40-59.kiq022-kidney-disease.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.15217109645436325,
+            "16": 0.15194225275474968,
+            "4": 0.1521105161267706,
+            "64": 0.1514274817753738
+          }
+        }
+      },
+      "categories": [
+        "No",
+        "Yes"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 1003
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1732
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 910
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 893
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "kidney_disease_report",
+      "endpoint": "age-40-59:kiq022-kidney-disease",
+      "label": "Ever told weak or failing kidneys",
+      "models": [
+        "age-40-59.kiq022-kidney-disease.pooled",
+        "age-40-59.kiq022-kidney-disease.age0-sex2.direct",
+        "age-40-59.kiq022-kidney-disease.age0-sex2.borrowed",
+        "age-40-59.kiq022-kidney-disease.age1-sex1.direct",
+        "age-40-59.kiq022-kidney-disease.age1-sex1.borrowed",
+        "age-40-59.kiq022-kidney-disease.age1-sex2.direct",
+        "age-40-59.kiq022-kidney-disease.age1-sex2.borrowed"
+      ],
+      "population": "age-40-59",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported ever being told of weak or failing kidneys",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.11012461381325428,
+            "high95": 0.13128883081931156,
+            "low95": 0.08800321608859704
+          },
+          "multicategory_brier": 0.04374606804924811,
+          "observed_weighted_category_frequencies": [
+            0.9778841945378394,
+            0.02211580546216272
+          ],
+          "participant_roster_sha256": "7fee9809bfd5e300f16508391fb1c4f8fe76e0b2ba972aa881653302068e7c31",
+          "predicted_category_probabilities": [
+            0.9621890547263681,
+            0.03781094527363184
+          ],
+          "psus": 30,
+          "rows": 1732
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ022"
+      ],
+      "status": "evaluated",
+      "study_role": "kidney_condition_report",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-40-59:kiq022-kidney-disease"
+    },
+    "age-40-59:kiq025-dialysis": {
+      "age_scope_years": [
+        40,
+        59
+      ],
+      "categories": [
+        "No",
+        "Yes"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 16,
+          "rows": 37
+        },
+        "heldout": {
+          "L": {
+            "psus": 24,
+            "rows": 48
+          }
+        },
+        "prior_donor": {
+          "psus": 15,
+          "rows": 28
+        },
+        "tune": {
+          "psus": 12,
+          "rows": 26
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "dialysis_report",
+      "endpoint": "age-40-59:kiq025-dialysis",
+      "label": "Dialysis in past 12 months",
+      "population": "age-40-59",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported dialysis in the past 12 months",
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ025"
+      ],
+      "status": "insufficient_training_or_tuning_support",
+      "study_role": "dialysis_report",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-40-59:kiq025-dialysis"
+    },
+    "age-40-59:kiq042-stress-leakage": {
+      "age_scope_years": [
+        40,
+        59
+      ],
+      "bands": {
+        "age0-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.6963093223367927,
+                  "high95": 0.6985150757834205,
+                  "low95": 0.694443382565406
+                },
+                "multicategory_brier": 0.5031616008643289,
+                "observed_weighted_category_frequencies": [
+                  0.43441953610815,
+                  0.5655804638918499
+                ],
+                "participant_roster_sha256": "ac18d87f68857a33cc7ce014f004fe520a2df487def38a67d6349f45f00f47ed",
+                "predicted_category_probabilities": [
+                  0.5111111111111111,
+                  0.4888888888888889
+                ],
+                "psus": 30,
+                "rows": 362
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.7032293389764356,
+                  "high95": 0.7093974890516119,
+                  "low95": 0.6980114409567134
+                },
+                "multicategory_brier": 0.510067956958649,
+                "observed_weighted_category_frequencies": [
+                  0.43441953610815,
+                  0.5655804638918499
+                ],
+                "participant_roster_sha256": "ac18d87f68857a33cc7ce014f004fe520a2df487def38a67d6349f45f00f47ed",
+                "predicted_category_probabilities": [
+                  0.5310361792065044,
+                  0.46896382079349563
+                ],
+                "psus": 30,
+                "rows": 362
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.006920016639642636,
+                "high95": 0.010882413268191431,
+                "low95": 0.0035680583913074372
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.kiq042-stress-leakage.age0-sex2.direct",
+            "age-40-59.kiq042-stress-leakage.age0-sex2.borrowed"
+          ],
+          "selected_prior_mass": 16,
+          "tuning_losses": {
+            "0": 0.6917520084626525,
+            "16": 0.6904853054316364,
+            "4": 0.6912649481528504,
+            "64": 0.6937734966083751
+          }
+        },
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.6841140204657475,
+                  "high95": 0.691785725540362,
+                  "low95": 0.6755797650029043
+                },
+                "multicategory_brier": 0.49098245061979656,
+                "observed_weighted_category_frequencies": [
+                  0.4232413107995712,
+                  0.5767586892004293
+                ],
+                "participant_roster_sha256": "f5bb16a835850d82c09b6e90f328aa27f595c3806cc7bc838bd7c73a73c810b2",
+                "predicted_category_probabilities": [
+                  0.460431654676259,
+                  0.539568345323741
+                ],
+                "psus": 30,
+                "rows": 441
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.7026992941876136,
+                  "high95": 0.708409141724911,
+                  "low95": 0.6975665363837393
+                },
+                "multicategory_brier": 0.5095425015845778,
+                "observed_weighted_category_frequencies": [
+                  0.4232413107995712,
+                  0.5767586892004293
+                ],
+                "participant_roster_sha256": "f5bb16a835850d82c09b6e90f328aa27f595c3806cc7bc838bd7c73a73c810b2",
+                "predicted_category_probabilities": [
+                  0.5265038265545966,
+                  0.4734961734454034
+                ],
+                "psus": 30,
+                "rows": 441
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.018585273721865997,
+                "high95": 0.03282937672200671,
+                "low95": 0.005780810843377373
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.kiq042-stress-leakage.age1-sex2.direct",
+            "age-40-59.kiq042-stress-leakage.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.7045818993407869,
+            "16": 0.6982359387202015,
+            "4": 0.7027819757987941,
+            "64": 0.6890052504251344
+          }
+        }
+      },
+      "categories": [
+        "No",
+        "Yes"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 938
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1466
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 845
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 848
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "stress_urinary_leakage",
+      "endpoint": "age-40-59:kiq042-stress-leakage",
+      "label": "Leakage with physical activity",
+      "models": [
+        "age-40-59.kiq042-stress-leakage.pooled",
+        "age-40-59.kiq042-stress-leakage.age0-sex2.direct",
+        "age-40-59.kiq042-stress-leakage.age0-sex2.borrowed",
+        "age-40-59.kiq042-stress-leakage.age1-sex2.direct",
+        "age-40-59.kiq042-stress-leakage.age1-sex2.borrowed"
+      ],
+      "population": "age-40-59",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported leakage with physical activity, coughing or exercise",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.6311500332600568,
+            "high95": 0.6504125160434581,
+            "low95": 0.6130034982567553
+          },
+          "multicategory_brier": 0.4392347709328577,
+          "observed_weighted_category_frequencies": [
+            0.6750770632442769,
+            0.3249229367557226
+          ],
+          "participant_roster_sha256": "080f6ba09e0d8c92715e816e74a456ad4594777fe459ef63f5a301a197233a4c",
+          "predicted_category_probabilities": [
+            0.6914893617021277,
+            0.30851063829787234
+          ],
+          "psus": 30,
+          "rows": 1466
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ042"
+      ],
+      "status": "evaluated",
+      "study_role": "stress_leakage",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-40-59:kiq042-stress-leakage"
+    },
+    "age-40-59:kiq044-urge-leakage": {
+      "age_scope_years": [
+        40,
+        59
+      ],
+      "bands": {
+        "age0-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.6319726835917657,
+                  "high95": 0.6710461070016364,
+                  "low95": 0.5981325705151105
+                },
+                "multicategory_brier": 0.4400834586219454,
+                "observed_weighted_category_frequencies": [
+                  0.6730853547601969,
+                  0.3269146452398027
+                ],
+                "participant_roster_sha256": "ac18d87f68857a33cc7ce014f004fe520a2df487def38a67d6349f45f00f47ed",
+                "predicted_category_probabilities": [
+                  0.6725663716814159,
+                  0.3274336283185841
+                ],
+                "psus": 30,
+                "rows": 362
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.6338974554965863,
+                  "high95": 0.6803373567206727,
+                  "low95": 0.5936774959551145
+                },
+                "multicategory_brier": 0.44172327973808584,
+                "observed_weighted_category_frequencies": [
+                  0.6730853547601969,
+                  0.3269146452398027
+                ],
+                "participant_roster_sha256": "ac18d87f68857a33cc7ce014f004fe520a2df487def38a67d6349f45f00f47ed",
+                "predicted_category_probabilities": [
+                  0.7017241379310345,
+                  0.2982758620689655
+                ],
+                "psus": 30,
+                "rows": 362
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.001924771904820524,
+                "high95": 0.009291249719036295,
+                "low95": -0.004455074559995821
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.kiq044-urge-leakage.age0-sex2.direct",
+            "age-40-59.kiq044-urge-leakage.age0-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.5224405187059384,
+            "16": 0.5165163972741622,
+            "4": 0.5208565388487336,
+            "64": 0.5037152888407417
+          }
+        }
+      },
+      "categories": [
+        "No",
+        "Yes"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 939
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1465
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 844
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 848
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "urge_urinary_leakage",
+      "endpoint": "age-40-59:kiq044-urge-leakage",
+      "label": "Leakage with urge before reaching toilet",
+      "models": [
+        "age-40-59.kiq044-urge-leakage.pooled",
+        "age-40-59.kiq044-urge-leakage.age0-sex2.direct",
+        "age-40-59.kiq044-urge-leakage.age0-sex2.borrowed"
+      ],
+      "population": "age-40-59",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported leakage with urge or pressure before reaching the toilet",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.6113860302809689,
+            "high95": 0.640856879443165,
+            "low95": 0.5847275191236516
+          },
+          "multicategory_brier": 0.420354691856544,
+          "observed_weighted_category_frequencies": [
+            0.7006499885322458,
+            0.29935001146775386
+          ],
+          "participant_roster_sha256": "02d6693aa2071b274c165299f51fa0870ea216f3988035c3fcee68730c576afc",
+          "predicted_category_probabilities": [
+            0.7215727948990436,
+            0.2784272051009564
+          ],
+          "psus": 30,
+          "rows": 1465
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ044"
+      ],
+      "status": "evaluated",
+      "study_role": "urge_leakage",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-40-59:kiq044-urge-leakage"
+    },
+    "age-40-59:kiq052-activity-impact": {
+      "age_scope_years": [
+        40,
+        59
+      ],
+      "bands": {
+        "age0-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.6853408184257385,
+                  "high95": 0.7172183577050018,
+                  "low95": 0.6571918953727733
+                },
+                "multicategory_brier": 0.49218011572476583,
+                "observed_weighted_category_frequencies": [
+                  0.5678542190827143,
+                  0.4321457809172858
+                ],
+                "participant_roster_sha256": "39a06d9672a501f10bcf5775d4f272d3babc573ee3200b7b4aeb7af70b1b6e49",
+                "predicted_category_probabilities": [
+                  0.5942028985507246,
+                  0.4057971014492754
+                ],
+                "psus": 30,
+                "rows": 222
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.6953111658415013,
+                  "high95": 0.743844285303706,
+                  "low95": 0.6524548138096282
+                },
+                "multicategory_brier": 0.5015542340488648,
+                "observed_weighted_category_frequencies": [
+                  0.5678542190827143,
+                  0.4321457809172858
+                ],
+                "participant_roster_sha256": "39a06d9672a501f10bcf5775d4f272d3babc573ee3200b7b4aeb7af70b1b6e49",
+                "predicted_category_probabilities": [
+                  0.6412116459170669,
+                  0.358788354082933
+                ],
+                "psus": 30,
+                "rows": 222
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.009970347415762668,
+                "high95": 0.02662592759870426,
+                "low95": -0.004737081563145151
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.kiq052-activity-impact.age0-sex2.direct",
+            "age-40-59.kiq052-activity-impact.age0-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.6133059631073403,
+            "16": 0.6033453776214356,
+            "4": 0.6105203057912653,
+            "64": 0.5856390795495491
+          }
+        },
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.7400478665244468,
+                  "high95": 0.783766335130487,
+                  "low95": 0.6933458541647579
+                },
+                "multicategory_brier": 0.5441881926289769,
+                "observed_weighted_category_frequencies": [
+                  0.5139211289071159,
+                  0.4860788710928844
+                ],
+                "participant_roster_sha256": "833a4438f67e3613feb2574435a7d8b6f9357c7e73386a40f3b8a26ce0f67aef",
+                "predicted_category_probabilities": [
+                  0.6632124352331606,
+                  0.3367875647668394
+                ],
+                "psus": 30,
+                "rows": 295
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.7534098022505454,
+                  "high95": 0.8025632577697328,
+                  "low95": 0.7009018951720865
+                },
+                "multicategory_brier": 0.5559542537772622,
+                "observed_weighted_category_frequencies": [
+                  0.5139211289071159,
+                  0.4860788710928844
+                ],
+                "participant_roster_sha256": "833a4438f67e3613feb2574435a7d8b6f9357c7e73386a40f3b8a26ce0f67aef",
+                "predicted_category_probabilities": [
+                  0.6817630924283984,
+                  0.3182369075716017
+                ],
+                "psus": 30,
+                "rows": 295
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.013361935726098754,
+                "high95": 0.018796922639245713,
+                "low95": 0.007556041007328436
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-40-59.kiq052-activity-impact.age1-sex2.direct",
+            "age-40-59.kiq052-activity-impact.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.6074074748057583,
+            "16": 0.6062898068410433,
+            "4": 0.6070977324043653,
+            "64": 0.6042798395077214
+          }
+        }
+      },
+      "categories": [
+        "Not at all",
+        "Any activity impact"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 435
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 679
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 320
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 354
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "urinary_activity_impact",
+      "endpoint": "age-40-59:kiq052-activity-impact",
+      "label": "Leakage effect on daily activities",
+      "models": [
+        "age-40-59.kiq052-activity-impact.pooled",
+        "age-40-59.kiq052-activity-impact.age0-sex2.direct",
+        "age-40-59.kiq052-activity-impact.age0-sex2.borrowed",
+        "age-40-59.kiq052-activity-impact.age1-sex2.direct",
+        "age-40-59.kiq052-activity-impact.age1-sex2.borrowed"
+      ],
+      "population": "age-40-59",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported any effect of urinary leakage on day-to-day activities",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.7060178486170143,
+            "high95": 0.747522951486218,
+            "low95": 0.667228717071304
+          },
+          "multicategory_brier": 0.5109966786085861,
+          "observed_weighted_category_frequencies": [
+            0.5718241970864703,
+            0.4281758029135299
+          ],
+          "participant_roster_sha256": "26bd857a3eccd380a0df20d997c067710eeb14861d9eb01e9c7cd17a4d8af3c8",
+          "predicted_category_probabilities": [
+            0.6750572082379863,
+            0.32494279176201374
+          ],
+          "psus": 30,
+          "rows": 679
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ052"
+      ],
+      "status": "evaluated",
+      "study_role": "activity_impact",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-40-59:kiq052-activity-impact"
+    },
+    "age-60-plus:kiq005-any-leakage": {
+      "age_scope_years": [
+        60,
+        80
+      ],
+      "bands": {
+        "age0-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.6781953976635205,
+                  "high95": 0.7208540802104187,
+                  "low95": 0.6385703363789021
+                },
+                "multicategory_brier": 0.4838812256582578,
+                "observed_weighted_category_frequencies": [
+                  0.6168027049211057,
+                  0.38319729507889455
+                ],
+                "participant_roster_sha256": "19078260cecfef9de13df039c29b200f157fede6f4a26485a19b65798aae5d2b",
+                "predicted_category_probabilities": [
+                  0.6915254237288135,
+                  0.3084745762711864
+                ],
+                "psus": 30,
+                "rows": 589
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.673662953866186,
+                  "high95": 0.7127733327635803,
+                  "low95": 0.6373338628547578
+                },
+                "multicategory_brier": 0.47996666000737964,
+                "observed_weighted_category_frequencies": [
+                  0.6168027049211057,
+                  0.38319729507889455
+                ],
+                "participant_roster_sha256": "19078260cecfef9de13df039c29b200f157fede6f4a26485a19b65798aae5d2b",
+                "predicted_category_probabilities": [
+                  0.6770206580628111,
+                  0.3229793419371889
+                ],
+                "psus": 30,
+                "rows": 589
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.004532443797334445,
+                "high95": -0.0012364735241443877,
+                "low95": -0.008080747446838399
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.kiq005-any-leakage.age0-sex1.direct",
+            "age-60-plus.kiq005-any-leakage.age0-sex1.borrowed"
+          ],
+          "selected_prior_mass": 16,
+          "tuning_losses": {
+            "0": 0.6399283642808915,
+            "16": 0.6385789314464013,
+            "4": 0.639480141742913,
+            "64": 0.6393613605426912
+          }
+        }
+      },
+      "categories": [
+        "Never",
+        "Any leakage"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 1027
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 2400
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 985
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 903
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "any_urinary_leakage",
+      "endpoint": "age-60-plus:kiq005-any-leakage",
+      "label": "Any urinary leakage",
+      "models": [
+        "age-60-plus.kiq005-any-leakage.pooled",
+        "age-60-plus.kiq005-any-leakage.age0-sex1.direct",
+        "age-60-plus.kiq005-any-leakage.age0-sex1.borrowed"
+      ],
+      "population": "age-60-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported any urinary leakage frequency",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.6960487411034962,
+            "high95": 0.6967516504077117,
+            "low95": 0.695247539785064
+          },
+          "multicategory_brier": 0.5029012903316047,
+          "observed_weighted_category_frequencies": [
+            0.41632352495265035,
+            0.5836764750473494
+          ],
+          "participant_roster_sha256": "f64ab97f8dd0c05272fd7c12b03f8f5d2fb2eec31ec19e953d736304c68fadfb",
+          "predicted_category_probabilities": [
+            0.5082604470359572,
+            0.49173955296404276
+          ],
+          "psus": 30,
+          "rows": 2400
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ005"
+      ],
+      "status": "evaluated",
+      "study_role": "urinary_leakage",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-60-plus:kiq005-any-leakage"
+    },
+    "age-60-plus:kiq005-frequency": {
+      "age_scope_years": [
+        60,
+        80
+      ],
+      "bands": {
+        "age0-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 1.2167131466976167,
+                  "high95": 1.3394720708095038,
+                  "low95": 1.0916566440796025
+                },
+                "multicategory_brier": 0.5893146610298717,
+                "observed_weighted_category_frequencies": [
+                  0.6168027049211057,
+                  0.16245453236389276,
+                  0.08887301042730573,
+                  0.08874014865177954,
+                  0.04312960363591643
+                ],
+                "participant_roster_sha256": "19078260cecfef9de13df039c29b200f157fede6f4a26485a19b65798aae5d2b",
+                "predicted_category_probabilities": [
+                  0.6845637583892618,
+                  0.087248322147651,
+                  0.10738255033557047,
+                  0.0436241610738255,
+                  0.07718120805369127
+                ],
+                "psus": 30,
+                "rows": 589
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 1.2110855297606244,
+                  "high95": 1.3289514744075053,
+                  "low95": 1.0906094310697523
+                },
+                "multicategory_brier": 0.587215544893227,
+                "observed_weighted_category_frequencies": [
+                  0.6168027049211057,
+                  0.16245453236389276,
+                  0.08887301042730573,
+                  0.08874014865177954,
+                  0.04312960363591643
+                ],
+                "participant_roster_sha256": "19078260cecfef9de13df039c29b200f157fede6f4a26485a19b65798aae5d2b",
+                "predicted_category_probabilities": [
+                  0.6704668885393766,
+                  0.08961514064007091,
+                  0.1090710021636934,
+                  0.048909029292411435,
+                  0.08193793936444765
+                ],
+                "psus": 30,
+                "rows": 589
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.0056276169369927215,
+                "high95": -0.0008448977394482007,
+                "low95": -0.010419834180051851
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.kiq005-frequency.age0-sex1.direct",
+            "age-60-plus.kiq005-frequency.age0-sex1.borrowed"
+          ],
+          "selected_prior_mass": 16,
+          "tuning_losses": {
+            "0": 1.110503811896182,
+            "16": 1.1084936656513478,
+            "4": 1.1098368088828432,
+            "64": 1.1091402571973763
+          }
+        },
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 1.4656262820268289,
+                  "high95": 1.5265548865103264,
+                  "low95": 1.399477230080511
+                },
+                "multicategory_brier": 0.7296940507617383,
+                "observed_weighted_category_frequencies": [
+                  0.45480548111898167,
+                  0.14440862812823327,
+                  0.16708317788402216,
+                  0.1411976092443247,
+                  0.09250510362443837
+                ],
+                "participant_roster_sha256": "8269fbaaf35b149a44bd96fd76c732e84b63303e0d47f1b9bf85cd7e917bf535",
+                "predicted_category_probabilities": [
+                  0.546875,
+                  0.0859375,
+                  0.140625,
+                  0.11328125,
+                  0.11328125
+                ],
+                "psus": 30,
+                "rows": 508
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 1.4606532024011352,
+                  "high95": 1.5200553922004263,
+                  "low95": 1.3978104472336461
+                },
+                "multicategory_brier": 0.7265684928576024,
+                "observed_weighted_category_frequencies": [
+                  0.45480548111898167,
+                  0.14440862812823327,
+                  0.16708317788402216,
+                  0.1411976092443247,
+                  0.09250510362443837
+                ],
+                "participant_roster_sha256": "8269fbaaf35b149a44bd96fd76c732e84b63303e0d47f1b9bf85cd7e917bf535",
+                "predicted_category_probabilities": [
+                  0.5300333333333334,
+                  0.09221666666666667,
+                  0.13863333333333336,
+                  0.11675833333333335,
+                  0.12235833333333335
+                ],
+                "psus": 30,
+                "rows": 508
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.004973079625693911,
+                "high95": -0.0011502150548504814,
+                "low95": -0.008243489841485102
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.kiq005-frequency.age1-sex1.direct",
+            "age-60-plus.kiq005-frequency.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 1.3151398241009669,
+            "16": 1.3143696608689492,
+            "4": 1.3149210934829763,
+            "64": 1.313232807017779
+          }
+        }
+      },
+      "categories": [
+        "Never",
+        "Less than once a month",
+        "A few times a month",
+        "A few times a week",
+        "Every day and/or night"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 1027
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 2400
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 985
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 903
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "urinary_leakage_frequency",
+      "endpoint": "age-60-plus:kiq005-frequency",
+      "label": "Urinary leakage frequency",
+      "models": [
+        "age-60-plus.kiq005-frequency.pooled",
+        "age-60-plus.kiq005-frequency.age0-sex1.direct",
+        "age-60-plus.kiq005-frequency.age0-sex1.borrowed",
+        "age-60-plus.kiq005-frequency.age1-sex1.direct",
+        "age-60-plus.kiq005-frequency.age1-sex1.borrowed"
+      ],
+      "population": "age-60-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported five-level urinary leakage frequency",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 1.5158715600043102,
+            "high95": 1.550915836220501,
+            "low95": 1.4789227499459676
+          },
+          "multicategory_brier": 0.7542454921547865,
+          "observed_weighted_category_frequencies": [
+            0.41632352495265035,
+            0.1757952273924826,
+            0.13321504541059118,
+            0.15015450094755256,
+            0.12451170129672344
+          ],
+          "participant_roster_sha256": "f64ab97f8dd0c05272fd7c12b03f8f5d2fb2eec31ec19e953d736304c68fadfb",
+          "predicted_category_probabilities": [
+            0.5067829457364341,
+            0.12015503875968991,
+            0.13468992248062014,
+            0.09786821705426356,
+            0.14050387596899225
+          ],
+          "psus": 30,
+          "rows": 2400
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ005"
+      ],
+      "status": "evaluated",
+      "study_role": "leakage_frequency",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-60-plus:kiq005-frequency"
+    },
+    "age-60-plus:kiq010-amount": {
+      "age_scope_years": [
+        60,
+        80
+      ],
+      "bands": {
+        "age0-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.8928961992613719,
+                  "high95": 0.9379560656543513,
+                  "low95": 0.8335584403614894
+                },
+                "multicategory_brier": 0.5429737854872846,
+                "observed_weighted_category_frequencies": [
+                  0.5923057520077379,
+                  0.32657109700898285,
+                  0.0811231509832795
+                ],
+                "participant_roster_sha256": "ec4f55f0ad76f44336d66640163b1b6c4b53dafd1a8618aa5a5cc87cd938be22",
+                "predicted_category_probabilities": [
+                  0.6326530612244897,
+                  0.2585034013605442,
+                  0.10884353741496598
+                ],
+                "psus": 30,
+                "rows": 481
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.8993497752285594,
+                  "high95": 0.9432534578960967,
+                  "low95": 0.8411849786337962
+                },
+                "multicategory_brier": 0.545983950727995,
+                "observed_weighted_category_frequencies": [
+                  0.5923057520077379,
+                  0.32657109700898285,
+                  0.0811231509832795
+                ],
+                "participant_roster_sha256": "ec4f55f0ad76f44336d66640163b1b6c4b53dafd1a8618aa5a5cc87cd938be22",
+                "predicted_category_probabilities": [
+                  0.6388599904956396,
+                  0.2450326872936976,
+                  0.11610732221066287
+                ],
+                "psus": 30,
+                "rows": 481
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.006453575967187525,
+                "high95": 0.00896654639571246,
+                "low95": 0.004160421851736491
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.kiq010-amount.age0-sex2.direct",
+            "age-60-plus.kiq010-amount.age0-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.7094564022092095,
+            "16": 0.7068525676184657,
+            "4": 0.7087458742913975,
+            "64": 0.7016654421518783
+          }
+        },
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.7681395051217529,
+                  "high95": 0.8951099654969611,
+                  "low95": 0.6650516428511921
+                },
+                "multicategory_brier": 0.4136687531478003,
+                "observed_weighted_category_frequencies": [
+                  0.760135471361703,
+                  0.19029635322368704,
+                  0.04956817541461012
+                ],
+                "participant_roster_sha256": "c019629554e5aec64f789d5aa4f4a4e59e30310d4ddb2b8907e96d5675f22ea0",
+                "predicted_category_probabilities": [
+                  0.6869565217391305,
+                  0.12173913043478261,
+                  0.19130434782608696
+                ],
+                "psus": 30,
+                "rows": 266
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.7454577833661069,
+                  "high95": 0.8530678482492624,
+                  "low95": 0.6576498806478096
+                },
+                "multicategory_brier": 0.41028957297997837,
+                "observed_weighted_category_frequencies": [
+                  0.760135471361703,
+                  0.19029635322368704,
+                  0.04956817541461012
+                ],
+                "participant_roster_sha256": "c019629554e5aec64f789d5aa4f4a4e59e30310d4ddb2b8907e96d5675f22ea0",
+                "predicted_category_probabilities": [
+                  0.6583562633758582,
+                  0.16626365379804886,
+                  0.175380082826093
+                ],
+                "psus": 30,
+                "rows": 266
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.02268172175564621,
+                "high95": -0.004844268744158196,
+                "low95": -0.044656639657240656
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.kiq010-amount.age1-sex1.direct",
+            "age-60-plus.kiq010-amount.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.7828917713139807,
+            "16": 0.7795434514617557,
+            "4": 0.7817386861613691,
+            "64": 0.7786610006272471
+          }
+        },
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 1.0038574165005607,
+                  "high95": 1.0440454892917805,
+                  "low95": 0.9666727233874517
+                },
+                "multicategory_brier": 0.5975604596837396,
+                "observed_weighted_category_frequencies": [
+                  0.562098059782107,
+                  0.3117775589987292,
+                  0.12612438121916408
+                ],
+                "participant_roster_sha256": "3459a72f849c541484be65e217d567b461ac908d427c26fbd1d89ee326b3dd0d",
+                "predicted_category_probabilities": [
+                  0.5,
+                  0.24074074074074073,
+                  0.25925925925925924
+                ],
+                "psus": 30,
+                "rows": 397
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.9974104004137679,
+                  "high95": 1.0407449178477906,
+                  "low95": 0.9571150110130663
+                },
+                "multicategory_brier": 0.5933462327108666,
+                "observed_weighted_category_frequencies": [
+                  0.562098059782107,
+                  0.3117775589987292,
+                  0.12612438121916408
+                ],
+                "participant_roster_sha256": "3459a72f849c541484be65e217d567b461ac908d427c26fbd1d89ee326b3dd0d",
+                "predicted_category_probabilities": [
+                  0.516837360379172,
+                  0.23607106161545854,
+                  0.2470915780053694
+                ],
+                "psus": 30,
+                "rows": 397
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.006447016086792851,
+                "high95": -0.003234560486361717,
+                "low95": -0.009467638033142546
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.kiq010-amount.age1-sex2.direct",
+            "age-60-plus.kiq010-amount.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 16,
+          "tuning_losses": {
+            "0": 1.0573291829979952,
+            "16": 1.0561411771716103,
+            "4": 1.0569075247485564,
+            "64": 1.0571917078353272
+          }
+        }
+      },
+      "categories": [
+        "Drops",
+        "Small splashes",
+        "More"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 505
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1371
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 510
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 449
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "urinary_leakage_amount",
+      "endpoint": "age-60-plus:kiq010-amount",
+      "label": "Amount of urine lost per episode",
+      "models": [
+        "age-60-plus.kiq010-amount.pooled",
+        "age-60-plus.kiq010-amount.age0-sex2.direct",
+        "age-60-plus.kiq010-amount.age0-sex2.borrowed",
+        "age-60-plus.kiq010-amount.age1-sex1.direct",
+        "age-60-plus.kiq010-amount.age1-sex1.borrowed",
+        "age-60-plus.kiq010-amount.age1-sex2.direct",
+        "age-60-plus.kiq010-amount.age1-sex2.borrowed"
+      ],
+      "population": "age-60-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported three-level amount of urine lost per episode",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.878332170640866,
+            "high95": 0.9061198922027406,
+            "low95": 0.8544071471168128
+          },
+          "multicategory_brier": 0.5124327505421421,
+          "observed_weighted_category_frequencies": [
+            0.6503665491861679,
+            0.27068939291870014,
+            0.07894405789513192
+          ],
+          "participant_roster_sha256": "18f39121d54c2d025be8d352107bbe260f49494ac98609630c8769496ce49458",
+          "predicted_category_probabilities": [
+            0.6161417322834646,
+            0.20669291338582677,
+            0.17716535433070865
+          ],
+          "psus": 30,
+          "rows": 1371
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ010"
+      ],
+      "status": "evaluated",
+      "study_role": "leakage_amount",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-60-plus:kiq010-amount"
+    },
+    "age-60-plus:kiq022-kidney-disease": {
+      "age_scope_years": [
+        60,
+        80
+      ],
+      "bands": {
+        "age0-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.18539733448804432,
+                  "high95": 0.21526330774838393,
+                  "low95": 0.15542148688208568
+                },
+                "multicategory_brier": 0.08549196857026645,
+                "observed_weighted_category_frequencies": [
+                  0.9554980416484425,
+                  0.04450195835155876
+                ],
+                "participant_roster_sha256": "53bf4f6a0cde9b80d4cb4dca56f31ae3877a716f621d131c75a500d7536724c9",
+                "predicted_category_probabilities": [
+                  0.9704797047970479,
+                  0.02952029520295203
+                ],
+                "psus": 30,
+                "rows": 818
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.1850881103001107,
+                  "high95": 0.21477393786063925,
+                  "low95": 0.15529307113449087
+                },
+                "multicategory_brier": 0.08545618194857382,
+                "observed_weighted_category_frequencies": [
+                  0.9554980416484425,
+                  0.04450195835155876
+                ],
+                "participant_roster_sha256": "53bf4f6a0cde9b80d4cb4dca56f31ae3877a716f621d131c75a500d7536724c9",
+                "predicted_category_probabilities": [
+                  0.9698701298701299,
+                  0.030129870129870125
+                ],
+                "psus": 30,
+                "rows": 818
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.00030922418793363093,
+                "high95": -0.00012841574759478653,
+                "low95": -0.0004893698877446416
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.kiq022-kidney-disease.age0-sex2.direct",
+            "age-60-plus.kiq022-kidney-disease.age0-sex2.borrowed"
+          ],
+          "selected_prior_mass": 4,
+          "tuning_losses": {
+            "0": 0.13585006896172158,
+            "16": 0.13587820405110365,
+            "4": 0.1358397041728826,
+            "64": 0.13660799428632103
+          }
+        },
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.30033601127268383,
+                  "high95": 0.35994197712628767,
+                  "low95": 0.24504233816813134
+                },
+                "multicategory_brier": 0.16107144515065963,
+                "observed_weighted_category_frequencies": [
+                  0.9124598045494235,
+                  0.0875401954505759
+                ],
+                "participant_roster_sha256": "4564eded663f8d4f75a40a4c9dcdeb93e4cee686431be1b5d03b96122f487716",
+                "predicted_category_probabilities": [
+                  0.8867924528301887,
+                  0.11320754716981132
+                ],
+                "psus": 30,
+                "rows": 608
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.29832459480791124,
+                  "high95": 0.36070809638597334,
+                  "low95": 0.2404543314210771
+                },
+                "multicategory_brier": 0.160291042881804,
+                "observed_weighted_category_frequencies": [
+                  0.9124598045494235,
+                  0.0875401954505759
+                ],
+                "participant_roster_sha256": "4564eded663f8d4f75a40a4c9dcdeb93e4cee686431be1b5d03b96122f487716",
+                "predicted_category_probabilities": [
+                  0.8960704235406389,
+                  0.10392957645936106
+                ],
+                "psus": 30,
+                "rows": 608
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.002011416464772584,
+                "high95": 0.0007661192596855881,
+                "low95": -0.004588006747054211
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.kiq022-kidney-disease.age1-sex1.direct",
+            "age-60-plus.kiq022-kidney-disease.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.2861134470679243,
+            "16": 0.2852600849809553,
+            "4": 0.28588519133421647,
+            "64": 0.28343928351724523
+          }
+        }
+      },
+      "categories": [
+        "No",
+        "Yes"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 1071
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 2763
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 1069
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 990
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "kidney_disease_report",
+      "endpoint": "age-60-plus:kiq022-kidney-disease",
+      "label": "Ever told weak or failing kidneys",
+      "models": [
+        "age-60-plus.kiq022-kidney-disease.pooled",
+        "age-60-plus.kiq022-kidney-disease.age0-sex2.direct",
+        "age-60-plus.kiq022-kidney-disease.age0-sex2.borrowed",
+        "age-60-plus.kiq022-kidney-disease.age1-sex1.direct",
+        "age-60-plus.kiq022-kidney-disease.age1-sex1.borrowed"
+      ],
+      "population": "age-60-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported ever being told of weak or failing kidneys",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.22549808795583234,
+            "high95": 0.24917093419299016,
+            "low95": 0.1997135693183143
+          },
+          "multicategory_brier": 0.11165997850631876,
+          "observed_weighted_category_frequencies": [
+            0.9407166152896149,
+            0.059283384710383906
+          ],
+          "participant_roster_sha256": "aa09f6ddfbd273632a4cc042b67823ebf2cdb98be61a69220b9ebc79c8a7745b",
+          "predicted_category_probabilities": [
+            0.9328984156570364,
+            0.06710158434296365
+          ],
+          "psus": 30,
+          "rows": 2763
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ022"
+      ],
+      "status": "evaluated",
+      "study_role": "kidney_condition_report",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-60-plus:kiq022-kidney-disease"
+    },
+    "age-60-plus:kiq025-dialysis": {
+      "age_scope_years": [
+        60,
+        80
+      ],
+      "bands": {},
+      "categories": [
+        "No",
+        "Yes"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 71
+        },
+        "heldout": {
+          "L": {
+            "psus": 29,
+            "rows": 165
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 73
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 86
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "dialysis_report",
+      "endpoint": "age-60-plus:kiq025-dialysis",
+      "label": "Dialysis in past 12 months",
+      "models": [
+        "age-60-plus.kiq025-dialysis.pooled"
+      ],
+      "population": "age-60-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported dialysis in the past 12 months",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.20819964940358826,
+            "high95": 0.30610434322130703,
+            "low95": 0.10950289274129228
+          },
+          "multicategory_brier": 0.0957594059982128,
+          "observed_weighted_category_frequencies": [
+            0.9521358399623312,
+            0.047864160037668434
+          ],
+          "participant_roster_sha256": "cca5c0ae78aead3bd1f22c89c49e9c88e2c1fc89afd18a57ee3358be37dfa605",
+          "predicted_category_probabilities": [
+            0.9041095890410958,
+            0.0958904109589041
+          ],
+          "psus": 29,
+          "rows": 165
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ025"
+      ],
+      "status": "evaluated",
+      "study_role": "dialysis_report",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-60-plus:kiq025-dialysis"
+    },
+    "age-60-plus:kiq042-stress-leakage": {
+      "age_scope_years": [
+        60,
+        80
+      ],
+      "bands": {
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.5017905051118806,
+                  "high95": 0.5790835666575384,
+                  "low95": 0.4168704773725431
+                },
+                "multicategory_brier": 0.31462456667204075,
+                "observed_weighted_category_frequencies": [
+                  0.8115100067451242,
+                  0.1884899932548751
+                ],
+                "participant_roster_sha256": "74ae85729e7eca4e9d3943fe85b4d08deb2475a1404d6d838026983916618b98",
+                "predicted_category_probabilities": [
+                  0.8774703557312252,
+                  0.12252964426877469
+                ],
+                "psus": 30,
+                "rows": 506
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.4949973021036958,
+                  "high95": 0.5678200034198556,
+                  "low95": 0.41498875163155863
+                },
+                "multicategory_brier": 0.3115798871167854,
+                "observed_weighted_category_frequencies": [
+                  0.8115100067451242,
+                  0.1884899932548751
+                ],
+                "participant_roster_sha256": "74ae85729e7eca4e9d3943fe85b4d08deb2475a1404d6d838026983916618b98",
+                "predicted_category_probabilities": [
+                  0.8646929726340304,
+                  0.13530702736596945
+                ],
+                "psus": 30,
+                "rows": 506
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.006793203008184711,
+                "high95": -0.0018817257409845223,
+                "low95": -0.011263563237682754
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.kiq042-stress-leakage.age1-sex1.direct",
+            "age-60-plus.kiq042-stress-leakage.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 16,
+          "tuning_losses": {
+            "0": 0.4120033928249783,
+            "16": 0.41040316222417766,
+            "4": 0.4114289529419338,
+            "64": 0.4121526193829722
+          }
+        }
+      },
+      "categories": [
+        "No",
+        "Yes"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 1027
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 2399
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 985
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 902
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "stress_urinary_leakage",
+      "endpoint": "age-60-plus:kiq042-stress-leakage",
+      "label": "Leakage with physical activity",
+      "models": [
+        "age-60-plus.kiq042-stress-leakage.pooled",
+        "age-60-plus.kiq042-stress-leakage.age1-sex1.direct",
+        "age-60-plus.kiq042-stress-leakage.age1-sex1.borrowed"
+      ],
+      "population": "age-60-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported leakage with physical activity, coughing or exercise",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.6896691692719845,
+            "high95": 0.7070315214257529,
+            "low95": 0.6745340564275135
+          },
+          "multicategory_brier": 0.4932448915429792,
+          "observed_weighted_category_frequencies": [
+            0.6181826864807829,
+            0.3818173135192172
+          ],
+          "participant_roster_sha256": "75ec73ae025865c88c10b7d4026d51167f673632e94ab7898b111230c67c2988",
+          "predicted_category_probabilities": [
+            0.7210884353741496,
+            0.2789115646258503
+          ],
+          "psus": 30,
+          "rows": 2399
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ042"
+      ],
+      "status": "evaluated",
+      "study_role": "stress_leakage",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-60-plus:kiq042-stress-leakage"
+    },
+    "age-60-plus:kiq044-urge-leakage": {
+      "age_scope_years": [
+        60,
+        80
+      ],
+      "bands": {},
+      "categories": [
+        "No",
+        "Yes"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 1026
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 2392
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 985
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 902
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "urge_urinary_leakage",
+      "endpoint": "age-60-plus:kiq044-urge-leakage",
+      "label": "Leakage with urge before reaching toilet",
+      "models": [
+        "age-60-plus.kiq044-urge-leakage.pooled"
+      ],
+      "population": "age-60-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported leakage with urge or pressure before reaching the toilet",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.7050372278646994,
+            "high95": 0.7131534914863882,
+            "low95": 0.6976291055833631
+          },
+          "multicategory_brier": 0.5116942792944466,
+          "observed_weighted_category_frequencies": [
+            0.5095190638255195,
+            0.490480936174481
+          ],
+          "participant_roster_sha256": "0d8efb606a271da72d89e95ba26f8a22973e6d6449295cba505a41cd6a672a80",
+          "predicted_category_probabilities": [
+            0.5865758754863813,
+            0.4134241245136187
+          ],
+          "psus": 30,
+          "rows": 2392
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ044"
+      ],
+      "status": "evaluated",
+      "study_role": "urge_leakage",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-60-plus:kiq044-urge-leakage"
+    },
+    "age-60-plus:kiq052-activity-impact": {
+      "age_scope_years": [
+        60,
+        80
+      ],
+      "bands": {
+        "age1-sex1": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.7336628027356529,
+                  "high95": 0.7729089109404609,
+                  "low95": 0.6908157187390087
+                },
+                "multicategory_brier": 0.5380111976925307,
+                "observed_weighted_category_frequencies": [
+                  0.5238794605092227,
+                  0.4761205394907774
+                ],
+                "participant_roster_sha256": "2ac99b9ea3f6bbf683347aacb4a8294181c378aee9829bb2ac8b387a1cf570e4",
+                "predicted_category_probabilities": [
+                  0.6637931034482758,
+                  0.33620689655172414
+                ],
+                "psus": 30,
+                "rows": 243
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.720549702839618,
+                  "high95": 0.753903382565433,
+                  "low95": 0.684135699459938
+                },
+                "multicategory_brier": 0.526122220408384,
+                "observed_weighted_category_frequencies": [
+                  0.5238794605092227,
+                  0.4761205394907774
+                ],
+                "participant_roster_sha256": "2ac99b9ea3f6bbf683347aacb4a8294181c378aee9829bb2ac8b387a1cf570e4",
+                "predicted_category_probabilities": [
+                  0.6406327852516193,
+                  0.3593672147483807
+                ],
+                "psus": 30,
+                "rows": 243
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": -0.013113099896034935,
+                "high95": -0.006680019279070748,
+                "low95": -0.019005528375027912
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.kiq052-activity-impact.age1-sex1.direct",
+            "age-60-plus.kiq052-activity-impact.age1-sex1.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.6633870557006194,
+            "16": 0.6622379940495927,
+            "4": 0.6630420326337116,
+            "64": 0.6608251883255463
+          }
+        },
+        "age1-sex2": {
+          "evaluations": {
+            "L": {
+              "direct": {
+                "log_loss": {
+                  "estimate": 0.7112970290016516,
+                  "high95": 0.7294657607978824,
+                  "low95": 0.6957352835723672
+                },
+                "multicategory_brier": 0.5178807078457149,
+                "observed_weighted_category_frequencies": [
+                  0.49307186299899836,
+                  0.506928137001002
+                ],
+                "participant_roster_sha256": "572ec38dd0f4001a1a23446c387ae6e494c2b8ac250f9b462a26b27be49ef44c",
+                "predicted_category_probabilities": [
+                  0.5878787878787879,
+                  0.4121212121212121
+                ],
+                "psus": 30,
+                "rows": 440
+              },
+              "hierarchical": {
+                "log_loss": {
+                  "estimate": 0.7184429981914716,
+                  "high95": 0.7401548579068938,
+                  "low95": 0.6998465195006567
+                },
+                "multicategory_brier": 0.5247600622919405,
+                "observed_weighted_category_frequencies": [
+                  0.49307186299899836,
+                  0.506928137001002
+                ],
+                "participant_roster_sha256": "572ec38dd0f4001a1a23446c387ae6e494c2b8ac250f9b462a26b27be49ef44c",
+                "predicted_category_probabilities": [
+                  0.6045529386498675,
+                  0.3954470613501324
+                ],
+                "psus": 30,
+                "rows": 440
+              },
+              "paired_hierarchy_minus_direct_log_loss": {
+                "estimate": 0.007145969189819921,
+                "high95": 0.010689097109011478,
+                "low95": 0.004111235928289422
+              }
+            }
+          },
+          "native_model_ids": [
+            "age-60-plus.kiq052-activity-impact.age1-sex2.direct",
+            "age-60-plus.kiq052-activity-impact.age1-sex2.borrowed"
+          ],
+          "selected_prior_mass": 64,
+          "tuning_losses": {
+            "0": 0.6545647091089059,
+            "16": 0.6532064859282304,
+            "4": 0.6541902961076217,
+            "64": 0.6506471726679037
+          }
+        }
+      },
+      "categories": [
+        "Not at all",
+        "Any activity impact"
+      ],
+      "cohorts": {
+        "fit": {
+          "psus": 17,
+          "rows": 552
+        },
+        "heldout": {
+          "L": {
+            "psus": 30,
+            "rows": 1452
+          }
+        },
+        "prior_donor": {
+          "psus": 16,
+          "rows": 553
+        },
+        "tune": {
+          "psus": 16,
+          "rows": 496
+        }
+      },
+      "component": "KIQ_U",
+      "derived": "urinary_activity_impact",
+      "endpoint": "age-60-plus:kiq052-activity-impact",
+      "label": "Leakage effect on daily activities",
+      "models": [
+        "age-60-plus.kiq052-activity-impact.pooled",
+        "age-60-plus.kiq052-activity-impact.age1-sex1.direct",
+        "age-60-plus.kiq052-activity-impact.age1-sex1.borrowed",
+        "age-60-plus.kiq052-activity-impact.age1-sex2.direct",
+        "age-60-plus.kiq052-activity-impact.age1-sex2.borrowed"
+      ],
+      "population": "age-60-plus",
+      "predicate": "source-scoped-observation",
+      "scope": "Reported any effect of urinary leakage on day-to-day activities",
+      "scores": {
+        "L": {
+          "log_loss": {
+            "estimate": 0.7240181987886758,
+            "high95": 0.7398985843171599,
+            "low95": 0.7092173070446995
+          },
+          "multicategory_brier": 0.529542355182715,
+          "observed_weighted_category_frequencies": [
+            0.5163567122037009,
+            0.4836432877962993
+          ],
+          "participant_roster_sha256": "15c055b1eae143aec3d6c4508c63c161170aa536fa9b79e099ce568d9078d753",
+          "predicted_category_probabilities": [
+            0.6389891696750902,
+            0.36101083032490977
+          ],
+          "psus": 30,
+          "rows": 1452
+        }
+      },
+      "source_codes": [],
+      "source_cycles": [
+        "P",
+        "L"
+      ],
+      "source_fields": [
+        "KIQ052"
+      ],
+      "status": "evaluated",
+      "study_role": "activity_impact",
+      "study_title": "NHANES Urinary Leakage and Kidney-Condition Interview",
+      "unit": "category",
+      "variable_id": "phenotype:nhanes:urinary:v1:age-60-plus:kiq052-activity-impact"
+    }
+  },
+  "native": {
+    "calls": 234,
+    "maximum_oracle_error": 1.1102230246251565e-16,
+    "models": 117,
+    "models_sha256": "93799fa869fadc80069add91e14eda27ded562079ac9b92c4275e16f7e946a4f",
+    "programs": 1
+  },
+  "qualification": {
+    "direct_variables": 29,
+    "evaluated_by_study_role": {
+      "activity_impact": 4,
+      "dialysis_report": 2,
+      "kidney_condition_report": 4,
+      "leakage_amount": 3,
+      "leakage_frequency": 4,
+      "stress_leakage": 4,
+      "urge_leakage": 4,
+      "urinary_leakage": 4
+    },
+    "heldout_endpoint_rows": 63492,
+    "hierarchical_heldout_endpoint_rows": 26018,
+    "hierarchical_variables": 26,
+    "source_columns_inventoried": 18,
+    "source_outcome_channels_inventoried": 32,
+    "variables_evaluated": 29
+  },
+  "schema": "gnn-life-nhanes-urinary-leakage/v1",
+  "source_audit": {
+    "development_psu_disjoint": true,
+    "exact_uniform_predictions": [],
+    "heldout_score_mutations_detected": 29,
+    "independent_validation_wave": "L",
+    "mutated_heldout_values_fit_invariant": 63874,
+    "published_component_design": {
+      "L": {
+        "codebook_fields": 10,
+        "design_psus": 30,
+        "positive_weight_age_eligible": 6064,
+        "source_rows": 7809,
+        "survey_weight": "WTMEC2YR"
+      },
+      "P": {
+        "codebook_fields": 17,
+        "design_psus": 49,
+        "positive_weight_age_eligible": 8544,
+        "source_rows": 9232,
+        "survey_weight": "WTMECPRP"
+      }
+    }
+  },
+  "sources": [
+    {
+      "name": "KIQ_U_P.htm",
+      "sha256": "97eee0c2c04ee2a14b011df10d673734c09f32fff41c631583afeb35adcc538c",
+      "size": 59193,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_KIQ_U.htm"
+    },
+    {
+      "name": "KIQ_U_P.xpt",
+      "sha256": "e1f6cc9b6b06c826731b453a77c8b44acd53f03e254f1a0690a0c6e3598d2e15",
+      "size": 1184720,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_KIQ_U.xpt"
+    },
+    {
+      "name": "DEMO_P.htm",
+      "sha256": "6ac8f9b394615b8b53e1de3bc089c51bd8f1004c01efb746e303476c1f918b86",
+      "size": 89096,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_DEMO.htm"
+    },
+    {
+      "name": "DEMO_P.xpt",
+      "sha256": "2e46c6c26bf77cd8989f64011ace12cbf42c0f3e03414eb59acc5328c8f87913",
+      "size": 3614720,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_DEMO.xpt"
+    },
+    {
+      "name": "KIQ_U_L.htm",
+      "sha256": "288b593904ab8af9d7bff916dea346b7099bf014ecad9c321737ee85030719b6",
+      "size": 34340,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/KIQ_U_L.htm"
+    },
+    {
+      "name": "KIQ_U_L.xpt",
+      "sha256": "2f114aeee6e9c7bc9381729b95a6685e28f35c3fbc26558ca8b9458bf4bf3437",
+      "size": 564320,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/KIQ_U_L.xpt"
+    },
+    {
+      "name": "DEMO_L.htm",
+      "sha256": "d85d99207a3f03345f1f16223537005bc85b9ea3a67e84c8f0543aaf89d43975",
+      "size": 88008,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.htm"
+    },
+    {
+      "name": "DEMO_L.xpt",
+      "sha256": "ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23",
+      "size": 2582160,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.xpt"
+    }
+  ]
+}

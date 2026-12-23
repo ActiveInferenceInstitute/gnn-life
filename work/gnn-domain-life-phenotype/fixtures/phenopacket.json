@@ -1,0 +1,11 @@
+{
+  "id": "synthetic-case",
+  "subject": {
+    "id": "synthetic-1",
+    "taxonomy": {"id": "NCBITaxon:9606", "label": "Homo sapiens"}
+  },
+  "phenotypicFeatures": [
+    {"type": {"id": "HP:0001363", "label": "Craniosynostosis"}, "excluded": true}
+  ],
+  "metaData": {"phenopacketSchemaVersion": "2.0", "createdBy": "synthetic fixture"}
+}

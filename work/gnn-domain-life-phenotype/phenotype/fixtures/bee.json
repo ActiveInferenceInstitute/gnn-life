@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "subject_id": "synthetic-bee",
+  "taxon_id": "NCBITaxon:7460",
+  "findings": [
+    {
+      "id": "bee-exam-1",
+      "term_id": "EXAMPLE:BeeLargerWing",
+      "status": "present",
+      "evidence_ids": [
+        "bee-source-1"
+      ],
+      "entity_quality": {
+        "entity_id": "HAO:0001089",
+        "quality_id": "PATO:0000586",
+        "reference_group": "synthetic age-matched adults"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "subject_id": "synthetic-ant",
+  "taxon_id": "NCBITaxon:258706",
+  "findings": [
+    {
+      "id": "ant-exam-1",
+      "term_id": "EXAMPLE:AntLargerAntenna",
+      "status": "present",
+      "evidence_ids": [
+        "ant-source-1"
+      ],
+      "entity_quality": {
+        "entity_id": "HAO:0000101",
+        "quality_id": "PATO:0000586",
+        "reference_group": "synthetic age-matched adults"
+      }
+    }
+  ]
+}
