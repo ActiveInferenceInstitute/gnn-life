@@ -21,6 +21,10 @@ abstract: >-
   5.0.0 plus four official 5.4.1 successors and twelve molar LDL diagnostic
   pairs. No raw participant-level records are included.
 repository-code: https://github.com/ActiveInferenceInstitute/gnn-life
+identifiers:
+- type: url
+  value: https://www.alphaxiv.org/abs/2612.gnn-life-healthcare-records-phenotypes
+  description: alphaXiv AI Track discussion page
 date-released: '2026-12-23'
 keywords:
 - Generalized Notation Notation
