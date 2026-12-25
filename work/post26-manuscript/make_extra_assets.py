@@ -767,7 +767,7 @@ ax.set_title("B · Native replay coverage", loc="left", color=NAVY, fontweight="
 ax.grid(axis="y", color=LIGHT, lw=0.6); ax.set_axisbelow(True)
 ax.legend(ax.lines[:1] + ax2.lines[:1], ["Programs", "Models"], frameon=False, loc="upper left")
 ax = axes[2]
-ax.plot(rel, studies, color=PURPLE if False else "#6b5b95", marker="D", ms=3.4, lw=1.5)
+ax.plot(rel, studies, color="#6b5b95", marker="D", ms=3.4, lw=1.5)
 for x, y in zip(rel, studies):
     ax.annotate(str(y), (x, y), textcoords="offset points", xytext=(0, 6), ha="center", fontsize=5.8, color="#4b3f6e")
 ax.set_xticks(rel); ax.set_xticklabels([f"P{n}" for n in rel])

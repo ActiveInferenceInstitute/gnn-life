@@ -254,7 +254,7 @@ for sp in ["top", "right", "left"]: ax.spines[sp].set_visible(False)
 
 ax = fig.add_axes([0.58, 0.05, 0.39, 0.15])
 cost = np.array([0.28, 0.06])
-ax.barh([1, 0], cost, color=[BLUE if False else "#4a6fa5", "#8fa8cc"], height=.55)
+ax.barh([1, 0], cost, color=["#4a6fa5", "#8fa8cc"], height=.55)
 ax.set_xlim(0, .35)
 ax.set_yticks([0, 1]); ax.set_yticklabels(["phenotype exam", "record exam"], fontsize=5.0)
 for i, v in enumerate(cost[::-1]):
