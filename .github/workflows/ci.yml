@@ -1,0 +1,63 @@
+name: CI
+
+permissions:
+  contents: read
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  domain-packages:
+    name: domain packages (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.14", "3.15"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.13.12"
+          python-version: ${{ matrix.python-version }}
+      - name: Healthcare-record package checks
+        working-directory: work/gnn-domain-life-healthcare-record
+        run: PYTHON="$(uv python find '${{ matrix.python-version }}')" sh run.sh check
+      - name: Phenotype package checks
+        working-directory: work/gnn-domain-life-phenotype
+        run: PYTHON="$(uv python find '${{ matrix.python-version }}')" sh run.sh check
+
+  manuscript-scripts:
+    name: manuscript scripts (syntax and static checks)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.13.12"
+          python-version: "3.14"
+      - name: Syntax check every manuscript and repository script
+        run: |
+          PYTHON="$(uv python find '3.14')"
+          "$PYTHON" - <<'PY'
+          import ast
+          from pathlib import Path
+          scripts = sorted(Path("work/post26-manuscript").glob("*.py")) + sorted(Path("scripts").glob("*.py"))
+          for path in scripts:
+              ast.parse(path.read_text(encoding="utf-8"), filename=str(path))
+          print(f"parsed {len(scripts)} scripts")
+          PY
+      - name: Ruff undefined-name and syntax check
+        run: uvx --from ruff==0.13.0 ruff check --select E9,F821 work/post26-manuscript scripts
