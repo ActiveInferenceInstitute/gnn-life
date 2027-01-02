@@ -1,0 +1,12 @@
+{
+  "baseline": {
+    "commit": "0675149725d1013230d78f8714acf4d55a2c569e",
+    "measured_at": "2027-01-01"
+  },
+  "default_branch": "main",
+  "repo": "ActiveInferenceInstitute/gnn-life",
+  "schema": "aii-readiness/v1",
+  "standard_version": "1.1.0",
+  "tier": "python-library",
+  "waivers": []
+}
