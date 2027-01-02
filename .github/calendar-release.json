@@ -1,0 +1,11 @@
+{
+  "anchors": [
+    "CITATION.cff",
+    "README.md"
+  ],
+  "mode": "snapshot",
+  "rationale": "Snapshot manifest matching the published v2026.12.23 GitHub release and Zenodo DOI 10.5281/zenodo.25578807 while preserving the PEP 440 release basis 2026.12.17.post29 and all SHA-256 verification outputs untouched.",
+  "repository": "ActiveInferenceInstitute/gnn-life",
+  "schema": 1,
+  "tag": "v2026.12.23"
+}
